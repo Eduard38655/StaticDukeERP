@@ -1,0 +1,55 @@
+.adjustment-print-ticket {
+  max-width: 80mm;
+  padding: 4mm;
+  font-size: 11px;
+}
+
+.adjustment-print-ticket .adjustment-document-table {
+  font-size: 10px;
+}
+
+.adjustment-print-ticket .adjustment-document-table th,
+.adjustment-print-ticket .adjustment-document-table td {
+  padding: 3px 2px;
+  overflow-wrap: anywhere;
+}
+
+.adjustment-print-ticket h2 { font-size: 14px; }
+.adjustment-print-half { max-width: 190mm; }
+
+@media print {
+  body.printing-adjustment { background: #fff; overflow: visible; }
+  body.printing-adjustment * { visibility: hidden; }
+  body.printing-adjustment .adjustment-print,
+  body.printing-adjustment .adjustment-print * { visibility: visible; }
+  body.printing-adjustment .adjustment-print {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    color: #111;
+    background: #fff;
+  }
+  body.printing-adjustment .adjustment-print-ticket { width: 74mm; }
+  .adjustment-print-half { font-size: 11px; }
+  .adjustment-print-half .adjustment-document-table { font-size: 11px; }
+  .adjustment-print-half .adjustment-document-table td { padding-top: 3px; padding-bottom: 3px; }
+  .adjustment-print-half footer { margin-top: 6mm; }
+  .adjustment-print-half h2 { font-size: 16px; }
+  .adjustment-print-half header p { font-size: 11px; }
+  .adjustment-print-half header { padding-bottom: 8px; }
+  .adjustment-print-half > p { margin-block: 6px; font-size: 11px; }
+  .adjustment-print-half > .mt-5 { margin-top: 8px; padding-top: 8px; }
+  .adjustment-print-full .adjustment-document-table { font-size: 12px; }
+  .adjustment-print-full .adjustment-document-table td { padding-top: 4px; padding-bottom: 4px; }
+  .adjustment-print-full footer { margin-top: 4mm; }
+  .adjustment-print thead { display: table-header-group; }
+  .adjustment-print tr { break-inside: avoid; }
+  .adjustment-print footer { break-inside: avoid; }
+  .adjustment-print .overflow-x-auto { overflow: visible; }
+}

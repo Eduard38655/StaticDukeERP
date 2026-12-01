@@ -1,0 +1,17 @@
+import type { AdjustmentDocument } from "./adjustmentApi";
+import { formatDate, money, quantities } from "./adjustmentCalculations";
+
+export function AdjustmentDocumentContent({ document, compact = false }: { document: AdjustmentDocument; compact?: boolean }) {
+  const { header, lines } = document;
+  return <>
+    {header.isCanceled ? <div className="mb-4 rounded-lg border-2 border-red-300 p-3 text-red-800"><strong>AJUSTE CANCELADO</strong><p>{header.cancellationDate ? formatDate(header.cancellationDate) : ""} · {header.cancellationReason}</p></div> : null}
+    <header className="flex flex-wrap items-start justify-between gap-4 border-b border-border pb-4">
+      <div><p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">DukeERP · Inventario</p><h2 className="mt-1 text-xl font-bold">{header.typeName}</h2><p className="mt-2 text-sm">Almacén: {header.warehouseName || header.warehouseId}</p><p className="text-sm">Sucursal: {header.branch}</p></div>
+      <div className="text-right"><strong className="font-mono text-lg">{header.number}</strong><p className="text-sm">{formatDate(header.date)}</p><p className="text-sm">Referencia: {header.reference || "—"}</p></div>
+    </header>
+    <p className="my-4 text-sm"><strong>Concepto:</strong> {header.comment}</p>
+    {compact ? <div className="adjustment-ticket-lines text-xs"><div className="grid grid-cols-3 gap-2 border-y border-border py-2 text-right text-[10px] text-muted-foreground"><span className="text-left">Cant. / unidad</span><span>Precio</span><span>Importe</span></div>{lines.map((line, index) => <div key={`${line.order}-${index}`} className="break-inside-avoid border-b border-border py-3"><p><span className="font-mono">{line.productId}</span> · {line.description}</p><div className="mt-2 grid grid-cols-3 gap-2 text-right tabular-nums"><span className="text-left">{quantities.format(line.quantity)} {line.unit}</span><span className="whitespace-nowrap">{money.format(line.unitPrice)}</span><strong className="whitespace-nowrap">{money.format(line.amount)}</strong></div></div>)}</div> : <div className="overflow-x-auto"><table className="adjustment-document-table w-full text-left text-sm"><thead className="border-y border-border text-xs text-muted-foreground"><tr><th className="py-2 pr-2">Código / descripción</th><th className="p-2">Unidad</th><th className="p-2 text-right">Cantidad</th><th className="p-2 text-right">Precio</th><th className="py-2 pl-2 text-right">Importe</th></tr></thead><tbody className="divide-y divide-border">{lines.map((line, index) => <tr key={`${line.order}-${index}`}><td className="py-2 pr-2"><span className="font-mono text-xs text-muted-foreground">{line.productId}</span><p>{line.description}</p></td><td className="p-2">{line.unit}</td><td className="p-2 text-right tabular-nums">{quantities.format(line.quantity)}</td><td className="p-2 text-right tabular-nums">{money.format(line.unitPrice)}</td><td className="py-2 pl-2 text-right tabular-nums">{money.format(line.amount)}</td></tr>)}</tbody></table></div>}
+    <div className="mt-5 flex justify-end gap-6 border-t border-border pt-4"><strong>Total</strong><strong className="text-xl tabular-nums">{money.format(header.total)}</strong></div>
+    <footer className="mt-12 flex justify-between gap-8 text-center text-xs text-muted-foreground"><span className="w-1/2 border-t border-slate-400 pt-2">Preparado por</span><span className="w-1/2 border-t border-slate-400 pt-2">Recibido por</span></footer>
+  </>;
+}

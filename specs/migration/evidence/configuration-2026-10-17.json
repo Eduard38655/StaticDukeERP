@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-17",
+  "aliases": [
+    "Duke",
+    "Duke2",
+    "Duke_comun"
+  ],
+  "baseMatchesPreviousProduction": true,
+  "developmentSha256": "51d6d2084a9bc4a0c55a97018eec9838b046733d6d67c805ff3692148da915cc",
+  "developmentUnchanged": true,
+  "productionSourceExists": false,
+  "databaseConnectionsAttempted": false,
+  "publishProfile": "FolderProfile",
+  "publishDirectory": "src/Presentation/Api/DukeERP.Api/bin/config17-publish",
+  "publishBaseIdentical": true,
+  "publishContainsDevelopment": false,
+  "obsoleteProductionFixtureRemoved": true,
+  "webConfigXmlValid": true,
+  "hostingModel": "inprocess",
+  "processPath": "dotnet",
+  "environmentVariables": {
+    "ASPNETCORE_ENVIRONMENT": "Production",
+    "OpenApi__AllowAnonymous": "true"
+  },
+  "iisDeployed": false,
+  "secondPublishProfile": {
+    "name": "FolderProfile1",
+    "baseIdentical": true,
+    "environmentFilesExcluded": true,
+    "processPath": "dotnet",
+    "arguments": ".\\DukeERP.Api.dll",
+    "environmentVariables": {
+      "ASPNETCORE_ENVIRONMENT": "Production",
+      "OpenApi__AllowAnonymous": "true"
+    }
+  },
+  "verification": {
+    "testExitCode": 0,
+    "backendPassed": 205,
+    "backendSkipped": 5,
+    "frontendPassed": 173,
+    "buildExitCode": 0,
+    "lintExitCode": 0,
+    "publishExitCode": 0,
+    "secondPublishExitCode": 0
+  }
+}

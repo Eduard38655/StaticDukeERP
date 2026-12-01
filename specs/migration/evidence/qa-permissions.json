@@ -1,0 +1,82 @@
+[
+  {
+    "scenario": {
+      "permissions": "none",
+      "authenticated": true,
+      "mustChangePassword": false,
+      "path": "/inventario/pedido"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/pedido\",\"text\":\"Acceso denegado\\n\\nNo tienes permiso para esta página.\\n\\nVolver al inicio\",\"mutations\":[]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "scenario": {
+      "permissions": "none",
+      "authenticated": true,
+      "mustChangePassword": false,
+      "path": "/inventario/cotizacion"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/cotizacion\",\"text\":\"Acceso denegado\\n\\nNo tienes permiso para esta página.\\n\\nVolver al inicio\",\"mutations\":[]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "scenario": {
+      "permissions": "consultOnly",
+      "authenticated": true,
+      "mustChangePassword": false,
+      "path": "/inventario/pedido/GQA000001/imprimir"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/pedido/GQA000001/imprimir\",\"text\":\"Acceso denegado\\n\\nNo tienes permiso para esta página.\\n\\nVolver al inicio\",\"mutations\":[]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "scenario": {
+      "permissions": "all",
+      "authenticated": true,
+      "mustChangePassword": true,
+      "path": "/inventario/cotizacion"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/cambiar-clave\",\"text\":\"Cambiar clave\\n\\nDebes cambiar tu clave para acceder al sistema.\\n\\nClave actual\\nNueva clave\\n\\nEntre 4 y 128 caracteres. Los espacios forman parte de la clave.\\n\\nConfirmar nueva clave\\nGuardar clave\\nCerrar sesión\",\"mutations\":[]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "scenario": {
+      "permissions": "all",
+      "authenticated": false,
+      "mustChangePassword": false,
+      "path": "/inventario/pedido"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/\",\"text\":\"D\\n\\nDUKEERP\\n\\nACCESO SEGURO\\n\\nBienvenido de nuevo\\n\\nIngresa a tu cuenta empresarial para continuar.\\n\\nCorreo electrónico o usuario\\nContraseña\\nCrear una cuenta\\n/\\n¿Olvidaste tu contraseña?\\nEntrar al sistema\\n\\nTu información está protegida y cifrada.\",\"mutations\":[]}\n```"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,510 @@
+{
+  "checkedDate": "2026-10-23",
+  "source": "Actual MCP calls; alias Duke resolved L/duke by coordinator",
+  "sqlReadOnly": true,
+  "menuSearches": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"cantidad\":0,\"filas\":[]}"
+          }
+        ],
+        "structuredContent": {
+          "cantidad": 0,
+          "filas": []
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"cantidad\":0,\"filas\":[]}"
+          }
+        ],
+        "structuredContent": {
+          "cantidad": 0,
+          "filas": []
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"cantidad\":0,\"filas\":[]}"
+          }
+        ],
+        "structuredContent": {
+          "cantidad": 0,
+          "filas": []
+        }
+      }
+    }
+  ],
+  "configurationMenu": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"cantidad\":2,\"filas\":[{\"numreg\":\"18\",\"desreg\":\"CONFIGURACION CTAS CONTABLES\",\"nommen\":\"invpro\",\"numfil\":\"16\",\"tipreg\":\"2\",\"modreg\":\"1\",\"nompro\":\"invprocuentas\",\"ordreg\":\"13\"},{\"numreg\":\"118\",\"desreg\":\"MOVIMIENTOS POR FACTURAS\",\"nommen\":\"cxccon\",\"numfil\":\"10\",\"tipreg\":\"4\",\"modreg\":\"2\",\"nompro\":\"cxcconmovimientofacturas\",\"ordreg\":\"8\"}]}"
+        }
+      ],
+      "structuredContent": {
+        "cantidad": 2,
+        "filas": [
+          {
+            "numreg": "18",
+            "desreg": "CONFIGURACION CTAS CONTABLES",
+            "nommen": "invpro",
+            "numfil": "16",
+            "tipreg": "2",
+            "modreg": "1",
+            "nompro": "invprocuentas",
+            "ordreg": "13"
+          },
+          {
+            "numreg": "118",
+            "desreg": "MOVIMIENTOS POR FACTURAS",
+            "nommen": "cxccon",
+            "numfil": "10",
+            "tipreg": "4",
+            "modreg": "2",
+            "nompro": "cxcconmovimientofacturas",
+            "ordreg": "8"
+          }
+        ]
+      }
+    }
+  },
+  "accountMenu": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"cantidad\":5,\"filas\":[{\"numreg\":\"55\",\"desreg\":\"ESTADO DE CUENTAS\",\"nommen\":\"cxcrep\",\"numfil\":\"7\",\"tipreg\":\"3\",\"modreg\":\"2\",\"nompro\":\"cxcrepestado\",\"ordreg\":\"6\"},{\"numreg\":\"400\",\"desreg\":\"CUENTAS BANCARIAS\",\"nommen\":\"banarc\",\"numfil\":\"1\",\"tipreg\":\"1\",\"modreg\":\"4\",\"nompro\":\"banmancuentas\",\"ordreg\":\"1\"},{\"numreg\":\"600\",\"desreg\":\"Cat\\u00E1logo de cuentas\",\"nommen\":\"conarc\",\"numfil\":\"1\",\"tipreg\":\"1\",\"modreg\":\"6\",\"nompro\":\"conarccatalogo\",\"ordreg\":\"1\"},{\"numreg\":\"651\",\"desreg\":\"Cat\\u00E1logo de cuentas\",\"nommen\":\"conrep\",\"numfil\":\"1\",\"tipreg\":\"3\",\"modreg\":\"6\",\"nompro\":\"conrepcatalogo\",\"ordreg\":\"1\"},{\"numreg\":\"655\",\"desreg\":\"Actividad de cuentas\",\"nommen\":\"conrep\",\"numfil\":\"7\",\"tipreg\":\"3\",\"modreg\":\"6\",\"nompro\":\"conrepactividad\",\"ordreg\":\"5\"}]}"
+        }
+      ],
+      "structuredContent": {
+        "cantidad": 5,
+        "filas": [
+          {
+            "numreg": "55",
+            "desreg": "ESTADO DE CUENTAS",
+            "nommen": "cxcrep",
+            "numfil": "7",
+            "tipreg": "3",
+            "modreg": "2",
+            "nompro": "cxcrepestado",
+            "ordreg": "6"
+          },
+          {
+            "numreg": "400",
+            "desreg": "CUENTAS BANCARIAS",
+            "nommen": "banarc",
+            "numfil": "1",
+            "tipreg": "1",
+            "modreg": "4",
+            "nompro": "banmancuentas",
+            "ordreg": "1"
+          },
+          {
+            "numreg": "600",
+            "desreg": "Catálogo de cuentas",
+            "nommen": "conarc",
+            "numfil": "1",
+            "tipreg": "1",
+            "modreg": "6",
+            "nompro": "conarccatalogo",
+            "ordreg": "1"
+          },
+          {
+            "numreg": "651",
+            "desreg": "Catálogo de cuentas",
+            "nommen": "conrep",
+            "numfil": "1",
+            "tipreg": "3",
+            "modreg": "6",
+            "nompro": "conrepcatalogo",
+            "ordreg": "1"
+          },
+          {
+            "numreg": "655",
+            "desreg": "Actividad de cuentas",
+            "nommen": "conrep",
+            "numfil": "7",
+            "tipreg": "3",
+            "modreg": "6",
+            "nompro": "conrepactividad",
+            "ordreg": "5"
+          }
+        ]
+      }
+    }
+  },
+  "schemas": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "[{\"orden\":1,\"nombre\":\"numero\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":2,\"nombre\":\"fecha\",\"tipo\":\"datetime\",\"longitudMaximaBytes\":8,\"precision\":23,\"escala\":3,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":3,\"nombre\":\"titulo1\",\"tipo\":\"nvarchar\",\"longitudMaximaBytes\":400,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":4,\"nombre\":\"titulo2\",\"tipo\":\"nvarchar\",\"longitudMaximaBytes\":400,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":5,\"nombre\":\"titulo3\",\"tipo\":\"nvarchar\",\"longitudMaximaBytes\":400,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false}]"
+          }
+        ],
+        "structuredContent": {
+          "result": [
+            {
+              "orden": 1,
+              "nombre": "numero",
+              "tipo": "int",
+              "longitudMaximaBytes": 4,
+              "precision": 10,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 2,
+              "nombre": "fecha",
+              "tipo": "datetime",
+              "longitudMaximaBytes": 8,
+              "precision": 23,
+              "escala": 3,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 3,
+              "nombre": "titulo1",
+              "tipo": "nvarchar",
+              "longitudMaximaBytes": 400,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 4,
+              "nombre": "titulo2",
+              "tipo": "nvarchar",
+              "longitudMaximaBytes": 400,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 5,
+              "nombre": "titulo3",
+              "tipo": "nvarchar",
+              "longitudMaximaBytes": 400,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "[{\"orden\":1,\"nombre\":\"numero\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":2,\"nombre\":\"orden\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":3,\"nombre\":\"tipo\",\"tipo\":\"nchar\",\"longitudMaximaBytes\":40,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":4,\"nombre\":\"codcue\",\"tipo\":\"varchar\",\"longitudMaximaBytes\":200,\"precision\":0,\"escala\":0,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":5,\"nombre\":\"descue\",\"tipo\":\"nvarchar\",\"longitudMaximaBytes\":400,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":6,\"nombre\":\"negrita\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":7,\"nombre\":\"subrayado\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":8,\"nombre\":\"imprimir\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":9,\"nombre\":\"valor\",\"tipo\":\"nvarchar\",\"longitudMaximaBytes\":100,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false}]"
+          }
+        ],
+        "structuredContent": {
+          "result": [
+            {
+              "orden": 1,
+              "nombre": "numero",
+              "tipo": "int",
+              "longitudMaximaBytes": 4,
+              "precision": 10,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 2,
+              "nombre": "orden",
+              "tipo": "int",
+              "longitudMaximaBytes": 4,
+              "precision": 10,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 3,
+              "nombre": "tipo",
+              "tipo": "nchar",
+              "longitudMaximaBytes": 40,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 4,
+              "nombre": "codcue",
+              "tipo": "varchar",
+              "longitudMaximaBytes": 200,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": true,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 5,
+              "nombre": "descue",
+              "tipo": "nvarchar",
+              "longitudMaximaBytes": 400,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 6,
+              "nombre": "negrita",
+              "tipo": "int",
+              "longitudMaximaBytes": 4,
+              "precision": 10,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 7,
+              "nombre": "subrayado",
+              "tipo": "int",
+              "longitudMaximaBytes": 4,
+              "precision": 10,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 8,
+              "nombre": "imprimir",
+              "tipo": "int",
+              "longitudMaximaBytes": 4,
+              "precision": 10,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 9,
+              "nombre": "valor",
+              "tipo": "nvarchar",
+              "longitudMaximaBytes": 100,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "[{\"orden\":1,\"nombre\":\"codtip\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":true},{\"orden\":2,\"nombre\":\"destip\",\"tipo\":\"varchar\",\"longitudMaximaBytes\":150,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":3,\"nombre\":\"cueinv\",\"tipo\":\"char\",\"longitudMaximaBytes\":25,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":4,\"nombre\":\"cuecos\",\"tipo\":\"char\",\"longitudMaximaBytes\":25,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":5,\"nombre\":\"nulo\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false}]"
+          }
+        ],
+        "structuredContent": {
+          "result": [
+            {
+              "orden": 1,
+              "nombre": "codtip",
+              "tipo": "int",
+              "longitudMaximaBytes": 4,
+              "precision": 10,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": true
+            },
+            {
+              "orden": 2,
+              "nombre": "destip",
+              "tipo": "varchar",
+              "longitudMaximaBytes": 150,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 3,
+              "nombre": "cueinv",
+              "tipo": "char",
+              "longitudMaximaBytes": 25,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 4,
+              "nombre": "cuecos",
+              "tipo": "char",
+              "longitudMaximaBytes": 25,
+              "precision": 0,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            },
+            {
+              "orden": 5,
+              "nombre": "nulo",
+              "tipo": "int",
+              "longitudMaximaBytes": 4,
+              "precision": 10,
+              "escala": 0,
+              "permiteNulos": false,
+              "esIdentidad": false,
+              "esClavePrimaria": false
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "programSearches": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"cantidad\":2,\"filas\":[{\"numreg\":\"600\",\"desreg\":\"Cat\\u00E1logo de cuentas\",\"nommen\":\"conarc\",\"numfil\":\"1\",\"tipreg\":\"1\",\"modreg\":\"6\",\"nompro\":\"conarccatalogo\",\"ordreg\":\"1\"},{\"numreg\":\"601\",\"desreg\":\"Tipos de Transacci\\u00F3n\",\"nommen\":\"conarc\",\"numfil\":\"3\",\"tipreg\":\"1\",\"modreg\":\"6\",\"nompro\":\"conarctipos\",\"ordreg\":\"2\"}]}"
+          }
+        ],
+        "structuredContent": {
+          "cantidad": 2,
+          "filas": [
+            {
+              "numreg": "600",
+              "desreg": "Catálogo de cuentas",
+              "nommen": "conarc",
+              "numfil": "1",
+              "tipreg": "1",
+              "modreg": "6",
+              "nompro": "conarccatalogo",
+              "ordreg": "1"
+            },
+            {
+              "numreg": "601",
+              "desreg": "Tipos de Transacción",
+              "nommen": "conarc",
+              "numfil": "3",
+              "tipreg": "1",
+              "modreg": "6",
+              "nompro": "conarctipos",
+              "ordreg": "2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"cantidad\":1,\"filas\":[{\"numreg\":\"55\",\"desreg\":\"ESTADO DE CUENTAS\",\"nommen\":\"cxcrep\",\"numfil\":\"7\",\"tipreg\":\"3\",\"modreg\":\"2\",\"nompro\":\"cxcrepestado\",\"ordreg\":\"6\"}]}"
+          }
+        ],
+        "structuredContent": {
+          "cantidad": 1,
+          "filas": [
+            {
+              "numreg": "55",
+              "desreg": "ESTADO DE CUENTAS",
+              "nommen": "cxcrep",
+              "numfil": "7",
+              "tipreg": "3",
+              "modreg": "2",
+              "nompro": "cxcrepestado",
+              "ordreg": "6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"cantidad\":0,\"filas\":[]}"
+          }
+        ],
+        "structuredContent": {
+          "cantidad": 0,
+          "filas": []
+        }
+      }
+    }
+  ],
+  "periodCounterexample": {
+    "cantidad": 1,
+    "filas": [
+      {
+        "numper": "1",
+        "Ordper": "1",
+        "desper": "Enero          ",
+        "fecini": "01/01/2015 00:00:00",
+        "fecfin": "01/31/2015 00:00:00",
+        "estper": "0"
+      }
+    ]
+  },
+  "rea": {
+    "evidenceId": "ev_69de3ea29649132a6122ceed741977a7ce56e232aa052ba26e74c608f3ff707c",
+    "path": "C:\\Sistema_SPS\\duke4.exe",
+    "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763",
+    "version": "6.5.0",
+    "method": "inspect_pe_resources",
+    "limitation": "Static PE resources do not recover FoxPro form business rules; no runtime execution"
+  }
+}

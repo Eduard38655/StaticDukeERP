@@ -1,0 +1,122 @@
+{
+    "scenario":  {
+                     "permissions":  "createOnly",
+                     "failSave":  false,
+                     "delayMs":  1500,
+                     "emptyProducts":  false,
+                     "authenticated":  true,
+                     "mustChangePassword":  false,
+                     "reset":  true
+                 },
+    "saveCount":  1,
+    "requests":  [
+                     {
+                         "method":  "GET",
+                         "path":  "/api/users/session",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/users/session",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/sales-orders/next-number",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/sales-orders/customers",
+                         "search":  "?search=\u0026searchBy=nombre\u0026page=1\u0026pageSize=25",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/customers/catalogs",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/sales-orders/formats",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/inventario/obtener-items",
+                         "search":  "?search=\u0026page=1\u0026pageSize=20",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/sales-orders/customers",
+                         "search":  "?search=9001\u0026searchBy=codigo\u0026page=1\u0026pageSize=25",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/users/csrf",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "POST",
+                         "path":  "/api/sales-orders",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/sales-orders/next-number",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/sales-orders/customers",
+                         "search":  "?search=\u0026searchBy=nombre\u0026page=1\u0026pageSize=25",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/customers/catalogs",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/sales-orders/formats",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/inventario/obtener-items",
+                         "search":  "?search=\u0026page=1\u0026pageSize=20",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "POST",
+                         "path":  "/api/sales-orders",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/sales-orders/next-number",
+                         "search":  "",
+                         "synthetic":  true
+                     },
+                     {
+                         "method":  "GET",
+                         "path":  "/api/users/session",
+                         "search":  "",
+                         "synthetic":  true
+                     }
+                 ]
+}

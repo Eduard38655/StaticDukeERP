@@ -1,0 +1,104 @@
+{
+  "checkedUtc": "2026-10-23 13:40:37 UTC",
+  "scope": "Explicit LocalDB connection correction supplied by owner; accounting investigation remains SQL read-only",
+  "configurationSource": "Existing appsettings.Development.json matching explicitly selected endpoint/options; not modified; credentials never exported",
+  "selectedTarget": {
+    "server": "(localdb)\\MSSQLLocalDB",
+    "databases": [
+      "duke",
+      "duke2",
+      "duke_comun"
+    ],
+    "authentication": "SQL",
+    "instanceRunning": true,
+    "localDbUtilityVersion": "17.0.4025.3"
+  },
+  "connectionOptionsVerified": {
+    "integratedSecurity": false,
+    "persistSecurityInfo": false,
+    "pooling": true,
+    "multipleActiveResultSets": false,
+    "encrypt": false,
+    "trustServerCertificate": false,
+    "applicationName": "DukeERP.Api",
+    "connectTimeoutSeconds": 15
+  },
+  "attempts": [
+    {
+      "database": "duke",
+      "opened": false,
+      "clientError": 18456,
+      "clientState": 1,
+      "serverLogError": 18456,
+      "serverLogSeverity": 14,
+      "serverLogState": 5,
+      "reasonCategory": "login_name_not_found",
+      "businessCommandsExecuted": false
+    },
+    {
+      "database": "duke2",
+      "opened": false,
+      "clientError": 18456,
+      "clientState": 1,
+      "serverLogError": 18456,
+      "serverLogSeverity": 14,
+      "serverLogState": 5,
+      "reasonCategory": "login_name_not_found",
+      "businessCommandsExecuted": false
+    },
+    {
+      "database": "duke_comun",
+      "opened": false,
+      "clientError": 18456,
+      "clientState": 1,
+      "serverLogError": 18456,
+      "serverLogSeverity": 14,
+      "serverLogState": 5,
+      "reasonCategory": "login_name_not_found",
+      "businessCommandsExecuted": false
+    }
+  ],
+  "serverLogDiagnostics": {
+    "source": "LocalDB error.log; numeric diagnostics/category only; raw log and login identities excluded",
+    "timestamps": [
+      "2026-10-23 09:38:43.30",
+      "2026-10-23 09:38:43.46",
+      "2026-10-23 09:38:43.48"
+    ]
+  },
+  "mcp": {
+    "aliases": [
+      {
+        "alias": "Duke",
+        "server": "L",
+        "database": "duke"
+      },
+      {
+        "alias": "Duke2",
+        "server": "L",
+        "database": "duke2"
+      },
+      {
+        "alias": "Duke_comun",
+        "server": "L",
+        "database": "duke_comun"
+      }
+    ],
+    "available": true,
+    "version": "17.0.1145.4",
+    "sameInstanceAsSelectedTarget": false
+  },
+  "actionsNotTaken": [
+    "No login or permission created or modified",
+    "No database data or schema changed",
+    "No configuration/User Secrets modified",
+    "No Windows authentication or different SQL endpoint substituted"
+  ],
+  "nextDecision": "Owner connection preference requested: selected LocalDB with Windows authentication, MCP instance L, or another valid SQL connection",
+  "limitations": [
+    "No SQL metadata query completed against the selected LocalDB using the supplied SQL authentication.",
+    "LocalDB utility identity and authentication log do not prove that the three databases exist or expose accounting contracts.",
+    "MCP metadata from L is not evidence for LocalDB."
+  ],
+  "diagnosticNote": "An unnecessary PowerShell property assignment for timeout was rejected; the configured timeout already matched 15 seconds and connection.Open was attempted on each unmodified selected configuration. This scripting error is separate from the observed SQL authentication failures."
+}

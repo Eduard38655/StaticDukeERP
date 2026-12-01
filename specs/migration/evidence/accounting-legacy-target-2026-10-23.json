@@ -1,0 +1,33 @@
+{
+  "checkedUtc": "2026-10-23T13:21:21.203Z",
+  "source": "C:\\Sistema_SPS\\configuracion.DBF; read allowed server/database fields only",
+  "authority": "shipped-artifact; static configuration, effective runtime unobserved",
+  "records": [
+    {
+      "record": 1,
+      "server": ".",
+      "database": "duke"
+    },
+    {
+      "record": 2,
+      "server": ".",
+      "database": "duke2"
+    }
+  ],
+  "entrypointScan": {
+    "files": [
+      "main.PRG",
+      "main_old.PRG"
+    ],
+    "identifiers": [
+      "genmenprincipal",
+      "invmanentrada"
+    ],
+    "requestedServerOrInstanceLiteralFound": false
+  },
+  "limitations": [
+    "No configuration modified, no process launched, no credentials or employee/customer fields exported.",
+    "Static server names do not prove effective runtime connection.",
+    "The user-selected direct fallback remains SERVER1\\VILLA_LUBRI_NEW; no substitution was made."
+  ]
+}

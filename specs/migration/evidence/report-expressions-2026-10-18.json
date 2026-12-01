@@ -1,0 +1,1759 @@
+{
+  "date": "2026-10-18",
+  "tool": "FoxLift 0.9.3 DBF Table/records, offline read only",
+  "commit": "b6e14406db5dcdf024e3b869a64d99c9caeb1747",
+  "scope": "Report names containing cuadre/compr/orden/inicial; only nondeleted OBJTYPE5/8 EXPR, no ENVIRON, no execution",
+  "broader_probe": {
+    "reports_scanned": 217,
+    "tokens": [
+      "canant",
+      "conant",
+      "canord",
+      "preord",
+      "totcua",
+      "conuni",
+      "tipord",
+      "tipitb"
+    ],
+    "matches": [
+      {
+        "file": "invrepordenes002.FRX",
+        "expressions": [
+          "canord",
+          "preord",
+          "canord * preord",
+          "canord * preord"
+        ]
+      }
+    ]
+  },
+  "reports": [
+    {
+      "path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepcompras001.FRX",
+      "sha256": "fa2aee52cda8969f0094825308f4a54d4a79c611722b4dda86a34a1519edcc85",
+      "memo_available": true,
+      "expressions": [
+        {
+          "record": 7,
+          "type": 8,
+          "expression": "'LISTADO DE COMPRAS'"
+        },
+        {
+          "record": 8,
+          "type": 8,
+          "expression": "_NomEmp"
+        },
+        {
+          "record": 9,
+          "type": 8,
+          "expression": "'Fecha..: ' + dtoc(_FecSis)"
+        },
+        {
+          "record": 10,
+          "type": 8,
+          "expression": "'Hora....: ' + Hora(Time())"
+        },
+        {
+          "record": 11,
+          "type": 8,
+          "expression": "'P\u00e1gina.: ' + Alltrim(Str(_pageno)) + \"/\" + Alltrim(Str(_pagetotal))"
+        },
+        {
+          "record": 12,
+          "type": 8,
+          "expression": "_TelEmp"
+        },
+        {
+          "record": 13,
+          "type": 8,
+          "expression": "'Compra'"
+        },
+        {
+          "record": 14,
+          "type": 8,
+          "expression": "NumFac"
+        },
+        {
+          "record": 15,
+          "type": 8,
+          "expression": "'Compras Activas:'"
+        },
+        {
+          "record": 16,
+          "type": 8,
+          "expression": "'C   O   N   T   I   N   U   A   => '"
+        },
+        {
+          "record": 17,
+          "type": 8,
+          "expression": "cMTitulo2"
+        },
+        {
+          "record": 18,
+          "type": 8,
+          "expression": "'N U L O'"
+        },
+        {
+          "record": 19,
+          "type": 8,
+          "expression": "'Sub.'"
+        },
+        {
+          "record": 22,
+          "type": 8,
+          "expression": "'Fecha'"
+        },
+        {
+          "record": 23,
+          "type": 8,
+          "expression": "'Referencia'"
+        },
+        {
+          "record": 24,
+          "type": 8,
+          "expression": "'Suplidor'"
+        },
+        {
+          "record": 25,
+          "type": 8,
+          "expression": "'NCF'"
+        },
+        {
+          "record": 26,
+          "type": 8,
+          "expression": "FecFac"
+        },
+        {
+          "record": 27,
+          "type": 8,
+          "expression": "RefFac"
+        },
+        {
+          "record": 28,
+          "type": 8,
+          "expression": "NomSup"
+        },
+        {
+          "record": 29,
+          "type": 8,
+          "expression": "ncffac"
+        },
+        {
+          "record": 30,
+          "type": 8,
+          "expression": "Subtot"
+        },
+        {
+          "record": 31,
+          "type": 8,
+          "expression": "'Flete'"
+        },
+        {
+          "record": 32,
+          "type": 8,
+          "expression": "TotFle"
+        },
+        {
+          "record": 33,
+          "type": 8,
+          "expression": "'Itbis'"
+        },
+        {
+          "record": 34,
+          "type": 8,
+          "expression": "TotItb"
+        },
+        {
+          "record": 35,
+          "type": 8,
+          "expression": "'Total'"
+        },
+        {
+          "record": 36,
+          "type": 8,
+          "expression": "MTotFac"
+        },
+        {
+          "record": 37,
+          "type": 8,
+          "expression": "' Desc.'"
+        },
+        {
+          "record": 38,
+          "type": 8,
+          "expression": "TotDes"
+        },
+        {
+          "record": 39,
+          "type": 8,
+          "expression": "Alltrim(Str(MCanReg))"
+        },
+        {
+          "record": 40,
+          "type": 8,
+          "expression": "'Moneda'"
+        },
+        {
+          "record": 41,
+          "type": 8,
+          "expression": "abrmon"
+        },
+        {
+          "record": 42,
+          "type": 8,
+          "expression": "'TOTAL VENTAS  '+ ALLTRIM(lnmoneda1)"
+        },
+        {
+          "record": 43,
+          "type": 8,
+          "expression": "'TOTAL VENTAS  '+ ALLTRIM(lnmoneda2)"
+        },
+        {
+          "record": 44,
+          "type": 8,
+          "expression": "'(VALOR EN '+ALLTRIM(ABRMON )+')'"
+        },
+        {
+          "record": 51,
+          "type": 8,
+          "expression": "'Sub Total:'"
+        },
+        {
+          "record": 52,
+          "type": 8,
+          "expression": "'Flete:'"
+        },
+        {
+          "record": 53,
+          "type": 8,
+          "expression": "'Descuento:'"
+        },
+        {
+          "record": 54,
+          "type": 8,
+          "expression": "'Itbis:'"
+        },
+        {
+          "record": 55,
+          "type": 8,
+          "expression": "'Total:'"
+        },
+        {
+          "record": 56,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,TotFac,0)"
+        },
+        {
+          "record": 57,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,Totdes,0)"
+        },
+        {
+          "record": 58,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,TotItb,0)"
+        },
+        {
+          "record": 59,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,Subtot,0)"
+        },
+        {
+          "record": 60,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,TotFle,0)"
+        },
+        {
+          "record": 67,
+          "type": 8,
+          "expression": "'Sub Total:'"
+        },
+        {
+          "record": 68,
+          "type": 8,
+          "expression": "'Flete:'"
+        },
+        {
+          "record": 69,
+          "type": 8,
+          "expression": "'Descuento:'"
+        },
+        {
+          "record": 70,
+          "type": 8,
+          "expression": "'Itbis:'"
+        },
+        {
+          "record": 71,
+          "type": 8,
+          "expression": "'Total:'"
+        },
+        {
+          "record": 72,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,TotFac,0)"
+        },
+        {
+          "record": 73,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,Totdes,0)"
+        },
+        {
+          "record": 74,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,TotItb,0)"
+        },
+        {
+          "record": 75,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,Subtot,0)"
+        },
+        {
+          "record": 76,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,TotFle,0)"
+        }
+      ],
+      "memo_path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepcompras001.frt",
+      "memo_sha256": "df4eadedfde36d577d8d3831bbc07b04ea78bdb20ff2100d98618cac56c0a12e"
+    },
+    {
+      "path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepcompras002.FRX",
+      "sha256": "d885833dddb649f15eef431de3be5e8896ce252e3404578317c9039eb89807d1",
+      "memo_available": true,
+      "expressions": [
+        {
+          "record": 7,
+          "type": 8,
+          "expression": "'LISTADO DE COMPRAS'"
+        },
+        {
+          "record": 8,
+          "type": 8,
+          "expression": "_NomEmp"
+        },
+        {
+          "record": 9,
+          "type": 8,
+          "expression": "'Fecha..: ' + dtoc(_FecSis)"
+        },
+        {
+          "record": 10,
+          "type": 8,
+          "expression": "'Hora...: ' + Hora(Time())"
+        },
+        {
+          "record": 11,
+          "type": 8,
+          "expression": "'P\u00e1gina.: ' + Alltrim(Str(_pageno)) + \"/\" + Alltrim(Str(_pagetotal))"
+        },
+        {
+          "record": 12,
+          "type": 8,
+          "expression": "_TelEmp"
+        },
+        {
+          "record": 13,
+          "type": 8,
+          "expression": "'Compra'"
+        },
+        {
+          "record": 14,
+          "type": 8,
+          "expression": "NumFac"
+        },
+        {
+          "record": 15,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,TotFac,0)"
+        },
+        {
+          "record": 16,
+          "type": 8,
+          "expression": "'Compras Activas.:'"
+        },
+        {
+          "record": 17,
+          "type": 8,
+          "expression": "'C   O   N   T   I   N   U   A   => '"
+        },
+        {
+          "record": 18,
+          "type": 8,
+          "expression": "cMTitulo2"
+        },
+        {
+          "record": 19,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,TotFac-TotItb,0)"
+        },
+        {
+          "record": 20,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,TotItb,0)"
+        },
+        {
+          "record": 21,
+          "type": 8,
+          "expression": "'NULO'"
+        },
+        {
+          "record": 24,
+          "type": 8,
+          "expression": "'Fecha'"
+        },
+        {
+          "record": 25,
+          "type": 8,
+          "expression": "'Referencia'"
+        },
+        {
+          "record": 26,
+          "type": 8,
+          "expression": "'NCF'"
+        },
+        {
+          "record": 27,
+          "type": 8,
+          "expression": "'Suplidor'"
+        },
+        {
+          "record": 28,
+          "type": 8,
+          "expression": "'Importe'"
+        },
+        {
+          "record": 29,
+          "type": 8,
+          "expression": "'Itbis'"
+        },
+        {
+          "record": 30,
+          "type": 8,
+          "expression": "'Neto'"
+        },
+        {
+          "record": 31,
+          "type": 8,
+          "expression": "FecFac"
+        },
+        {
+          "record": 32,
+          "type": 8,
+          "expression": "RefFac"
+        },
+        {
+          "record": 33,
+          "type": 8,
+          "expression": "NCFFAC"
+        },
+        {
+          "record": 34,
+          "type": 8,
+          "expression": "NomSup"
+        },
+        {
+          "record": 35,
+          "type": 8,
+          "expression": "TotFac-TotItb"
+        },
+        {
+          "record": 36,
+          "type": 8,
+          "expression": "TotItb"
+        },
+        {
+          "record": 37,
+          "type": 8,
+          "expression": "MTotFac"
+        },
+        {
+          "record": 38,
+          "type": 8,
+          "expression": "Alltrim(Str(MCanReg))"
+        },
+        {
+          "record": 39,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,TotFac,0)"
+        },
+        {
+          "record": 40,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,TotFac-TotItb,0)"
+        },
+        {
+          "record": 41,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,TotItb,0)"
+        },
+        {
+          "record": 42,
+          "type": 8,
+          "expression": "'TOTAL COMPRAS  '+ ALLTRIM(lnmoneda1)"
+        },
+        {
+          "record": 43,
+          "type": 8,
+          "expression": "'TOTAL COMPRAS  '+ ALLTRIM(lnmoneda2)"
+        },
+        {
+          "record": 44,
+          "type": 8,
+          "expression": "'(VALOR EN '+ALLTRIM(ABRMON )+')'"
+        }
+      ],
+      "memo_path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepcompras002.frt",
+      "memo_sha256": "7b565821dc020f4efbdc5c3e518cc9280230e6216e0a077a45aa32096de5b31f"
+    },
+    {
+      "path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepcuadre001.frx",
+      "sha256": "ba7cba43064af634b918d518b02c1047f4d92298ebf9f64056d4a28661ca28a0",
+      "memo_available": true,
+      "expressions": [
+        {
+          "record": 7,
+          "type": 8,
+          "expression": "'Efectivo:'"
+        },
+        {
+          "record": 8,
+          "type": 8,
+          "expression": "'Sub Total:'"
+        },
+        {
+          "record": 10,
+          "type": 8,
+          "expression": "'Cuadre Diario'"
+        },
+        {
+          "record": 11,
+          "type": 8,
+          "expression": "_NomEmp"
+        },
+        {
+          "record": 12,
+          "type": 8,
+          "expression": "'Fecha..: ' + dtoc(_FecSis)"
+        },
+        {
+          "record": 13,
+          "type": 8,
+          "expression": "'Hora...: '   + Hora(Time())"
+        },
+        {
+          "record": 14,
+          "type": 8,
+          "expression": "'P\u00e1gina.: ' + Alltrim(Str(_pageno)) + \"/\" + Alltrim(Str(_pagetotal))"
+        },
+        {
+          "record": 15,
+          "type": 8,
+          "expression": "_TelEmp"
+        },
+        {
+          "record": 16,
+          "type": 8,
+          "expression": "'Venta de Contado:'"
+        },
+        {
+          "record": 17,
+          "type": 8,
+          "expression": "'C   O   N   T   I   N   U   A   => '"
+        },
+        {
+          "record": 18,
+          "type": 8,
+          "expression": "cMTitulo2"
+        },
+        {
+          "record": 19,
+          "type": 8,
+          "expression": "'Venta a Cr\u00e9dito:'"
+        },
+        {
+          "record": 20,
+          "type": 8,
+          "expression": "'Recibos Ingresos:'"
+        },
+        {
+          "record": 21,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=1,total,0)"
+        },
+        {
+          "record": 22,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=2,total,0)"
+        },
+        {
+          "record": 23,
+          "type": 8,
+          "expression": "'Otros Ingresos:'"
+        },
+        {
+          "record": 24,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=4,total,0)"
+        },
+        {
+          "record": 25,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac<8, totefe,0)"
+        },
+        {
+          "record": 26,
+          "type": 8,
+          "expression": "'Cheques:'"
+        },
+        {
+          "record": 27,
+          "type": 8,
+          "expression": "'Tarjetas:'"
+        },
+        {
+          "record": 28,
+          "type": 8,
+          "expression": "IIf(Nulo=0, totche,0)"
+        },
+        {
+          "record": 29,
+          "type": 8,
+          "expression": "IIf(Nulo=0, tottar,0)"
+        },
+        {
+          "record": 30,
+          "type": 8,
+          "expression": "MTotal_Monedas"
+        },
+        {
+          "record": 31,
+          "type": 8,
+          "expression": "'NULO'"
+        },
+        {
+          "record": 32,
+          "type": 8,
+          "expression": "'Cobro Adelantado:'"
+        },
+        {
+          "record": 33,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=5,total,0)"
+        },
+        {
+          "record": 34,
+          "type": 8,
+          "expression": "'Total RD$ :'"
+        },
+        {
+          "record": 35,
+          "type": 8,
+          "expression": "'Dev. Efectivo:'"
+        },
+        {
+          "record": 36,
+          "type": 8,
+          "expression": "Mtotal_Dev_Efectivo"
+        },
+        {
+          "record": 37,
+          "type": 8,
+          "expression": "'Dev. y/o Cr\u00e9dito:'"
+        },
+        {
+          "record": 38,
+          "type": 8,
+          "expression": "MTotal_Dev_Creditos"
+        },
+        {
+          "record": 39,
+          "type": 8,
+          "expression": "'Rec. Egreso:'"
+        },
+        {
+          "record": 40,
+          "type": 8,
+          "expression": "Mtotal_Rec_Egresos"
+        },
+        {
+          "record": 41,
+          "type": 8,
+          "expression": "'Total Egresos:'"
+        },
+        {
+          "record": 42,
+          "type": 8,
+          "expression": "Mtotal_Dev_Efectivo + Mtotal_Rec_Egresos + Mtotal_Pago_Credito"
+        },
+        {
+          "record": 43,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=0,(totefe+totche+tottar+tottra +totade),0)"
+        },
+        {
+          "record": 44,
+          "type": 8,
+          "expression": "MTotal_Monedas - Mtotal_Dev_Efectivo -  Mtotal_Rec_Egresos - Mtotal_Pago_Credito"
+        },
+        {
+          "record": 45,
+          "type": 8,
+          "expression": "'Pag. Cr\u00e9dito:'"
+        },
+        {
+          "record": 46,
+          "type": 8,
+          "expression": "Mtotal_Pago_Credito"
+        },
+        {
+          "record": 47,
+          "type": 8,
+          "expression": "'Transf.:'"
+        },
+        {
+          "record": 48,
+          "type": 8,
+          "expression": "IIf(Nulo=0, tottra,0)"
+        },
+        {
+          "record": 49,
+          "type": 8,
+          "expression": "'Cred. Voucher:'"
+        },
+        {
+          "record": 50,
+          "type": 8,
+          "expression": "IIf(Nulo=0, totade,0)"
+        },
+        {
+          "record": 51,
+          "type": 8,
+          "expression": "'Documento '"
+        },
+        {
+          "record": 52,
+          "type": 8,
+          "expression": "'Fecha '"
+        },
+        {
+          "record": 53,
+          "type": 8,
+          "expression": "'Cliente '"
+        },
+        {
+          "record": 54,
+          "type": 8,
+          "expression": "'Tipo'"
+        },
+        {
+          "record": 55,
+          "type": 8,
+          "expression": "'Neto '"
+        },
+        {
+          "record": 56,
+          "type": 8,
+          "expression": "'Pago'"
+        },
+        {
+          "record": 59,
+          "type": 8,
+          "expression": "Numero"
+        },
+        {
+          "record": 60,
+          "type": 8,
+          "expression": "Dtoc(Fecha)"
+        },
+        {
+          "record": 61,
+          "type": 8,
+          "expression": "Substr(cliente,1,35)"
+        },
+        {
+          "record": 62,
+          "type": 8,
+          "expression": "TIPO"
+        },
+        {
+          "record": 63,
+          "type": 8,
+          "expression": "Total"
+        },
+        {
+          "record": 64,
+          "type": 8,
+          "expression": "IIf(Nulo=1,' ',NotPag)"
+        }
+      ],
+      "memo_path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepcuadre001.frt",
+      "memo_sha256": "bd36fb31e17450ec03f9b7f0f36fb382ed556602f01d075a730cb154b3100c06"
+    },
+    {
+      "path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepcuadre002.frx",
+      "sha256": "6309dafb4350f67f5ba211e21e70f61718d7e947224aa23bfb82b2e72ad8b107",
+      "memo_available": true,
+      "expressions": [
+        {
+          "record": 7,
+          "type": 8,
+          "expression": "IIf(Nulo=1,' ',NotPag)"
+        },
+        {
+          "record": 8,
+          "type": 8,
+          "expression": "'Efectivo:'"
+        },
+        {
+          "record": 9,
+          "type": 8,
+          "expression": "'Sub Total:'"
+        },
+        {
+          "record": 11,
+          "type": 8,
+          "expression": "'CUADRE DIARIO'"
+        },
+        {
+          "record": 12,
+          "type": 8,
+          "expression": "_NomEmp"
+        },
+        {
+          "record": 13,
+          "type": 8,
+          "expression": "'Fecha..: ' + dtoc(_FecSis)"
+        },
+        {
+          "record": 14,
+          "type": 8,
+          "expression": "'Hora....: ' + Hora(Time())"
+        },
+        {
+          "record": 15,
+          "type": 8,
+          "expression": "'P\u00e1gina.: ' + Alltrim(Str(_pageno)) + \"/\" + Alltrim(Str(_pagetotal))"
+        },
+        {
+          "record": 16,
+          "type": 8,
+          "expression": "_TelEmp"
+        },
+        {
+          "record": 17,
+          "type": 8,
+          "expression": "'Documento'"
+        },
+        {
+          "record": 18,
+          "type": 8,
+          "expression": "Numero"
+        },
+        {
+          "record": 19,
+          "type": 8,
+          "expression": "'Venta de Contado:'"
+        },
+        {
+          "record": 20,
+          "type": 8,
+          "expression": "'C   O   N   T   I   N   U   A   => '"
+        },
+        {
+          "record": 21,
+          "type": 8,
+          "expression": "cMTitulo2"
+        },
+        {
+          "record": 22,
+          "type": 8,
+          "expression": "'Venta a Cr\u00e9dito:'"
+        },
+        {
+          "record": 23,
+          "type": 8,
+          "expression": "'Recibos Ingresos:'"
+        },
+        {
+          "record": 24,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=1,total,0)"
+        },
+        {
+          "record": 25,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=2,total,0)"
+        },
+        {
+          "record": 26,
+          "type": 8,
+          "expression": "'Otros Ingresos:'"
+        },
+        {
+          "record": 27,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=4,total,0)"
+        },
+        {
+          "record": 28,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac<8, totefe,0)"
+        },
+        {
+          "record": 29,
+          "type": 8,
+          "expression": "'Cheques:'"
+        },
+        {
+          "record": 30,
+          "type": 8,
+          "expression": "'Tarjetas:'"
+        },
+        {
+          "record": 31,
+          "type": 8,
+          "expression": "IIf(Nulo=0, totche,0)"
+        },
+        {
+          "record": 32,
+          "type": 8,
+          "expression": "IIf(Nulo=0, tottar,0)"
+        },
+        {
+          "record": 33,
+          "type": 8,
+          "expression": "MTotal_Monedas"
+        },
+        {
+          "record": 34,
+          "type": 8,
+          "expression": "'NULO'"
+        },
+        {
+          "record": 35,
+          "type": 8,
+          "expression": "'Cobro Adelantado:'"
+        },
+        {
+          "record": 36,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=5,total,0)"
+        },
+        {
+          "record": 37,
+          "type": 8,
+          "expression": "'Total RD$:'"
+        },
+        {
+          "record": 38,
+          "type": 8,
+          "expression": "'Dev. Efectivo:'"
+        },
+        {
+          "record": 39,
+          "type": 8,
+          "expression": "Mtotal_Dev_Efectivo"
+        },
+        {
+          "record": 40,
+          "type": 8,
+          "expression": "'Dev. y/o Cr\u00e9dito:'"
+        },
+        {
+          "record": 41,
+          "type": 8,
+          "expression": "MTotal_Dev_Creditos"
+        },
+        {
+          "record": 42,
+          "type": 8,
+          "expression": "'Rec. Egreso:'"
+        },
+        {
+          "record": 43,
+          "type": 8,
+          "expression": "Mtotal_Rec_Egresos"
+        },
+        {
+          "record": 44,
+          "type": 8,
+          "expression": "'Total Egresos:'"
+        },
+        {
+          "record": 45,
+          "type": 8,
+          "expression": "Mtotal_Dev_Efectivo + Mtotal_Rec_Egresos + Mtotal_Pago_Credito"
+        },
+        {
+          "record": 46,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and tipfac=0,total,0)"
+        },
+        {
+          "record": 47,
+          "type": 8,
+          "expression": "MTotal_Monedas - Mtotal_Dev_Efectivo -  Mtotal_Rec_Egresos - Mtotal_Pago_Credito"
+        },
+        {
+          "record": 48,
+          "type": 8,
+          "expression": "'Pag. Cr\u00e9dito:'"
+        },
+        {
+          "record": 49,
+          "type": 8,
+          "expression": "Mtotal_Pago_Credito"
+        },
+        {
+          "record": 52,
+          "type": 8,
+          "expression": "'Fecha'"
+        },
+        {
+          "record": 53,
+          "type": 8,
+          "expression": "'Cliente'"
+        },
+        {
+          "record": 54,
+          "type": 8,
+          "expression": "'Neto'"
+        },
+        {
+          "record": 55,
+          "type": 8,
+          "expression": "'Tipo'"
+        },
+        {
+          "record": 56,
+          "type": 8,
+          "expression": "'Pago'"
+        },
+        {
+          "record": 57,
+          "type": 8,
+          "expression": "Fecha"
+        },
+        {
+          "record": 58,
+          "type": 8,
+          "expression": "cliente"
+        },
+        {
+          "record": 59,
+          "type": 8,
+          "expression": "TIPO"
+        },
+        {
+          "record": 60,
+          "type": 8,
+          "expression": "Total"
+        }
+      ],
+      "memo_path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepcuadre002.frt",
+      "memo_sha256": "51708348ac59facd709e1224457f28992379f8f8f3f4fbe757d4b8bcd1ba9c9d"
+    },
+    {
+      "path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepdetcompras001.frx",
+      "sha256": "8fb17f0f33ea696fbf170f952711b3bbb1fab5cb5ee477704d11c83f210c055e",
+      "memo_available": true,
+      "expressions": [
+        {
+          "record": 9,
+          "type": 8,
+          "expression": "MTotFac"
+        },
+        {
+          "record": 10,
+          "type": 8,
+          "expression": "'COMPRAS POR PRODUCTOS'"
+        },
+        {
+          "record": 11,
+          "type": 8,
+          "expression": "_NomEmp"
+        },
+        {
+          "record": 12,
+          "type": 8,
+          "expression": "'Fecha..: ' + dtoc(_FecSis)"
+        },
+        {
+          "record": 13,
+          "type": 8,
+          "expression": "'Hora....: ' + Hora(Time())"
+        },
+        {
+          "record": 14,
+          "type": 8,
+          "expression": "'P\u00e1gina.: ' + Alltrim(Str(_pageno)) + \"/\" + Alltrim(Str(_pagetotal))"
+        },
+        {
+          "record": 15,
+          "type": 8,
+          "expression": "_TelEmp"
+        },
+        {
+          "record": 16,
+          "type": 8,
+          "expression": "'Factura'"
+        },
+        {
+          "record": 17,
+          "type": 8,
+          "expression": "NumFac"
+        },
+        {
+          "record": 18,
+          "type": 8,
+          "expression": "IIf(Nulo=1,0,TotFac)"
+        },
+        {
+          "record": 19,
+          "type": 8,
+          "expression": "'Totales.:'"
+        },
+        {
+          "record": 20,
+          "type": 8,
+          "expression": "'C   O   N   T   I   N   U   A   => '"
+        },
+        {
+          "record": 21,
+          "type": 8,
+          "expression": "cMTitulo2"
+        },
+        {
+          "record": 22,
+          "type": 8,
+          "expression": "IIf(Nulo=1,0,CanCom)"
+        },
+        {
+          "record": 23,
+          "type": 8,
+          "expression": "'NULO'"
+        },
+        {
+          "record": 24,
+          "type": 8,
+          "expression": "' [' + Alltrim(Str(CodPro))+']' + Alltrim(despro)"
+        },
+        {
+          "record": 27,
+          "type": 8,
+          "expression": "'Fecha'"
+        },
+        {
+          "record": 28,
+          "type": 8,
+          "expression": "'Suplidor'"
+        },
+        {
+          "record": 29,
+          "type": 8,
+          "expression": "'Cantidad'"
+        },
+        {
+          "record": 30,
+          "type": 8,
+          "expression": "'Precio'"
+        },
+        {
+          "record": 31,
+          "type": 8,
+          "expression": "'Descuento'"
+        },
+        {
+          "record": 32,
+          "type": 8,
+          "expression": "'Importe'"
+        },
+        {
+          "record": 33,
+          "type": 8,
+          "expression": "FecFac"
+        },
+        {
+          "record": 34,
+          "type": 8,
+          "expression": "NomSup"
+        },
+        {
+          "record": 35,
+          "type": 8,
+          "expression": "CanCom"
+        },
+        {
+          "record": 36,
+          "type": 8,
+          "expression": "PreCom"
+        },
+        {
+          "record": 37,
+          "type": 8,
+          "expression": "MonDes"
+        }
+      ],
+      "memo_path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepdetcompras001.frt",
+      "memo_sha256": "f047e9da5db444e8c495187f435bffd3fe6ae40fab11d35ddb5821988b7ec4a8"
+    },
+    {
+      "path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepdevcompras001.FRX",
+      "sha256": "ea800518d5eecccebfa249b980da5b3e8a843e43f08ad3305125e664e6e7324f",
+      "memo_available": true,
+      "expressions": [
+        {
+          "record": 7,
+          "type": 8,
+          "expression": "MTotDev"
+        },
+        {
+          "record": 8,
+          "type": 8,
+          "expression": "'DEVOLUCIONES DE COMPRAS'"
+        },
+        {
+          "record": 9,
+          "type": 8,
+          "expression": "_NomEmp"
+        },
+        {
+          "record": 10,
+          "type": 8,
+          "expression": "'Fecha..: ' + dtoc(_FecSis)"
+        },
+        {
+          "record": 11,
+          "type": 8,
+          "expression": "'Hora....: ' + Hora(Time())"
+        },
+        {
+          "record": 12,
+          "type": 8,
+          "expression": "'P\u00e1gina.: ' + Alltrim(Str(_pageno)) + \"/\" + Alltrim(Str(MCanPag))"
+        },
+        {
+          "record": 13,
+          "type": 8,
+          "expression": "_TelEmp"
+        },
+        {
+          "record": 14,
+          "type": 8,
+          "expression": "'Devoluci\u00f3n'"
+        },
+        {
+          "record": 15,
+          "type": 8,
+          "expression": "NumDev"
+        },
+        {
+          "record": 16,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,Totdev,0)"
+        },
+        {
+          "record": 17,
+          "type": 8,
+          "expression": "'Registros Activos:'"
+        },
+        {
+          "record": 18,
+          "type": 8,
+          "expression": "'C   O   N   T   I   N   U   A   => '"
+        },
+        {
+          "record": 19,
+          "type": 8,
+          "expression": "cMTitulo2"
+        },
+        {
+          "record": 20,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=1,TotItb,0)"
+        },
+        {
+          "record": 21,
+          "type": 8,
+          "expression": "'NULO'"
+        },
+        {
+          "record": 24,
+          "type": 8,
+          "expression": "'Fecha'"
+        },
+        {
+          "record": 25,
+          "type": 8,
+          "expression": "'Factura'"
+        },
+        {
+          "record": 26,
+          "type": 8,
+          "expression": "'Suplidor'"
+        },
+        {
+          "record": 27,
+          "type": 8,
+          "expression": "'NCF'"
+        },
+        {
+          "record": 28,
+          "type": 8,
+          "expression": "'Itbis'"
+        },
+        {
+          "record": 29,
+          "type": 8,
+          "expression": "'Neto'"
+        },
+        {
+          "record": 30,
+          "type": 8,
+          "expression": "FecDev"
+        },
+        {
+          "record": 31,
+          "type": 8,
+          "expression": "RefDev"
+        },
+        {
+          "record": 32,
+          "type": 8,
+          "expression": "NCFDEV"
+        },
+        {
+          "record": 33,
+          "type": 8,
+          "expression": "NomSup"
+        },
+        {
+          "record": 34,
+          "type": 8,
+          "expression": "iif(nulo = 0,TotItb,0)"
+        },
+        {
+          "record": 35,
+          "type": 8,
+          "expression": "Alltrim(Str(MCanReg))"
+        },
+        {
+          "record": 36,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,Totdev,0)"
+        },
+        {
+          "record": 37,
+          "type": 8,
+          "expression": "IIf(Nulo=0 and moneda=2,TotItb,0)"
+        },
+        {
+          "record": 38,
+          "type": 8,
+          "expression": "'TOTAL VENTAS  '+ ALLTRIM(lnmoneda1)"
+        },
+        {
+          "record": 39,
+          "type": 8,
+          "expression": "'TOTAL VENTAS  '+ ALLTRIM(lnmoneda2)"
+        },
+        {
+          "record": 40,
+          "type": 8,
+          "expression": "abrmon"
+        },
+        {
+          "record": 41,
+          "type": 8,
+          "expression": "'(VALOR EN '+ALLTRIM(ABRMON )+')'"
+        },
+        {
+          "record": 42,
+          "type": 8,
+          "expression": "'Moneda'"
+        }
+      ],
+      "memo_path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepdevcompras001.frt",
+      "memo_sha256": "7e694bfb713d9f84f831ec8121e81bb81125c29be961c9ca9cb632af53dc8fe3"
+    },
+    {
+      "path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepordenes001.FRX",
+      "sha256": "1b68466192995608771b8b523e3bb790c5a450b5f50c7341de23e787ef224a3a",
+      "memo_available": true,
+      "expressions": [
+        {
+          "record": 6,
+          "type": 8,
+          "expression": "MTotFac"
+        },
+        {
+          "record": 8,
+          "type": 8,
+          "expression": "'LISTADO DE ORDENES DE COMPRAS'"
+        },
+        {
+          "record": 9,
+          "type": 8,
+          "expression": "_NomEmp"
+        },
+        {
+          "record": 10,
+          "type": 8,
+          "expression": "'Fecha..: ' + dtoc(_FecSis)"
+        },
+        {
+          "record": 11,
+          "type": 8,
+          "expression": "'Hora....: ' + Hora(Time())"
+        },
+        {
+          "record": 12,
+          "type": 8,
+          "expression": "'P\u00e1gina.: ' + Alltrim(Str(_pageno)) + \"/\" + Alltrim(Str(MCanPag))"
+        },
+        {
+          "record": 13,
+          "type": 8,
+          "expression": "_TelEmp"
+        },
+        {
+          "record": 14,
+          "type": 8,
+          "expression": "'Orden'"
+        },
+        {
+          "record": 15,
+          "type": 8,
+          "expression": "NumOrd"
+        },
+        {
+          "record": 16,
+          "type": 8,
+          "expression": "IIf(Nulo=1,0,TotOrd)"
+        },
+        {
+          "record": 17,
+          "type": 8,
+          "expression": "'Totales:'"
+        },
+        {
+          "record": 18,
+          "type": 8,
+          "expression": "'Ordenes Activas.:'"
+        },
+        {
+          "record": 19,
+          "type": 8,
+          "expression": "'C   O   N   T   I   N   U   A   => '"
+        },
+        {
+          "record": 20,
+          "type": 8,
+          "expression": "cMTitulo2"
+        },
+        {
+          "record": 21,
+          "type": 8,
+          "expression": "IIf(Nulo=1,0,Totdes)"
+        },
+        {
+          "record": 22,
+          "type": 8,
+          "expression": "IIf(Nulo=1,0,TotItb)"
+        },
+        {
+          "record": 23,
+          "type": 8,
+          "expression": "'NULO'"
+        },
+        {
+          "record": 26,
+          "type": 8,
+          "expression": "'Fecha'"
+        },
+        {
+          "record": 27,
+          "type": 8,
+          "expression": "'Descuento'"
+        },
+        {
+          "record": 28,
+          "type": 8,
+          "expression": "'Suplidor'"
+        },
+        {
+          "record": 29,
+          "type": 8,
+          "expression": "'Referencia'"
+        },
+        {
+          "record": 30,
+          "type": 8,
+          "expression": "FecOrd"
+        },
+        {
+          "record": 31,
+          "type": 8,
+          "expression": "RefOrd"
+        },
+        {
+          "record": 32,
+          "type": 8,
+          "expression": "NomSup"
+        },
+        {
+          "record": 33,
+          "type": 8,
+          "expression": "TotDes"
+        },
+        {
+          "record": 34,
+          "type": 8,
+          "expression": "Alltrim(Str(MCanReg))"
+        },
+        {
+          "record": 35,
+          "type": 8,
+          "expression": "'Itbis'"
+        },
+        {
+          "record": 36,
+          "type": 8,
+          "expression": "TotItb"
+        },
+        {
+          "record": 37,
+          "type": 8,
+          "expression": "'Neto'"
+        }
+      ],
+      "memo_path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepordenes001.frt",
+      "memo_sha256": "533a0c52cc2dd8db83eb9a34e8077fdeb7c1216ebd5e08977c26095e160ff90b"
+    },
+    {
+      "path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepordenes002.FRX",
+      "sha256": "42501a7afb9d4d645f777b0b83fce4898b0d48be357191cb1879ae5f8290ade5",
+      "memo_available": true,
+      "expressions": [
+        {
+          "record": 9,
+          "type": 8,
+          "expression": "'DETALLE DE ORDENES DE COMPRAS'"
+        },
+        {
+          "record": 10,
+          "type": 8,
+          "expression": "_NomEmp"
+        },
+        {
+          "record": 11,
+          "type": 8,
+          "expression": "'Fecha..: ' + dtoc(_FecSis)"
+        },
+        {
+          "record": 12,
+          "type": 8,
+          "expression": "'Hora....: ' + Hora(Time())"
+        },
+        {
+          "record": 13,
+          "type": 8,
+          "expression": "'P\u00e1gina.: ' + Alltrim(Str(_pageno)) + \"/\" + Alltrim(Str(MCanPag))"
+        },
+        {
+          "record": 14,
+          "type": 8,
+          "expression": "_TelEmp"
+        },
+        {
+          "record": 15,
+          "type": 8,
+          "expression": "'Orden'"
+        },
+        {
+          "record": 16,
+          "type": 8,
+          "expression": "NumOrd"
+        },
+        {
+          "record": 17,
+          "type": 8,
+          "expression": "'C   O   N   T   I   N   U   A   => '"
+        },
+        {
+          "record": 18,
+          "type": 8,
+          "expression": "cMTitulo2"
+        },
+        {
+          "record": 19,
+          "type": 8,
+          "expression": "'NULO'"
+        },
+        {
+          "record": 21,
+          "type": 8,
+          "expression": "'Fecha'"
+        },
+        {
+          "record": 22,
+          "type": 8,
+          "expression": "'Suplidor'"
+        },
+        {
+          "record": 23,
+          "type": 8,
+          "expression": "'Referencia'"
+        },
+        {
+          "record": 24,
+          "type": 8,
+          "expression": "FecOrd"
+        },
+        {
+          "record": 25,
+          "type": 8,
+          "expression": "RefOrd"
+        },
+        {
+          "record": 26,
+          "type": 8,
+          "expression": "NomSup"
+        },
+        {
+          "record": 27,
+          "type": 8,
+          "expression": "codpro"
+        },
+        {
+          "record": 28,
+          "type": 8,
+          "expression": "despro"
+        },
+        {
+          "record": 29,
+          "type": 8,
+          "expression": "canord"
+        },
+        {
+          "record": 30,
+          "type": 8,
+          "expression": "desuni"
+        },
+        {
+          "record": 31,
+          "type": 8,
+          "expression": "preord"
+        },
+        {
+          "record": 32,
+          "type": 8,
+          "expression": "pordes"
+        },
+        {
+          "record": 33,
+          "type": 8,
+          "expression": "canord * preord"
+        },
+        {
+          "record": 35,
+          "type": 8,
+          "expression": "'C\u00f3digo'"
+        },
+        {
+          "record": 36,
+          "type": 8,
+          "expression": "'Descripci\u00f3n'"
+        },
+        {
+          "record": 37,
+          "type": 8,
+          "expression": "'Cantidad'"
+        },
+        {
+          "record": 38,
+          "type": 8,
+          "expression": "'Precio'"
+        },
+        {
+          "record": 39,
+          "type": 8,
+          "expression": "'Medida'"
+        },
+        {
+          "record": 40,
+          "type": 8,
+          "expression": "'Descuento'"
+        },
+        {
+          "record": 41,
+          "type": 8,
+          "expression": "'Importe'"
+        },
+        {
+          "record": 42,
+          "type": 8,
+          "expression": "'Sub Total'"
+        },
+        {
+          "record": 43,
+          "type": 8,
+          "expression": "'Descuento'"
+        },
+        {
+          "record": 44,
+          "type": 8,
+          "expression": "'Itbis'"
+        },
+        {
+          "record": 45,
+          "type": 8,
+          "expression": "'Total'"
+        },
+        {
+          "record": 46,
+          "type": 8,
+          "expression": "canord * preord"
+        },
+        {
+          "record": 47,
+          "type": 8,
+          "expression": "totdes"
+        },
+        {
+          "record": 48,
+          "type": 8,
+          "expression": "totitb"
+        },
+        {
+          "record": 49,
+          "type": 8,
+          "expression": "totord"
+        },
+        {
+          "record": 50,
+          "type": 8,
+          "expression": "'Rnc'"
+        },
+        {
+          "record": 51,
+          "type": 8,
+          "expression": "rncSup"
+        },
+        {
+          "record": 53,
+          "type": 8,
+          "expression": "'Comentario'"
+        },
+        {
+          "record": 54,
+          "type": 8,
+          "expression": "comord"
+        }
+      ],
+      "memo_path": "C:\\Sistema_SPS\\Reports\\Inventario\\invrepordenes002.frt",
+      "memo_sha256": "6614b2194ac387b6883e9965a83735ed993d27abec30ff03c2b28f6b2e02da5d"
+    }
+  ]
+}

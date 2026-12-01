@@ -1,0 +1,1132 @@
+{
+  "checkedUtc": "2026-10-30T14:14:15.539Z",
+  "syntheticOnly": true,
+  "sql": false,
+  "browser": "Microsoft Edge headless; CDP via Node WebSocket",
+  "checks": [
+    {
+      "label": "pagos-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "0.00",
+      "selectedSupplier": "",
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\nBuscar suplidor por código o nombre…\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nSelecciona un suplidor para consultar sus facturas pendientes.\n\n0 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nNo hay facturas pendientes para este suplidor."
+    },
+    {
+      "label": "suplidor-selector-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 1,
+      "total": "0.00",
+      "selectedSupplier": "",
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\nBuscar suplidor por código o nombre…\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nSelecciona un suplidor para consultar sus facturas pendientes.\n\n0 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nNo hay facturas pendientes para este suplidor."
+    },
+    {
+      "label": "pagos-con-facturas-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "25500.00",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "25000",
+      "fullBalance": false,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "pago-parcial-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "15500.00",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "15000",
+      "fullBalance": false,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "pago-balance-completo-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "25500.00",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "25000",
+      "fullBalance": true,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "pago-error-importe-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [
+        "El monto no puede superar el balance pendiente."
+      ],
+      "openDialogs": 0,
+      "total": "25500.01",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "25000.01",
+      "fullBalance": false,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\nEl monto no puede superar el balance pendiente.\n\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "factura-detalle-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Detalle de factura de compra",
+        "Artículos",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 1,
+      "total": "25500.00",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "25000",
+      "fullBalance": true,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDetalle de factura de compra\n\nFactura COMP-QA-1\n\nFactura\nCOMP-QA-1\nFecha\n20/10/2026\nSuplidor (código)\n9001\nNCF\nQA00000001\nReferencia\nREF-QA\nSubtotal\n25,000.00\nDescuento\n0.00\nITBIS\n0.00\nFlete\n0.00\nTotal\n25,000.00\nArtículos\nNO.\tCÓDIGO\tDESCRIPCIÓN\tUNIDAD\tCANTIDAD\tPRECIO UNITARIO\tDESCUENTO\tITBIS\tIMPORTE\n1\t9001\tARTÍCULO SINTÉTICO QA\tUnidad\t1\t25,000.00\t0.00\t0.00\t25,000.00\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "registros-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Registro de facturas"
+      ],
+      "activeNav": "Registro de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\n\nCUENTAS POR PAGAR\n\nRegistro de facturas\n\nConsulta los documentos de tus suplidores y revisa el detalle de cada factura.\n\nBuscar cuenta por pagar...\n\n2 registrados\n\nREGISTRO\tFECHA\tSUPLIDOR\tGASTO / CONCEPTO\tSALDO\tEMPLEADO\tSUCURSAL\tESTADO\tACCIONES\n#QA-1\t20/10/2026\tSUPLIDOR SINTÉTICO QA\t\nServicios QA\nConcepto de prueba\n\tDOP25,000.00\tUSUARIO QA\tSUCURSAL QA\tInactivo\t\n\n#QA-2\t20/10/2026\tSUPLIDOR SINTÉTICO QA\t\nServicios QA\nConcepto de prueba\n\tDOP25,000.00\tUSUARIO QA\tSUCURSAL QA\tInactivo\t\nMostrando 2 de 2 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n23 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-01\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-1\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t7\tVer detalle\nND-QA-02\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-2\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-03\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-3\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-04\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-4\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-05\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-5\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-06\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-6\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-07\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-7\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-08\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-8\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-09\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-9\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-10\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-10\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 10 de 23 registros\nPágina 1 de 3"
+    },
+    {
+      "label": "notas-pagina2-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n23 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-11\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-11\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-12\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-12\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-13\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-13\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-14\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-14\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-15\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-15\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-16\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-16\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-17\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-17\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-18\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-18\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-19\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-19\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-20\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-20\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 10 de 23 registros\nPágina 2 de 3"
+    },
+    {
+      "label": "notas-busqueda-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n1 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-23\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-23\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 1 de 1 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-detalle-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito",
+        "Detalle de nota ND-QA-23"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 1,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n1 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-23\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-23\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 1 de 1 registros\nPágina 1 de 1\nDetalle de nota ND-QA-23\n\nDocumentos e importes relacionados con la nota.\n\nFACTURA\tIMPORTE\tITBIS\tIMPUESTO\tBALANCE RELACIONADO\nREG-QA-1\t1,250.25\t0.00\t0.00\t25,000.00"
+    },
+    {
+      "label": "notas-vacio-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n0 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nNo hay notas para mostrar.\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-error-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [
+        "Fallo de consulta sintético QA."
+      ],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n0 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nFallo de consulta sintético QA.\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-cargando-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n0 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nCargando notas…\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-recuperado-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n23 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-01\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-1\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t7\tVer detalle\nND-QA-02\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-2\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-03\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-3\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-04\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-4\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-05\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-5\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-06\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-6\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-07\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-7\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-08\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-8\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-09\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-9\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-10\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-10\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 10 de 23 registros\nPágina 1 de 3"
+    },
+    {
+      "label": "adelantos-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n23 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-01\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-1\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t7\tVer detalle\nPA-QA-02\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-2\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-03\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-3\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-04\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-4\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-05\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-5\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-06\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-6\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-07\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-7\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-08\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-8\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-09\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-9\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-10\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-10\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 10 de 23 registros\nPágina 1 de 3"
+    },
+    {
+      "label": "adelantos-pagina2-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n23 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-11\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-11\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-12\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-12\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-13\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-13\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-14\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-14\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-15\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-15\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-16\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-16\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-17\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-17\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-18\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-18\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-19\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-19\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-20\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-20\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 10 de 23 registros\nPágina 2 de 3"
+    },
+    {
+      "label": "adelantos-busqueda-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n1 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-23\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-23\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 1 de 1 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "adelantos-detalle-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados",
+        "Aplicaciones del pago PA-QA-23"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 1,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n1 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-23\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-23\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 1 de 1 registros\nPágina 1 de 1\nAplicaciones del pago PA-QA-23\n\nFacturas y anticipos relacionados con el pago adelantado.\n\nFACTURA RELACIONADA\tANTICIPO RELACIONADO\tAPLICADO\tDESCUENTO\tCARGO\tBALANCE\tRET. ITBIS\tRET. ISR\nREG-QA-1\tPA-QA-01\t1,250.00\t0.00\t0.00\t23,750.00\t0.00\t0.00"
+    },
+    {
+      "label": "adelantos-vacio-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n0 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nNo hay pagos adelantados para mostrar.\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "adelantos-error-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [
+        "Fallo de consulta sintético QA."
+      ],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n0 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nFallo de consulta sintético QA.\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "adelantos-cargando-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n0 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nCargando pagos adelantados…\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "adelantos-recuperado-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n23 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-01\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-1\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t7\tVer detalle\nPA-QA-02\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-2\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-03\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-3\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-04\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-4\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-05\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-5\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-06\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-6\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-07\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-7\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-08\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-8\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-09\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-9\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-10\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-10\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 10 de 23 registros\nPágina 1 de 3"
+    },
+    {
+      "label": "pagos-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "0.00",
+      "selectedSupplier": "",
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\nBuscar suplidor por código o nombre…\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nSelecciona un suplidor para consultar sus facturas pendientes.\n\n0 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nNo hay facturas pendientes para este suplidor."
+    },
+    {
+      "label": "suplidor-selector-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 1,
+      "total": "0.00",
+      "selectedSupplier": "",
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\nBuscar suplidor por código o nombre…\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nSelecciona un suplidor para consultar sus facturas pendientes.\n\n0 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nNo hay facturas pendientes para este suplidor."
+    },
+    {
+      "label": "pagos-con-facturas-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "25500.00",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "25000",
+      "fullBalance": false,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "pago-parcial-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "15500.00",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "15000",
+      "fullBalance": false,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "pago-balance-completo-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "25500.00",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "25000",
+      "fullBalance": true,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "pago-error-importe-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [
+        "El monto no puede superar el balance pendiente."
+      ],
+      "openDialogs": 0,
+      "total": "25500.01",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "25000.01",
+      "fullBalance": false,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\nEl monto no puede superar el balance pendiente.\n\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "factura-detalle-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Detalle de factura de compra",
+        "Artículos",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 1,
+      "total": "25500.00",
+      "selectedSupplier": "SUPLIDOR SINTÉTICO QA",
+      "application": "25000",
+      "fullBalance": true,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDetalle de factura de compra\n\nFactura COMP-QA-1\n\nFactura\nCOMP-QA-1\nFecha\n20/10/2026\nSuplidor (código)\n9001\nNCF\nQA00000001\nReferencia\nREF-QA\nSubtotal\n25,000.00\nDescuento\n0.00\nITBIS\n0.00\nFlete\n0.00\nTotal\n25,000.00\nArtículos\nNO.\tCÓDIGO\tDESCRIPCIÓN\tUNIDAD\tCANTIDAD\tPRECIO UNITARIO\tDESCUENTO\tITBIS\tIMPORTE\n1\t9001\tARTÍCULO SINTÉTICO QA\tUnidad\t1\t25,000.00\t0.00\t0.00\t25,000.00\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\n9001 · SUPLIDOR SINTÉTICO QA\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nRevisa los balances y ajusta el importe de cada factura.\n\n2 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nREG-QA-1\tREFERENCIA-QA-1\t30/10/2026\t25000\t25000.00\t0\t0\t—\t\t\nPagar balance completo\n\nREG-QA-2\tREFERENCIA-QA-2\t30/10/2026\t25000\t500.00\t0\t0\t—\t\t\nPagar balance completo"
+    },
+    {
+      "label": "registros-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Registro de facturas"
+      ],
+      "activeNav": "Registro de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\n\nCUENTAS POR PAGAR\n\nRegistro de facturas\n\nConsulta los documentos de tus suplidores y revisa el detalle de cada factura.\n\nBuscar cuenta por pagar...\n\n2 registrados\n\nREGISTRO\tFECHA\tSUPLIDOR\tGASTO / CONCEPTO\tSALDO\tEMPLEADO\tSUCURSAL\tESTADO\tACCIONES\n#QA-1\t20/10/2026\tSUPLIDOR SINTÉTICO QA\t\nServicios QA\nConcepto de prueba\n\tDOP25,000.00\tUSUARIO QA\tSUCURSAL QA\tInactivo\t\n\n#QA-2\t20/10/2026\tSUPLIDOR SINTÉTICO QA\t\nServicios QA\nConcepto de prueba\n\tDOP25,000.00\tUSUARIO QA\tSUCURSAL QA\tInactivo\t\nMostrando 2 de 2 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n23 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-01\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-1\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t7\tVer detalle\nND-QA-02\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-2\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-03\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-3\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-04\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-4\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-05\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-5\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-06\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-6\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-07\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-7\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-08\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-8\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-09\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-9\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-10\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-10\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 10 de 23 registros\nPágina 1 de 3"
+    },
+    {
+      "label": "notas-pagina2-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n23 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-11\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-11\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-12\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-12\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-13\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-13\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-14\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-14\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-15\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-15\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-16\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-16\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-17\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-17\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-18\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-18\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-19\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-19\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-20\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-20\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 10 de 23 registros\nPágina 2 de 3"
+    },
+    {
+      "label": "notas-busqueda-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n1 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-23\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-23\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 1 de 1 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-detalle-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito",
+        "Detalle de nota ND-QA-23"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 1,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n1 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-23\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-23\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 1 de 1 registros\nPágina 1 de 1\nDetalle de nota ND-QA-23\n\nDocumentos e importes relacionados con la nota.\n\nFACTURA\tIMPORTE\tITBIS\tIMPUESTO\tBALANCE RELACIONADO\nREG-QA-1\t1,250.25\t0.00\t0.00\t25,000.00"
+    },
+    {
+      "label": "notas-vacio-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n0 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nNo hay notas para mostrar.\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-error-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [
+        "Fallo de consulta sintético QA."
+      ],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n0 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nFallo de consulta sintético QA.\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-cargando-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n0 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nCargando notas…\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "notas-recuperado-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Notas de crédito y débito"
+      ],
+      "activeNav": "Notas de crédito y débito",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nNotas de crédito y débito\n\nConsulta las notas registradas y sus documentos asociados.\n\n23 registros\nBuscar notas de crédito y débito\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tNCF\tCONCEPTO\tTIPO (CÓDIGO)\tMONEDA\tIMPORTE\tITBIS\tESTADO (CÓDIGO)\tDETALLE\nND-QA-01\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-1\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t7\tVer detalle\nND-QA-02\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-2\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-03\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-3\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-04\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-4\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-05\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-5\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-06\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-6\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-07\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-7\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-08\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-8\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-09\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-9\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nND-QA-10\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-10\tQA00000001\tNota sintética de prueba\t1\t1\t1,250.25\t0.00\t0 (activa)\tVer detalle\nMostrando 10 de 23 registros\nPágina 1 de 3"
+    },
+    {
+      "label": "adelantos-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n23 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-01\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-1\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t7\tVer detalle\nPA-QA-02\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-2\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-03\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-3\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-04\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-4\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-05\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-5\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-06\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-6\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-07\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-7\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-08\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-8\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-09\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-9\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-10\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-10\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 10 de 23 registros\nPágina 1 de 3"
+    },
+    {
+      "label": "adelantos-pagina2-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n23 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-11\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-11\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-12\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-12\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-13\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-13\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-14\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-14\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-15\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-15\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-16\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-16\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-17\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-17\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-18\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-18\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-19\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-19\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-20\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-20\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 10 de 23 registros\nPágina 2 de 3"
+    },
+    {
+      "label": "adelantos-busqueda-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n1 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-23\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-23\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 1 de 1 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "adelantos-detalle-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados",
+        "Aplicaciones del pago PA-QA-23"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 1,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n1 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-23\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-23\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 1 de 1 registros\nPágina 1 de 1\nAplicaciones del pago PA-QA-23\n\nFacturas y anticipos relacionados con el pago adelantado.\n\nFACTURA RELACIONADA\tANTICIPO RELACIONADO\tAPLICADO\tDESCUENTO\tCARGO\tBALANCE\tRET. ITBIS\tRET. ISR\nREG-QA-1\tPA-QA-01\t1,250.00\t0.00\t0.00\t23,750.00\t0.00\t0.00"
+    },
+    {
+      "label": "adelantos-vacio-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n0 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nNo hay pagos adelantados para mostrar.\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "adelantos-error-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [
+        "Fallo de consulta sintético QA."
+      ],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n0 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nFallo de consulta sintético QA.\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "adelantos-cargando-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n0 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nCargando pagos adelantados…\nMostrando 0 de 0 registros\nPágina 1 de 1"
+    },
+    {
+      "label": "adelantos-recuperado-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Pagos adelantados"
+      ],
+      "activeNav": "Pagos adelantados",
+      "alerts": [],
+      "openDialogs": 0,
+      "text": "FINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nPagos adelantados\n\nConsulta los depósitos a suplidores y sus aplicaciones.\n\n23 registros\nBuscar pagos adelantados\nREGISTRO\tFECHA\tSUPLIDOR\tREFERENCIA\tMONEDA\tPAGO ORIGINAL\tAPLICADO\tDEPÓSITO REGISTRADO\tBALANCE SUPLIDOR\tDOCUMENTOS\tESTADO (CÓDIGO)\tDETALLE\nPA-QA-01\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-1\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t7\tVer detalle\nPA-QA-02\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-2\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-03\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-3\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-04\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-4\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-05\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-5\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-06\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-6\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-07\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-7\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-08\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-8\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-09\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-9\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nPA-QA-10\t30/10/2026\tSUPLIDOR SINTÉTICO QA\tREF-QA-10\t1\t2,500.25\t1,250.00\t2,500.25\t1,250.25\t1\t0 (activo)\tVer detalle\nMostrando 10 de 23 registros\nPágina 1 de 3"
+    },
+    {
+      "label": "pagos-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "headings": [
+        "Cuentas por pagar",
+        "Datos del suplidor",
+        "Datos del documento",
+        "Distribución del pago",
+        "Facturas por aplicar"
+      ],
+      "activeNav": "Pagos de facturas",
+      "alerts": [],
+      "openDialogs": 0,
+      "total": "0.00",
+      "selectedSupplier": "",
+      "text": "QS\nQA SIN SQL\n\nFINANZAS · SUPLIDORES\n\nCuentas por pagar\n\nConsulta facturas, prepara su aplicación y revisa los movimientos de tus suplidores.\n\nVer egresos\nPagos de facturas\nRegistro de facturas\nNotas de crédito y débito\nPagos adelantados\nDatos del suplidor\n\nSelecciona a quién se aplicarán las facturas.\n\nBuscar suplidor por código o nombre…\nBuscar suplidor por código o nombre…\nNombre\nTeléfono\nDirección\nDatos del documento\n\nReferencia y solicitud del pago.\n\nPago No.\nFecha\nNo. solicitud\nSin moneda seleccionada\nSin moneda seleccionada\nPago de facturas\nPago adelantado\nBalance\nAvance del suplidor\nDistribución del pago\n\nImportes por medio de pago.\n\nPreparación de pago\nTotal a aplicar\n\nSegún los importes de las facturas.\n\nCheque\nEfectivo\nTransferencia\nTarjeta\nDepósito\nFacturas por aplicar\n\nSelecciona un suplidor para consultar sus facturas pendientes.\n\n0 facturas\nFACTURA\tREFERENCIA\tVENCE\tMONTO\tBALANCE PENDIENTE\tRET. ISR\tRET. ITBIS\tDESCUENTO\tAPLICAR\tPAGAR BALANCE COMPLETO\nNo hay facturas pendientes para este suplidor."
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/suplidores",
+      "query": "?search=QA&includeInactive=true&page=1&pageSize=20"
+    },
+    {
+      "method": "GET",
+      "path": "/api/suplidores/9001",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/cxpregistrosbysupli/9001",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/compras-by-registro/REG-QA-1",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/registros",
+      "query": "?search=&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/registros",
+      "query": "?search=&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=&page=2&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=23&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito/ND-QA-23/detalles",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=VAC%C3%8DO&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=ERROR&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=QA&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=&page=2&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=23&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados/PA-QA-23/detalles",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=VAC%C3%8DO&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=ERROR&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=QA&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/suplidores",
+      "query": "?search=QA&includeInactive=true&page=1&pageSize=20"
+    },
+    {
+      "method": "GET",
+      "path": "/api/suplidores/9001",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/cxpregistrosbysupli/9001",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/compras-by-registro/REG-QA-1",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/registros",
+      "query": "?search=&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/registros",
+      "query": "?search=&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=&page=2&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=23&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito/ND-QA-23/detalles",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=VAC%C3%8DO&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=ERROR&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/notas-debito-credito",
+      "query": "?search=QA&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=&page=2&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=23&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados/PA-QA-23/detalles",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=VAC%C3%8DO&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=ERROR&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxp/pagos-adelantados",
+      "query": "?search=QA&page=1&pageSize=10"
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": ""
+    }
+  ],
+  "errors": [
+    {
+      "exceptionId": 1,
+      "text": "Uncaught",
+      "lineNumber": 0,
+      "columnNumber": 0,
+      "scriptId": "398",
+      "url": "chrome-extension://ieapabanbplofifeaapjocpaogdhncdd/contentscripts/rc2Contentscript.js",
+      "exception": {
+        "type": "object",
+        "subtype": "error",
+        "className": "SyntaxError",
+        "description": "SyntaxError: Identifier 'intermediateBody' has already been declared",
+        "objectId": "-8788749412175243112.8.1",
+        "preview": {
+          "type": "object",
+          "subtype": "error",
+          "description": "SyntaxError: Identifier 'intermediateBody' has already been declared",
+          "overflow": false,
+          "properties": [
+            {
+              "name": "stack",
+              "type": "string",
+              "value": "SyntaxError: Identifier 'intermediateBody' has already been declared"
+            },
+            {
+              "name": "message",
+              "type": "string",
+              "value": "Identifier 'intermediateBody' has already been declared"
+            }
+          ]
+        }
+      },
+      "executionContextId": 8
+    }
+  ],
+  "failure": "Error: Timed out: supplier search control\n    at waitFor (file:///C:/Users/ce_19/source/repos/DukeERP/specs/migration/qa/cxp-visual-browser-check.mjs:70:169)\n    at async selectSupplier (file:///C:/Users/ce_19/source/repos/DukeERP/specs/migration/qa/cxp-visual-browser-check.mjs:87:3)\n    at async file:///C:/Users/ce_19/source/repos/DukeERP/specs/migration/qa/cxp-visual-browser-check.mjs:114:5"
+}

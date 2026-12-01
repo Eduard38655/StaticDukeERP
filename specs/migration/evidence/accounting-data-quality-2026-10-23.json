@@ -1,0 +1,2513 @@
+{
+  "checkedUtc": "2026-10-23T13:48:34.5511306Z",
+  "source": "L, verified against MCP; aggregate SELECT only",
+  "databases": [
+    {
+      "database": "duke",
+      "identity": [
+        {
+          "server_name": "L",
+          "database_name": "duke"
+        }
+      ],
+      "accountShapes": [
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 1,
+          "nivcue": 1,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 1,
+          "nivcue": 2,
+          "nulo": 0,
+          "matching_accounts": 4
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 1,
+          "nivcue": 3,
+          "nulo": 0,
+          "matching_accounts": 6
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 1,
+          "nivcue": 4,
+          "nulo": 0,
+          "matching_accounts": 6
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 5,
+          "nivcue": 1,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 5,
+          "nivcue": 2,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 5,
+          "nivcue": 3,
+          "nulo": 0,
+          "matching_accounts": 2
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 6,
+          "nivcue": 1,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 6,
+          "nivcue": 2,
+          "nulo": 0,
+          "matching_accounts": 4
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 6,
+          "nivcue": 3,
+          "nulo": 0,
+          "matching_accounts": 4
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 6,
+          "nivcue": 4,
+          "nulo": 0,
+          "matching_accounts": 6
+        },
+        {
+          "tipcue": 1,
+          "natcue": 1,
+          "grucue": 6,
+          "nivcue": 5,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 1,
+          "natcue": 2,
+          "grucue": 2,
+          "nivcue": 1,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 1,
+          "natcue": 2,
+          "grucue": 2,
+          "nivcue": 2,
+          "nulo": 0,
+          "matching_accounts": 2
+        },
+        {
+          "tipcue": 1,
+          "natcue": 2,
+          "grucue": 2,
+          "nivcue": 3,
+          "nulo": 0,
+          "matching_accounts": 3
+        },
+        {
+          "tipcue": 1,
+          "natcue": 2,
+          "grucue": 2,
+          "nivcue": 4,
+          "nulo": 0,
+          "matching_accounts": 3
+        },
+        {
+          "tipcue": 1,
+          "natcue": 2,
+          "grucue": 3,
+          "nivcue": 1,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 1,
+          "natcue": 2,
+          "grucue": 4,
+          "nivcue": 1,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 1,
+          "natcue": 2,
+          "grucue": 4,
+          "nivcue": 2,
+          "nulo": 0,
+          "matching_accounts": 3
+        },
+        {
+          "tipcue": 2,
+          "natcue": 1,
+          "grucue": 1,
+          "nivcue": 4,
+          "nulo": 0,
+          "matching_accounts": 3
+        },
+        {
+          "tipcue": 2,
+          "natcue": 1,
+          "grucue": 1,
+          "nivcue": 5,
+          "nulo": 0,
+          "matching_accounts": 26
+        },
+        {
+          "tipcue": 2,
+          "natcue": 1,
+          "grucue": 5,
+          "nivcue": 3,
+          "nulo": 1,
+          "matching_accounts": 2
+        },
+        {
+          "tipcue": 2,
+          "natcue": 1,
+          "grucue": 5,
+          "nivcue": 4,
+          "nulo": 0,
+          "matching_accounts": 5
+        },
+        {
+          "tipcue": 2,
+          "natcue": 1,
+          "grucue": 6,
+          "nivcue": 3,
+          "nulo": 0,
+          "matching_accounts": 2
+        },
+        {
+          "tipcue": 2,
+          "natcue": 1,
+          "grucue": 6,
+          "nivcue": 4,
+          "nulo": 0,
+          "matching_accounts": 3
+        },
+        {
+          "tipcue": 2,
+          "natcue": 1,
+          "grucue": 6,
+          "nivcue": 5,
+          "nulo": 0,
+          "matching_accounts": 49
+        },
+        {
+          "tipcue": 2,
+          "natcue": 2,
+          "grucue": 1,
+          "nivcue": 4,
+          "nulo": 0,
+          "matching_accounts": 3
+        },
+        {
+          "tipcue": 2,
+          "natcue": 2,
+          "grucue": 1,
+          "nivcue": 5,
+          "nulo": 0,
+          "matching_accounts": 1
+        },
+        {
+          "tipcue": 2,
+          "natcue": 2,
+          "grucue": 2,
+          "nivcue": 4,
+          "nulo": 0,
+          "matching_accounts": 3
+        },
+        {
+          "tipcue": 2,
+          "natcue": 2,
+          "grucue": 2,
+          "nivcue": 5,
+          "nulo": 0,
+          "matching_accounts": 12
+        },
+        {
+          "tipcue": 2,
+          "natcue": 2,
+          "grucue": 4,
+          "nivcue": 3,
+          "nulo": 0,
+          "matching_accounts": 6
+        },
+        {
+          "tipcue": 2,
+          "natcue": 2,
+          "grucue": 6,
+          "nivcue": 5,
+          "nulo": 0,
+          "matching_accounts": 1
+        }
+      ],
+      "entryStates": [
+        {
+          "nulo": 0,
+          "estreg": 0,
+          "matching_entries": 5669,
+          "entries_with_time": 0
+        },
+        {
+          "nulo": 1,
+          "estreg": 0,
+          "matching_entries": 5,
+          "entries_with_time": 0
+        }
+      ],
+      "anomalies": [
+        {
+          "check_name": "duplicate_account_codes",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "duplicate_entry_numbers",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "duplicate_type_codes",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "duplicate_line_orders",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "orphan_line_account",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "orphan_line_header",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "orphan_header_type",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "missing_account_parent",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "account_self_parent",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "nonzero_initial_account_balances",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "header_amounts_differ_from_details",
+          "affected_groups": 20
+        },
+        {
+          "check_name": "unbalanced_header",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "negative_detail_amounts",
+          "affected_groups": 0
+        }
+      ],
+      "periods": [
+        {
+          "numper": 1,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1420084800000)/",
+          "fecfin": "/Date(1422676800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1422763200000)/",
+          "fecfin": "/Date(1425096000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1425182400000)/",
+          "fecfin": "/Date(1427774400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1427860800000)/",
+          "fecfin": "/Date(1430366400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1430452800000)/",
+          "fecfin": "/Date(1433044800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1433131200000)/",
+          "fecfin": "/Date(1435636800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1435723200000)/",
+          "fecfin": "/Date(1438315200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1438401600000)/",
+          "fecfin": "/Date(1440993600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1441080000000)/",
+          "fecfin": "/Date(1443585600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1443672000000)/",
+          "fecfin": "/Date(1446264000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1446350400000)/",
+          "fecfin": "/Date(1448856000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 1,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1448942400000)/",
+          "fecfin": "/Date(1451534400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1514779200000)/",
+          "fecfin": "/Date(1517371200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1517457600000)/",
+          "fecfin": "/Date(1519790400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1519876800000)/",
+          "fecfin": "/Date(1522468800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1522555200000)/",
+          "fecfin": "/Date(1525060800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1525147200000)/",
+          "fecfin": "/Date(1527739200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1527825600000)/",
+          "fecfin": "/Date(1530331200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1530417600000)/",
+          "fecfin": "/Date(1533009600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1533096000000)/",
+          "fecfin": "/Date(1535688000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1535774400000)/",
+          "fecfin": "/Date(1538280000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1538366400000)/",
+          "fecfin": "/Date(1540958400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1541044800000)/",
+          "fecfin": "/Date(1543550400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 2,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1543636800000)/",
+          "fecfin": "/Date(1546228800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1546315200000)/",
+          "fecfin": "/Date(1548907200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1548993600000)/",
+          "fecfin": "/Date(1551326400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1551412800000)/",
+          "fecfin": "/Date(1554004800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1554091200000)/",
+          "fecfin": "/Date(1556596800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1556683200000)/",
+          "fecfin": "/Date(1559275200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1559361600000)/",
+          "fecfin": "/Date(1561867200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1561953600000)/",
+          "fecfin": "/Date(1564545600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1564632000000)/",
+          "fecfin": "/Date(1567224000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1567310400000)/",
+          "fecfin": "/Date(1569816000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1569902400000)/",
+          "fecfin": "/Date(1572494400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1572580800000)/",
+          "fecfin": "/Date(1575086400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 3,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1575172800000)/",
+          "fecfin": "/Date(1577764800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1577851200000)/",
+          "fecfin": "/Date(1580443200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1580529600000)/",
+          "fecfin": "/Date(1582948800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1583035200000)/",
+          "fecfin": "/Date(1585627200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1585713600000)/",
+          "fecfin": "/Date(1588219200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1588305600000)/",
+          "fecfin": "/Date(1590897600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1590984000000)/",
+          "fecfin": "/Date(1593489600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1593576000000)/",
+          "fecfin": "/Date(1596168000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1596254400000)/",
+          "fecfin": "/Date(1598846400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1598932800000)/",
+          "fecfin": "/Date(1601438400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1601524800000)/",
+          "fecfin": "/Date(1604116800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1604203200000)/",
+          "fecfin": "/Date(1606708800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 4,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1606795200000)/",
+          "fecfin": "/Date(1609387200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1609473600000)/",
+          "fecfin": "/Date(1612065600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1612152000000)/",
+          "fecfin": "/Date(1614484800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1614571200000)/",
+          "fecfin": "/Date(1617163200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1617249600000)/",
+          "fecfin": "/Date(1619755200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1619841600000)/",
+          "fecfin": "/Date(1622433600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1622520000000)/",
+          "fecfin": "/Date(1625025600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1625112000000)/",
+          "fecfin": "/Date(1627704000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1627790400000)/",
+          "fecfin": "/Date(1630382400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1630468800000)/",
+          "fecfin": "/Date(1632974400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1633060800000)/",
+          "fecfin": "/Date(1635652800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1635739200000)/",
+          "fecfin": "/Date(1638244800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 5,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1638331200000)/",
+          "fecfin": "/Date(1640923200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1641009600000)/",
+          "fecfin": "/Date(1643601600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1643688000000)/",
+          "fecfin": "/Date(1646020800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1646107200000)/",
+          "fecfin": "/Date(1648699200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1648785600000)/",
+          "fecfin": "/Date(1651291200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1651377600000)/",
+          "fecfin": "/Date(1653969600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1654056000000)/",
+          "fecfin": "/Date(1656561600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1656648000000)/",
+          "fecfin": "/Date(1659240000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1659326400000)/",
+          "fecfin": "/Date(1661918400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1662004800000)/",
+          "fecfin": "/Date(1664510400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1664596800000)/",
+          "fecfin": "/Date(1667188800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1667275200000)/",
+          "fecfin": "/Date(1669780800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 6,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1669867200000)/",
+          "fecfin": "/Date(1672459200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1672545600000)/",
+          "fecfin": "/Date(1675137600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1675224000000)/",
+          "fecfin": "/Date(1677556800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1677643200000)/",
+          "fecfin": "/Date(1680235200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1680321600000)/",
+          "fecfin": "/Date(1682827200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1682913600000)/",
+          "fecfin": "/Date(1685505600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1685592000000)/",
+          "fecfin": "/Date(1688097600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1688184000000)/",
+          "fecfin": "/Date(1690776000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1690862400000)/",
+          "fecfin": "/Date(1693454400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1693540800000)/",
+          "fecfin": "/Date(1696046400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1696132800000)/",
+          "fecfin": "/Date(1698724800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1698811200000)/",
+          "fecfin": "/Date(1701316800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 7,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1701403200000)/",
+          "fecfin": "/Date(1703995200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1704081600000)/",
+          "fecfin": "/Date(1706673600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1706760000000)/",
+          "fecfin": "/Date(1709179200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1709265600000)/",
+          "fecfin": "/Date(1711857600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1711944000000)/",
+          "fecfin": "/Date(1714449600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1714536000000)/",
+          "fecfin": "/Date(1717128000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1717214400000)/",
+          "fecfin": "/Date(1719720000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1719806400000)/",
+          "fecfin": "/Date(1722398400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1722484800000)/",
+          "fecfin": "/Date(1725076800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1725163200000)/",
+          "fecfin": "/Date(1727668800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1727755200000)/",
+          "fecfin": "/Date(1730347200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1730433600000)/",
+          "fecfin": "/Date(1732939200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 8,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1733025600000)/",
+          "fecfin": "/Date(1735617600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1735704000000)/",
+          "fecfin": "/Date(1738296000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1738382400000)/",
+          "fecfin": "/Date(1740715200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1740801600000)/",
+          "fecfin": "/Date(1743393600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1743480000000)/",
+          "fecfin": "/Date(1745985600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1746072000000)/",
+          "fecfin": "/Date(1748664000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1748750400000)/",
+          "fecfin": "/Date(1751256000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1751342400000)/",
+          "fecfin": "/Date(1753934400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1754020800000)/",
+          "fecfin": "/Date(1756612800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1756699200000)/",
+          "fecfin": "/Date(1759204800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1759291200000)/",
+          "fecfin": "/Date(1761883200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1761969600000)/",
+          "fecfin": "/Date(1764475200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 9,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1764561600000)/",
+          "fecfin": "/Date(1767153600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1735704000000)/",
+          "fecfin": "/Date(1738296000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1738382400000)/",
+          "fecfin": "/Date(1740715200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1740801600000)/",
+          "fecfin": "/Date(1743393600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1743480000000)/",
+          "fecfin": "/Date(1745985600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1746072000000)/",
+          "fecfin": "/Date(1748664000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1748750400000)/",
+          "fecfin": "/Date(1751256000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1751342400000)/",
+          "fecfin": "/Date(1753934400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1754020800000)/",
+          "fecfin": "/Date(1756612800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1756699200000)/",
+          "fecfin": "/Date(1759204800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1759291200000)/",
+          "fecfin": "/Date(1761883200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1761969600000)/",
+          "fecfin": "/Date(1764475200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 10,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1764561600000)/",
+          "fecfin": "/Date(1767153600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1735704000000)/",
+          "fecfin": "/Date(1738296000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1738382400000)/",
+          "fecfin": "/Date(1740715200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1740801600000)/",
+          "fecfin": "/Date(1743393600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1743480000000)/",
+          "fecfin": "/Date(1745985600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1746072000000)/",
+          "fecfin": "/Date(1748664000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1748750400000)/",
+          "fecfin": "/Date(1751256000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1751342400000)/",
+          "fecfin": "/Date(1753934400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1754020800000)/",
+          "fecfin": "/Date(1756612800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1756699200000)/",
+          "fecfin": "/Date(1759204800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1759291200000)/",
+          "fecfin": "/Date(1761883200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1761969600000)/",
+          "fecfin": "/Date(1764475200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 11,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1764561600000)/",
+          "fecfin": "/Date(1767153600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 1,
+          "description": "Diciembre",
+          "fecini": "/Date(1764561600000)/",
+          "fecfin": "/Date(1767153600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 2,
+          "description": "Enero",
+          "fecini": "/Date(1767240000000)/",
+          "fecfin": "/Date(1769832000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 3,
+          "description": "Febrero",
+          "fecini": "/Date(1769918400000)/",
+          "fecfin": "/Date(1772251200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 4,
+          "description": "Marzo",
+          "fecini": "/Date(1772337600000)/",
+          "fecfin": "/Date(1774929600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 5,
+          "description": "Abril",
+          "fecini": "/Date(1775016000000)/",
+          "fecfin": "/Date(1777521600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 6,
+          "description": "Mayo",
+          "fecini": "/Date(1777608000000)/",
+          "fecfin": "/Date(1780200000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 7,
+          "description": "Junio",
+          "fecini": "/Date(1780286400000)/",
+          "fecfin": "/Date(1782792000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 8,
+          "description": "Julio",
+          "fecini": "/Date(1782878400000)/",
+          "fecfin": "/Date(1785470400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 9,
+          "description": "Agosto",
+          "fecini": "/Date(1785556800000)/",
+          "fecfin": "/Date(1788148800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 10,
+          "description": "Septiembre",
+          "fecini": "/Date(1788235200000)/",
+          "fecfin": "/Date(1790740800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 11,
+          "description": "Octubre",
+          "fecini": "/Date(1790827200000)/",
+          "fecfin": "/Date(1793419200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 12,
+          "Ordper": 12,
+          "description": "Noviembre",
+          "fecini": "/Date(1793505600000)/",
+          "fecfin": "/Date(1796011200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 1,
+          "description": "Enero",
+          "fecini": "/Date(1767240000000)/",
+          "fecfin": "/Date(1769832000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 2,
+          "description": "Febrero",
+          "fecini": "/Date(1769918400000)/",
+          "fecfin": "/Date(1772251200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 3,
+          "description": "Marzo",
+          "fecini": "/Date(1772337600000)/",
+          "fecfin": "/Date(1774929600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 4,
+          "description": "Abril",
+          "fecini": "/Date(1775016000000)/",
+          "fecfin": "/Date(1777521600000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 5,
+          "description": "Mayo",
+          "fecini": "/Date(1777608000000)/",
+          "fecfin": "/Date(1780200000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 6,
+          "description": "Junio",
+          "fecini": "/Date(1780286400000)/",
+          "fecfin": "/Date(1782792000000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 7,
+          "description": "Julio",
+          "fecini": "/Date(1782878400000)/",
+          "fecfin": "/Date(1785470400000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 8,
+          "description": "Agosto",
+          "fecini": "/Date(1785556800000)/",
+          "fecfin": "/Date(1788148800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 9,
+          "description": "Septiembre",
+          "fecini": "/Date(1788235200000)/",
+          "fecfin": "/Date(1790740800000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 10,
+          "description": "Octubre",
+          "fecini": "/Date(1790827200000)/",
+          "fecfin": "/Date(1793419200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 11,
+          "description": "Noviembre",
+          "fecini": "/Date(1793505600000)/",
+          "fecfin": "/Date(1796011200000)/",
+          "estper": 0
+        },
+        {
+          "numper": 13,
+          "Ordper": 12,
+          "description": "Diciembre",
+          "fecini": "/Date(1796097600000)/",
+          "fecfin": "/Date(1798689600000)/",
+          "estper": 0
+        }
+      ],
+      "overlappingPeriods": [
+        {
+          "overlapping_period_pairs": 50
+        }
+      ],
+      "accountConfiguration": [
+        {
+          "numero": 10,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 11,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 12,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 14,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 17,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 20,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 21,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 22,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 23,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 25,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 26,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 30,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 31,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 32,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 33,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 34,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 35,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 36,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 37,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 40,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 41,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 42,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 50,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 51,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 52,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 53,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 55,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 56,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 57,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 60,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 61,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 70,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 71,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 72,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 80,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 81,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 82,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 83,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 84,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 85,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 86,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 87,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 90,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 91,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 99,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 100,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 101,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 102,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 105,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 106,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 110,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 200,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 300,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 310,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 320,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 330,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 340,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 800,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 801,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 810,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 811,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 812,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 813,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 814,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 815,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 830,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        }
+      ],
+      "financialStateShapes": []
+    },
+    {
+      "database": "duke2",
+      "identity": [
+        {
+          "server_name": "L",
+          "database_name": "duke2"
+        }
+      ],
+      "accountShapes": [],
+      "entryStates": [],
+      "anomalies": [
+        {
+          "check_name": "duplicate_account_codes",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "duplicate_entry_numbers",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "duplicate_type_codes",
+          "affected_groups": 17
+        },
+        {
+          "check_name": "duplicate_line_orders",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "orphan_line_account",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "orphan_line_header",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "orphan_header_type",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "missing_account_parent",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "account_self_parent",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "nonzero_initial_account_balances",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "header_amounts_differ_from_details",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "unbalanced_header",
+          "affected_groups": 0
+        },
+        {
+          "check_name": "negative_detail_amounts",
+          "affected_groups": 0
+        }
+      ],
+      "periods": [],
+      "overlappingPeriods": [
+        {
+          "overlapping_period_pairs": 0
+        }
+      ],
+      "accountConfiguration": [
+        {
+          "numero": 1,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 2,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 3,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 4,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 5,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 6,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 7,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 8,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 10,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 11,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 12,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 14,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 17,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 20,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 21,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 22,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 23,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 25,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 26,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 30,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 31,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 32,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 33,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 34,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 35,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 36,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 37,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 40,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 41,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 42,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 50,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 51,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 52,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 53,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 55,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 56,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 57,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 60,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 61,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 70,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 71,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 72,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 80,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 2
+        },
+        {
+          "numero": 81,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 82,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 83,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 84,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 85,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 86,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 87,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 90,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 91,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 99,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 100,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 101,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 102,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 105,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 106,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 110,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 200,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 300,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 310,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 320,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 330,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 340,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 800,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 801,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 810,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 811,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 812,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 813,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 814,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 815,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        },
+        {
+          "numero": 830,
+          "sucursal": 1,
+          "moneda": 1,
+          "matching_configuration_rows": 1
+        }
+      ],
+      "financialStateShapes": []
+    }
+  ]
+}

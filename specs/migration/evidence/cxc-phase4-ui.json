@@ -1,0 +1,2292 @@
+{
+  "checkedUtc": "2026-10-30T17:23:19.381Z",
+  "syntheticOnly": true,
+  "sql": false,
+  "browser": "Microsoft Edge headless, private profile, CDP via Node",
+  "checks": [
+    {
+      "label": "filters-customer-directory-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nCliente\nTodos los clientes\nTipo de cliente\nTodos\nVendedor\nTodos\nCiudad\nTodos\nRuta\nTodos\nSector\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Sin agrupar",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "result-customer-directory-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nCliente\nTodos los clientes\nTipo de cliente\nTodos\nVendedor\nTodos\nCiudad\nTodos\nRuta\nTodos\nSector\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nGenerar reporte\nExportar a Excel (CSV)\nImprimir / Guardar PDF\n\nDUKEERP · CUENTAS POR COBRAR\n\nClientes\n\n1 clientes\n\nGenerado: 30/10/2026, 11:00:00 a. m.\n\nCÓDIGO / CLIENTE\tCONTACTO\tUBICACIÓN\tCLASIFICACIÓN\tINGRESO\tÚLTIMA VENTA\tLÍMITE DE CRÉDITO\tCONDICIÓN FISCAL\tESTADO\n\n\n[9001] CLIENTE SINTETICO QA\n\n\t\n\n000\n\nqa@example.invalid\n\n\t\n\nDireccion sintetica\n\nCIUDAD QA · RUTA QA\n\n\t\n\nTIPO QA\n\nVENDEDOR QA\n\nCONTADO\n\nNivel de precio: 1\n\n\t01/01/2026\tSin ventas\t500.00\t\n\nTipo NCF: 31\n\nSujeto a ITBIS\n\n\tActivo\nClientes listados\n1\nClientes activos\n1\nLímite de crédito de activos\n500.00",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Sin agrupar",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        },
+        {
+          "label": "Exportar a Excel (CSV)",
+          "height": 44
+        },
+        {
+          "label": "Imprimir / Guardar PDF",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "filters-payment-agreements-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 324
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "result-payment-agreements-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte\nExportar a Excel (CSV)\nImprimir / Guardar PDF\n\nDUKEERP · CUENTAS POR COBRAR\n\nAcuerdo de pagos\n\nDesde 01/10/2026 hasta 30/10/2026 · Todos los acuerdos\n\nGenerado: 30/10/2026, 11:00:00 a. m.\n\nNÚMERO\tCLIENTE\tFECHA\tTANDA\tNOTA\tMONTO\tESTADO\tCÓDIGO DE SITUACIÓN\n9001\t[9001] CLIENTE SINTETICO QA\t15/10/2026\tMañana\tPROMESA SINTETICA\t100.00\tActivo\tDesconocido\nAcuerdos activos\n1\nMonto\n100.00",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        },
+        {
+          "label": "Exportar a Excel (CSV)",
+          "height": 44
+        },
+        {
+          "label": "Imprimir / Guardar PDF",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 324
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "filters-customer-directory-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nCliente\nTodos los clientes\nTipo de cliente\nTodos\nVendedor\nTodos\nCiudad\nTodos\nRuta\nTodos\nSector\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Sin agrupar",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "result-customer-directory-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nCliente\nTodos los clientes\nTipo de cliente\nTodos\nVendedor\nTodos\nCiudad\nTodos\nRuta\nTodos\nSector\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nGenerar reporte\nExportar a Excel (CSV)\nImprimir / Guardar PDF\n\nDUKEERP · CUENTAS POR COBRAR\n\nClientes\n\n1 clientes\n\nGenerado: 30/10/2026, 11:00:00 a. m.\n\nCÓDIGO / CLIENTE\tCONTACTO\tUBICACIÓN\tCLASIFICACIÓN\tINGRESO\tÚLTIMA VENTA\tLÍMITE DE CRÉDITO\tCONDICIÓN FISCAL\tESTADO\n\n\n[9001] CLIENTE SINTETICO QA\n\n\t\n\n000\n\nqa@example.invalid\n\n\t\n\nDireccion sintetica\n\nCIUDAD QA · RUTA QA\n\n\t\n\nTIPO QA\n\nVENDEDOR QA\n\nCONTADO\n\nNivel de precio: 1\n\n\t01/01/2026\tSin ventas\t500.00\t\n\nTipo NCF: 31\n\nSujeto a ITBIS\n\n\tActivo\nClientes listados\n1\nClientes activos\n1\nLímite de crédito de activos\n500.00",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Sin agrupar",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        },
+        {
+          "label": "Exportar a Excel (CSV)",
+          "height": 44
+        },
+        {
+          "label": "Imprimir / Guardar PDF",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "filters-payment-agreements-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 323
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 323
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 323
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "result-payment-agreements-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte\nExportar a Excel (CSV)\nImprimir / Guardar PDF\n\nDUKEERP · CUENTAS POR COBRAR\n\nAcuerdo de pagos\n\nDesde 01/10/2026 hasta 30/10/2026 · Todos los acuerdos\n\nGenerado: 30/10/2026, 11:00:00 a. m.\n\nNÚMERO\tCLIENTE\tFECHA\tTANDA\tNOTA\tMONTO\tESTADO\tCÓDIGO DE SITUACIÓN\n9001\t[9001] CLIENTE SINTETICO QA\t15/10/2026\tMañana\tPROMESA SINTETICA\t100.00\tActivo\tDesconocido\nAcuerdos activos\n1\nMonto\n100.00",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        },
+        {
+          "label": "Exportar a Excel (CSV)",
+          "height": 44
+        },
+        {
+          "label": "Imprimir / Guardar PDF",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 315.5
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 315.5
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 315.5
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "filters-customer-directory-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nTodos\nTodos\nCliente\nTodos los clientes\nTodos los clientes\nTodos los clientes\nTipo de cliente\nTodos\nTodos\nTodos\nVendedor\nTodos\nTodos\nTodos\nCiudad\nTodos\nTodos\nTodos\nRuta\nTodos\nTodos\nTodos\nSector\nTodos\nTodos\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nTodos\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nSin agrupar\nCiudad\nTipo de cliente\nVendedor\nRuta\nNivel de precio\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 398.34375
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "result-customer-directory-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCliente\nTodos los clientes\nTodos los clientes\nTodos los clientes\nTipo de cliente\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nVendedor\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCiudad\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nRuta\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nSector\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nSin agrupar\nCiudad\nTipo de cliente\nVendedor\nRuta\nNivel de precio\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nGenerar reporte\nExportar a Excel (CSV)\nImprimir / Guardar PDF\n\nDUKEERP · CUENTAS POR COBRAR\n\nClientes\n\n1 clientes\n\nGenerado: 30/10/2026, 11:00:00 a. m.\n\nCÓDIGO / CLIENTE\tCONTACTO\tUBICACIÓN\tCLASIFICACIÓN\tINGRESO\tÚLTIMA VENTA\tLÍMITE DE CRÉDITO\tCONDICIÓN FISCAL\tESTADO\n\n\n[9001] CLIENTE SINTETICO QA\n\n\t\n\n000\n\nqa@example.invalid\n\n\t\n\nDireccion sintetica\n\nCIUDAD QA · RUTA QA\n\n\t\n\nTIPO QA\n\nVENDEDOR QA\n\nCONTADO\n\nNivel de precio: 1\n\n\t01/01/2026\tSin ventas\t500.00\t\n\nTipo NCF: 31\n\nSujeto a ITBIS\n\n\tActivo\nClientes listados\n1\nClientes activos\n1\nLímite de crédito de activos\n500.00",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        },
+        {
+          "label": "Exportar a Excel (CSV)",
+          "height": 44
+        },
+        {
+          "label": "Imprimir / Guardar PDF",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 398.34375
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "filters-payment-agreements-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nTodos los clientes\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 402
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 402
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 402
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "result-payment-agreements-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nTodos los clientes\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte\nExportar a Excel (CSV)\nImprimir / Guardar PDF\n\nDUKEERP · CUENTAS POR COBRAR\n\nAcuerdo de pagos\n\nDesde 01/10/2026 hasta 30/10/2026 · Todos los acuerdos\n\nGenerado: 30/10/2026, 11:00:00 a. m.\n\nNÚMERO\tCLIENTE\tFECHA\tTANDA\tNOTA\tMONTO\tESTADO\tCÓDIGO DE SITUACIÓN\n9001\t[9001] CLIENTE SINTETICO QA\t15/10/2026\tMañana\tPROMESA SINTETICA\t100.00\tActivo\tDesconocido\nAcuerdos activos\n1\nMonto\n100.00",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        },
+        {
+          "label": "Exportar a Excel (CSV)",
+          "height": 44
+        },
+        {
+          "label": "Imprimir / Guardar PDF",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 398.328125
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 398.328125
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "empty-agreements",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nTodos los clientes\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte\nExportar a Excel (CSV)\nImprimir / Guardar PDF\n\nDUKEERP · CUENTAS POR COBRAR\n\nAcuerdo de pagos\n\nDesde 01/10/2026 hasta 30/10/2026 · Todos los acuerdos\n\nGenerado: 30/10/2026, 11:00:00 a. m.\n\nNÚMERO\tCLIENTE\tFECHA\tTANDA\tNOTA\tMONTO\tESTADO\tCÓDIGO DE SITUACIÓN\n\nNo hay acuerdos de pago para estos filtros.\n\nAcuerdos activos\n0\nMonto\n0.00",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        },
+        {
+          "label": "Exportar a Excel (CSV)",
+          "height": 44
+        },
+        {
+          "label": "Imprimir / Guardar PDF",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 398.328125
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 398.328125
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "error-directory",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCliente\nTodos los clientes\nTodos los clientes\nTodos los clientes\nTipo de cliente\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nVendedor\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCiudad\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nRuta\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nSector\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nSin agrupar\nCiudad\nTipo de cliente\nVendedor\nRuta\nNivel de precio\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nLectura sintetica no disponible\n\nGenerar reporte",
+      "alerts": [
+        "Lectura sintetica no disponible"
+      ],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "text",
+          "value": "CONSERVAR",
+          "width": 398.34375
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "invalid-directory",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCliente\nTodos los clientes\nTodos los clientes\nTodos los clientes\nTipo de cliente\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nVendedor\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCiudad\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nRuta\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nSector\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nTodos\nCATALOGO SINTETICO\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nSin agrupar\nCiudad\nTipo de cliente\nVendedor\nRuta\nNivel de precio\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nEl código inicial no puede ser mayor que el final.\n\nGenerar reporte",
+      "alerts": [
+        "El código inicial no puede ser mayor que el final."
+      ],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "20",
+          "width": 398.328125
+        },
+        {
+          "type": "number",
+          "value": "10",
+          "width": 398.328125
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 398.34375
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "duplicate-submit-blocked",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nTodos los clientes\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte\nExportar a Excel (CSV)\nImprimir / Guardar PDF\n\nDUKEERP · CUENTAS POR COBRAR\n\nAcuerdo de pagos\n\nDesde 01/10/2026 hasta 30/10/2026 · Todos los acuerdos\n\nGenerado: 30/10/2026, 11:00:00 a. m.\n\nNÚMERO\tCLIENTE\tFECHA\tTANDA\tNOTA\tMONTO\tESTADO\tCÓDIGO DE SITUACIÓN\n9001\t[9001] CLIENTE SINTETICO QA\t15/10/2026\tMañana\tPROMESA SINTETICA\t100.00\tActivo\tDesconocido\nAcuerdos activos\n1\nMonto\n100.00",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        },
+        {
+          "label": "Exportar a Excel (CSV)",
+          "height": 44
+        },
+        {
+          "label": "Imprimir / Guardar PDF",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 398.328125
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 398.328125
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 398.328125
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "mobile-searchable-catalog",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nAcuerdo de pagos\nEstado de cuenta\nMovimientos por cliente\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nCliente\nTodos los clientes\nTipo de cliente\nTodos\nVendedor\nTodos\nCiudad\nTodos\nRuta\nTodos\nSector\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Estado de cuenta",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Sin agrupar",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "permission-50-only",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nClientes\nClientes\n\nDirectorio de clientes y clasificaciones, con agrupación y límite de crédito.\n\nCódigo desde\nCódigo hasta\nNombre\nIngreso desde\nIngreso hasta\nCondición\nTodos\nCliente\nTodos los clientes\nTipo de cliente\nTodos\nVendedor\nTodos\nCiudad\nTodos\nRuta\nTodos\nSector\nTodos\nCuenta incobrable\nTodas\nNo\nSí\nTipo NCF\nTodos\nEstatus\nTodos\nActivos\nAnulados\nSujeto a ITBIS\nTodos\nSí\nNo\nMovimiento en la empresa\nTodos\nCon movimiento\nSin movimiento\nAgrupar por\nSin agrupar\nOrdenado por\nNombre\nCódigo\n\nMovimiento significa tener al menos un registro de cuentas por cobrar activo en la empresa seleccionada. La última venta corresponde a esa empresa. El nivel de precio muestra el código guardado en el cliente.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Clientes",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Todos",
+          "height": 44
+        },
+        {
+          "label": "Sin agrupar",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "number",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "number",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    },
+    {
+      "label": "permission-118-only",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "text": "Reportes de cuentas por cobrar\n\nGenera el reporte en pantalla y luego imprímelo, guárdalo como PDF o expórtalo a Excel.\n\nAcuerdo de pagos\nMovimientos por cliente\nAcuerdo de pagos\n\nCompromisos de pago por fecha y cliente.\n\nDesde *\nHasta *\nCliente\nTodos los clientes\nNombre\nEstatus\nNo cancelados\nCancelados\nTodos\nSituación\nTodos\nOrdenado por\nCliente\nFecha\n\nLos filtros Abiertos y Cerrados estarán disponibles cuando se confirme su correspondencia con los estados de los acuerdos. Por ahora se incluyen todas las situaciones.\n\nGenerar reporte",
+      "alerts": [],
+      "buttons": [
+        {
+          "label": "Acuerdo de pagos",
+          "height": 44
+        },
+        {
+          "label": "Movimientos por cliente",
+          "height": 44
+        },
+        {
+          "label": "Todos los clientes",
+          "height": 44
+        },
+        {
+          "label": "Generar reporte",
+          "height": 44
+        }
+      ],
+      "fields": [
+        {
+          "type": "date",
+          "value": "2026-10-01",
+          "width": 324
+        },
+        {
+          "type": "date",
+          "value": "2026-10-30",
+          "width": 324
+        },
+        {
+          "type": "text",
+          "value": "",
+          "width": 324
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        },
+        {
+          "type": "radio",
+          "value": "on",
+          "width": 13
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/session",
+      "query": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/cxc/reports/catalogs",
+      "query": {}
+    }
+  ],
+  "status": "completed"
+}

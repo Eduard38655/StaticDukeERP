@@ -1,0 +1,683 @@
+
+
+-- =============================================
+-- Author:		SPS
+-- Creado date: 30 jun 2024
+-- Description:	
+--				
+
+-- Actualizaciones		descripción
+-- 04-07-2024			Buscar datos duke y duke2 ventas y otros ingresos 
+--						filtro de facturas a crédito
+-- =============================================
+
+Create                                                                                   PROCEDURE [dbo].[pa_inv_cuadre_caja]
+
+	@cDetalle_xml		XML				
+
+----WITH ENCRYPTION
+
+AS
+
+SET NOCOUNT ON	;
+
+DECLARE @nNumcua			int				,
+		
+		@Feccua				Date			, 
+		@Turno				tinyint			,
+		@Codusu				int				,
+		@Sucursal			smallint		,
+		@cHora				nvarchar(10)	= CONVERT(nvarchar, GETDATE(), 108) 	,
+		@Totcua				numeric(18,2)	,
+
+		@Efectivo 			numeric(18,2)	,
+		@cheque				numeric(18,2)	,	
+		@Tarjeta 			numeric(18,2)	,	
+		@Transferencia 		numeric(18,2)	,	
+		@Creditos 			numeric(18,2)	,	
+		@Otros				numeric(18,2)	,	
+		@totven				numeric(18,2)	,	
+		@Diferencia			numeric(18,2)	,		
+		
+		@lError				bit				= 'false' 	,
+		@cMensajesError		nvarchar(MAX)	= '' 		,
+		@cfecha_registro	datetime		= GETDATE()		;
+
+
+-------- Extraer el número del xml
+SELECT	@Feccua			= T.Item.query('Feccua').value('.','Datetime')		,
+		@Turno			= T.Item.query('Turno').value('.','Int')			,
+		@Codusu			= T.Item.query('Codusu').value('.','Int')			,
+		@Sucursal		= T.Item.query('Sucursal').value('.','smallint')	,
+		@Totcua			= T.Item.query('Totcua').value('.','Numeric(12,2)') 		
+FROM	@cDetalle_xml.nodes('Encabezado') AS T(Item)	;
+---------------------------------------------------------------------------
+
+
+
+----------------- Validaciones
+
+IF ( @Feccua = '' or @Feccua is null ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: La fecha del cuadre no es válida.'	;
+	SET @lError = 'true'  ;
+END
+
+IF ( @Turno = 0 or @Turno is null ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El turno del cuadre no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+IF ( @Codusu = 0 or @Codusu is null ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El código del ususario cuadre no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+IF ( @Totcua = 0 or @Totcua is null ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El total del cuadre no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+IF ( @lError = 'true' ) 
+BEGIN
+	SELECT -1 as Retorno, @cMensajesError as cErrorMessage ;
+	RETURN 
+END
+--------- Fin de Validaciones --------------------------------------------
+
+
+BEGIN TRANSACTION	
+
+	BEGIN TRY 
+		
+		----------- Buscar totales por tip de pago -----------------------
+
+		select  @Efectivo		= sum(totefe),
+				@cheque			= sum(totche),
+				@Transferencia	= sum(tottra),
+				@Creditos		= sum(totvou),
+				@Tarjeta		= sum(tottar),
+				@otros			= 0,
+				@totven			= sum(totven)
+		from 
+		(
+			select  isnull(sum(totefe),0) as totefe, 
+					isnull(sum(totche),0) as totche,
+					isnull(sum(tottra),0) as tottra,
+					isnull(sum(totvou),0) as totvou,
+					isnull(sum(tottar),0) as tottar,
+					isnull(sum(totfac),0) as totven
+			from	duke..invdbfventas 
+			where	fecfac			<= @Feccua
+					and sucursal	= @Sucursal
+					and faccer		= 0
+					and tipfac		= 0 
+					and nulo		= 0 
+
+		union all 
+			select  isnull(sum(totefe),0) as totefe, 
+					isnull(sum(totche),0) as totche,
+					isnull(sum(tottra),0) as tottra,
+					isnull(sum(totvou),0) as totvou,
+					isnull(sum(tottar),0) as tottar,
+					isnull(sum(totfac),0) as totven
+			from	duke2..invdbfventas 
+			where	fecfac			<= @Feccua
+					and sucursal	= @Sucursal
+					and faccer		= 0
+					and tipfac		= 0 
+					and nulo		= 0 
+
+		union all 
+
+			select  isnull(sum(totefe),0) as totefe, 
+					isnull(sum(totche),0) as totche,
+					isnull(sum(tottra),0) as tottra,
+									   0  as totvou,
+					isnull(sum(tottar),0) as tottar,
+					isnull(sum(totreg),0) as totven
+			from	duke..cxcdbfingresos 
+			where	fecreg			<= @Feccua
+					and faccer		= 0 
+					and sucursal	= @Sucursal
+					and codcli		= 0
+					and nulo		= 0 
+
+
+		union all 
+
+			select  isnull(sum(totefe),0) as totefe, 
+					isnull(sum(totche),0) as totche,
+					isnull(sum(tottra),0) as tottra,
+									   0  as totvou,
+					isnull(sum(tottar),0) as tottar,
+					isnull(sum(totreg),0) as totven
+			from	duke2..cxcdbfingresos 
+			where	fecreg			<= @Feccua
+					and faccer		= 0 
+					and sucursal	= @Sucursal
+					and codcli		= 0
+					and nulo		= 0 
+
+
+		) as t1
+		------------------------------------------------------------------------
+
+
+			   		 
+		---------------------------------------------------------------------
+		---------- Genero Secuencia 										 
+		---------------------------------------------------------------------
+		select @nNumcua = isnull(max(Numcua), 0) + 1 from invdbfcuadrecaja 
+
+
+		------------Salvando Encabezado -------------------------------------
+		INSERT INTO invdbfcuadrecaja
+				( Numcua, Feccua, Turno, codusu, Hora, Cantidad_2000, Cantidad_1000, Cantidad_500, Cantidad_200, Cantidad_100
+				, Cantidad_50, Cantidad_25, Cantidad_20, Cantidad_10, Cantidad_5, Cantidad_1, Inicaj, Totefe
+				, Totche, Tottar, Cantidad_us, Tasa_us, Total_us, Totdep, Tototr, Totcua
+				, Nulo, Feccan, Usucan, Notcan, Efectivo, Cheque, Transferencia, Creditos, Tarjeta, Otros, Sucursal, idcaja, totven, diferencia,
+				  fecha_registro)
+				
+		SELECT 	  Numcua			= @nNumcua			
+				, Feccua			= T.Item.query('Feccua').value('.','Datetime')
+				, Turno				= T.Item.query('Turno').value('.','Int')
+				, Codusu			= T.Item.query('Codusu').value('.','Int')
+				, Hora				= @cHora
+				, Cantidad_2000		= T.Item.query('Cantidad_2000').value('.','Int')
+				, Cantidad_1000		= T.Item.query('Cantidad_1000').value('.','Int')
+				, Cantidad_500		= T.Item.query('Cantidad_500').value('.','Int')
+				, Cantidad_200		= T.Item.query('Cantidad_200').value('.','Int')
+				, Cantidad_100		= T.Item.query('Cantidad_100').value('.','Int')
+				, Cantidad_50		= T.Item.query('Cantidad_50').value('.','Int')
+				, Cantidad_25		= T.Item.query('Cantidad_25').value('.','Int')
+				, Cantidad_20		= T.Item.query('Cantidad_20').value('.','Int')
+				, Cantidad_10		= T.Item.query('Cantidad_10').value('.','Int')
+				, Cantidad_5		= T.Item.query('Cantidad_5').value('.','Int')
+				, Cantidad_1		= T.Item.query('Cantidad_1').value('.','Int')
+				, Inicaj			= T.Item.query('Inicaj').value('.','Numeric(12,2)') 
+				, Totefe			= T.Item.query('Totefe').value('.','Numeric(12,2)') 
+				, Totche			= T.Item.query('Totche').value('.','Numeric(12,2)') 
+				, Tottar			= T.Item.query('Tottar').value('.','Numeric(12,2)') 
+				, Cantidad_us		= T.Item.query('Cantidad_us').value('.','Numeric(12,2)') 
+				, Tasa_us			= T.Item.query('Tasa_us').value('.','Numeric(12,2)') 
+				, Total_us			= T.Item.query('Total_us').value('.','Numeric(12,2)') 
+				, Totdep			= T.Item.query('Totdep').value('.','Numeric(12,2)') 
+				, Tototr			= T.Item.query('Tototr').value('.','Numeric(12,2)') 
+				, Totcua			= T.Item.query('Totcua').value('.','Numeric(12,2)') 
+				, Nulo				= 0
+				, Feccan			= ''
+				, Usucan			= 0
+				, Notcan			= ''
+				, Efectivo			= @Efectivo
+				, Cheque			= @Cheque	
+				, Transferencia		= @Transferencia
+				, Creditos			= @Creditos
+				, Tarjeta			= @Tarjeta
+				, Otros				= @Otros
+				, Sucursal			= @Sucursal
+				, IdCaja			= 1
+				, Totven			= @Totven
+				, Diferencia		= (@Totcua-@Totven)
+				, fecha_registro	= @cfecha_registro
+
+		FROM @cDetalle_xml.nodes('Encabezado') as T(Item)	;
+
+
+		IF @@ROWCOUNT <= 0 
+		BEGIN
+			ROLLBACK TRANSACTION	;
+			RAISERROR ('No se registro ninguna operación, Registros afectados (cero).', 16, 1);  
+		END
+		------------------------------------------------------------------------------------------------
+
+		
+		------------Salvando Detalle -------------------------------------
+		insert into invdbfcuadrecaja_detalle (idcuadre, numfac, fecfac, nomcli, totfac, nulo, tipo)
+		select @nNumcua, numfac, fecfac, nomcli, totfac, nulo, 'VENTAS' AS tipo		
+		from	duke..invdbfventas 
+		where	fecfac		<= @Feccua
+			and sucursal	= @Sucursal
+			and faccer		= 0 
+			and tipfac		= 0 
+
+		union all 
+
+		select @nNumcua, numfac, fecfac, nomcli, totfac, nulo, 'VENTAS' AS tipo
+		from	duke2..invdbfventas 
+		where	fecfac		<= @Feccua
+			and sucursal	= @Sucursal
+			and faccer		= 0 
+			and tipfac		= 0 
+
+		union all 
+
+		select @nNumcua, numreg, fecreg, nomcli, totreg, nulo, 'OTROS INGRESOS' as tipo				
+		from	duke..cxcdbfingresos 
+		where	fecreg		<= @Feccua
+			and sucursal	= @Sucursal
+			and codcli		= 0
+			and faccer		= 0 
+
+		union all 
+
+		select @nNumcua, numreg, fecreg, nomcli, totreg, nulo, 'OTROS INGRESOS' as tipo	
+		from	duke2..cxcdbfingresos 
+		where	fecreg		<= @Feccua
+			and sucursal	= @Sucursal
+			and faccer		= 0 
+		------------------------------------------------------------------------------------------------
+
+
+		------------Actualizando las ventas y Otros ingresos como procesados -------------------------------------
+		update duke..invdbfventas  set faccer = @nNumcua 
+		where	fecfac		<= @Feccua
+			and sucursal	= @Sucursal
+			and faccer		= 0 
+
+		update duke2..invdbfventas  set faccer = @nNumcua 
+		where	fecfac		<= @Feccua
+			and sucursal	= @Sucursal
+			and faccer		= 0 
+
+		update duke..cxcdbfingresos  set faccer = @nNumcua 
+		where	fecreg		<= @Feccua
+			and sucursal	= @Sucursal
+			and faccer		= 0 
+
+		update duke2..cxcdbfingresos  set faccer = @nNumcua 
+		where	fecreg		<= @Feccua
+			and sucursal	= @Sucursal
+			and codcli		= 0
+			and faccer		= 0 
+		------------------------------------------------------------------------------------------------
+
+
+
+	IF @@TRANCOUNT > 0 
+		COMMIT TRANSACTION	;
+
+
+	SELECT @nNumcua as Retorno	;
+
+END TRY 
+
+BEGIN CATCH
+
+	IF @@TRANCOUNT > 0 
+		ROLLBACK TRANSACTION	;
+
+	DECLARE @nError_Line						int				= ERROR_LINE()				,
+			@cerror_message						nvarchar(MAX)	= ERROR_MESSAGE()			,
+			@cNombre_Procedimiento_Almacenado	nvarchar(200)	= OBJECT_NAME(@@PROCID)	 	,
+			@nError_Numero						int				= ERROR_NUMBER()			;
+
+
+
+	SELECT 0 as Retorno
+			, ERROR_NUMBER() 			AS 	cErrorNumber  
+			, ERROR_SEVERITY()			AS 	cErrorSeverity 
+			, ERROR_STATE() 			AS 	cErrorState
+			, OBJECT_NAME(@@PROCID)		AS 	cErrorProcedure 
+			, ERROR_LINE() 				AS 	cErrorLine
+			, ERROR_MESSAGE() 			AS 	cErrorMessage	;
+
+
+END CATCH
+
+
+
+Create                                                                                     PROCEDURE [dbo].[pa_inv_cuadre_caja_cancelacion]
+
+	@Numero_cuadre			int						,
+	@Fecha_cancelacion		date					,
+	@Codigo_usuario			int						,
+	@Nota_cancelacion		varchar(100)	= ''
+
+----WITH ENCRYPTION
+
+AS
+
+SET NOCOUNT ON	;
+
+DECLARE @cHora				nvarchar(10)	= CONVERT(nvarchar, GETDATE(), 108) 	,
+		@Totcua				numeric(18,2)				,
+
+		@lError				bit				= 'false' 	,
+		@cMensajesError		nvarchar(MAX)	= '' 		,
+		@cfecha_registro	datetime		= GETDATE()		;
+
+
+----------------- Validaciones
+
+IF ( @Numero_cuadre = 0 or @Numero_cuadre is null ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El número de cuadre no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+
+IF ( @Fecha_cancelacion = '' or @Fecha_cancelacion is null ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: La fecha de la cancelación del cuadre no es válida.'	;
+	SET @lError = 'true'  ;
+END
+
+
+IF ( @Codigo_usuario = 0 or @Codigo_usuario is null ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El código del ususario cuadre no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+IF ( @lError = 'true' ) 
+BEGIN
+	SELECT -1 as Retorno, @cMensajesError as cErrorMessage ;
+	RETURN 
+END
+--------- Fin de Validaciones --------------------------------------------
+
+
+BEGIN TRANSACTION	
+
+	BEGIN TRY 
+
+
+		---------------------------------------------------------------------
+		---------- Genero Secuencia 										 
+		---------------------------------------------------------------------
+	
+		update invdbfcuadrecaja set 
+				nulo	= 1	, 
+				feccan	= @Fecha_cancelacion ,
+				notcan	= @Nota_cancelacion	,
+				usucan  = @Codigo_usuario
+		where numcua	= @Numero_cuadre 
+	
+		IF @@ROWCOUNT <= 0 
+		BEGIN
+			ROLLBACK TRANSACTION	;
+			RAISERROR ('no se pudo cancelar el cuadre.', 16, 1);  
+		END
+		------------------------------------------------------------------------------------------------
+
+		
+		------------Cancelado detalle de facturas -------------------------------------
+		update duke..invdbfventas set faccer = 0 where faccer = @Numero_cuadre 
+		update duke2..invdbfventas set faccer = 0 where faccer = @Numero_cuadre 
+
+
+		update duke..cxcdbfingresos set faccer = 0 where faccer = @Numero_cuadre 
+		update duke2..cxcdbfingresos set faccer = 0 where faccer = @Numero_cuadre 
+		------------------------------------------------------------------------------------------------
+
+	IF @@TRANCOUNT > 0 
+		COMMIT TRANSACTION	;
+
+
+	SELECT @Numero_cuadre as Retorno	;
+
+END TRY 
+
+BEGIN CATCH
+
+	IF @@TRANCOUNT > 0 
+		ROLLBACK TRANSACTION	;
+
+	DECLARE @nError_Line						int				= ERROR_LINE()				,
+			@cerror_message						nvarchar(MAX)	= ERROR_MESSAGE()			,
+			@cNombre_Procedimiento_Almacenado	nvarchar(200)	= OBJECT_NAME(@@PROCID)	 	,
+			@nError_Numero						int				= ERROR_NUMBER()			;
+
+
+
+	SELECT 0 as Retorno
+			, ERROR_NUMBER() 			AS 	cErrorNumber  
+			, ERROR_SEVERITY()			AS 	cErrorSeverity 
+			, ERROR_STATE() 			AS 	cErrorState
+			, OBJECT_NAME(@@PROCID)		AS 	cErrorProcedure 
+			, ERROR_LINE() 				AS 	cErrorLine
+			, ERROR_MESSAGE() 			AS 	cErrorMessage	;
+
+
+END CATCH
+
+
+
+-- =============================================
+-- Author:		SPS
+-- Creado date: 13 nov 2023
+-- Description:	Salvar el inventario inicial para luego hacer el cierre 
+--				Inventario y detalle, esto esta en duke_comun 
+--				
+
+-- Actualizaciones		descripcion					
+-- 29-06-2024			correccion del error al modificar registros 
+--						
+-- =============================================
+
+Create                                                                                           PROCEDURE [dbo].[pa_Inv_inventario_inicial]
+
+	@cDetalle_xml		XML				
+
+
+
+----WITH ENCRYPTION
+
+AS
+
+SET NOCOUNT ON	;
+
+DECLARE @cNumero			varchar(10)		,
+		@cProceso			nvarchar(30)	,		--INSERTAR,			MODIFICAR
+
+		@Fecha				date			,
+		@cHora				nvarchar(10)	= CONVERT(nvarchar, GETDATE(), 108) 	,
+
+		@Codemp				int				,
+		@Codalm				tinyint			,
+		@Sucursal			tinyint			,
+
+		@nTotal				numeric(18,2)				,
+
+		@lError				bit				= 'false' 	,
+		@cMensajesError		nvarchar(MAX)	= '' 		,
+		@cfecha_registro	datetime		= GETDATE()		;
+
+
+---------- Extraer el número del xml
+SELECT	 
+		  @cNumero			= T.Item.query('Numero').value('.','varchar(10)') 
+		, @cProceso			= T.Item.query('Proceso').value('.','varchar(30)') 
+		
+		, @Codemp			= T.Item.query('Codemp').value('.','int')  
+		, @Codalm			= T.Item.query('Codalm').value('.','tinyint')	
+		, @Sucursal			= T.Item.query('Sucursal').value('.','tinyint')	
+		
+FROM	@cDetalle_xml.nodes('Encabezado') AS T(Item)	;
+-----------------------------------------------------------------------------
+
+
+
+----------------- Validaciones
+
+IF ( @cNumero = '' or @cNumero is null ) and ( @cProceso = 'MODIFICAR' ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El número de registro para modificar no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+IF (@cProceso is null ) or ( @cProceso = '' ) OR (@cProceso <> 'INSERTAR' AND @cProceso <> 'MODIFICAR' ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El proceso a ejecutar (CREAR, MODIFICAR) no puede estar en blanco o no es válido.' ;
+	SET @lError = 'true'  ;
+END
+
+IF ( @Codemp <= 0 ) or ( @Codemp IS NULL ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El código del usuario no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+IF ( @Codalm <= 0 ) or ( @Codalm IS NULL ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El código del almacen no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+IF ( @Sucursal <= 0 ) or ( @Sucursal IS NULL ) 
+BEGIN 
+	SET @cMensajesError = @cMensajesError + 'Error: El código de la sucursal no es válido.'	;
+	SET @lError = 'true'  ;
+END
+
+IF ( @lError = 'true' ) 
+BEGIN
+	SELECT '' as Retorno, @cMensajesError as cErrorMessage ;
+	RETURN 
+END
+------- Fin de Validaciones --------------------------------------------
+
+
+BEGIN TRANSACTION	
+
+	BEGIN TRY 
+
+		IF @cProceso = 'INSERTAR' 
+			BEGIN 
+
+
+			---------------------------------------------------------------------
+			---------- Genero Secuencia 										 
+			---------------------------------------------------------------------
+			Select @cNumero = RIGHT( '0000000000' + CONVERT(VARCHAR(10), isnull(CONVERT(int, MAX(Numero)),0) + 1), 10 ) 
+			from duke_comun..Invdbfinventarioinicial
+
+
+			------------Salvando Encabezado -------------------------------------
+			INSERT INTO duke_comun..Invdbfinventarioinicial
+				(	 Numero, Fecha, Hora, Codemp, Procesado, Codalm, Nulo, Feccan
+					, Notcan, Usucan, Sucursal, Refreg, Codtra
+
+				)
+					
+			SELECT 	 Numero			= @cNumero
+					, Fecha			= T.Item.query('Fecha').value('.','date')
+					, Hora			= @cHora
+					, Codemp		= T.Item.query('Codemp').value('.','Int')
+					, Procesado		= ''
+					, Codalm		= T.Item.query('Codalm').value('.','Int')
+					, Nulo			= 0
+					, Feccan		= ''
+					, Notcan		= ''
+					, Usucan		= 0
+					, Sucursal		= T.Item.query('Sucursal').value('.','Int')
+					, Refreg		= T.Item.query('Refreg').value('.','nvarchar(50)') 
+					, Codtra		= ''
+
+			FROM @cDetalle_xml.nodes('Encabezado') as T(Item)	;
+
+			IF @@ROWCOUNT <= 0 
+			BEGIN
+				ROLLBACK TRANSACTION	;
+				RAISERROR ('No se pudo salvar en el encabezado del inventario inicial.', 16, 1);  
+			END
+
+		END
+
+
+
+		IF @cproceso = 'MODIFICAR'
+
+			BEGIN
+
+				--------- Borra detalle
+				DELETE FROM duke_comun..Invdbfdetinventarioinicial where Numero = @cNumero
+
+
+				UPDATE duke_comun.dbo.Invdbfinventarioinicial SET
+
+					 Fecha			= T.Item.query('Fecha').value('.','date')
+					, Codemp		= T.Item.query('Codemp').value('.','Int')
+					, Procesado		= ''
+					, Codalm		= T.Item.query('Codalm').value('.','Int')
+					, Sucursal		= T.Item.query('Sucursal').value('.','Int')
+					, Refreg		= T.Item.query('Refreg').value('.','nvarchar(50)') 
+					, Codtra		= ''
+
+
+				FROM	@cDetalle_xml.nodes('Encabezado') AS T(Item)
+
+				WHERE Numero = @cNumero	;
+
+				IF @@ROWCOUNT <= 0 
+				BEGIN
+					ROLLBACK TRANSACTION	;
+					RAISERROR ('No se pudo actualizar los datos en el encabezado del inventario inicial.', 16, 1);  
+				END
+
+		END
+		----------------------------------------------------------------------------------------------------
+
+
+
+		------------Salvando Detalle -------------------------------------
+		INSERT INTO duke_comun..Invdbfdetinventarioinicial
+				( Numero, Codpro, Coduni, Canpro, Canant, Conpro, Conant, Orden, Costo	)
+
+		SELECT	  Numero		= @cNumero
+				, Codpro		= T.Item.query('Codpro').value('.','Int')
+				, Coduni		= T.Item.query('Coduni').value('.','Int')
+				, Canpro		= T.Item.query('Canpro').value('.','Numeric(18,4)') 
+				, Canant		= T.Item.query('Canant').value('.','Numeric(18,4)') 
+				, Conpro		= T.Item.query('Conpro').value('.','Numeric(18,4)') 
+				, Conant		= T.Item.query('Conant').value('.','Numeric(18,4)') 
+				, Orden			= T.Item.query('Orden').value('.','Int')
+				, Costo			= T.Item.query('Costo').value('.','Numeric(18,6)') 
+
+		FROM @cDetalle_xml.nodes('Encabezado/Detalle') as T(Item)	;
+
+
+		IF @@ROWCOUNT <= 0 
+		BEGIN
+			ROLLBACK TRANSACTION	;
+			RAISERROR ('No se pudo salvar los datos en el detalle del inventario inicial.', 16, 1);  
+		END
+		----------------------------------------------------------------------------------------------------
+
+
+
+
+
+	IF @@TRANCOUNT > 0 
+		COMMIT TRANSACTION	;
+
+	SELECT @cNumero as Retorno	;
+
+END TRY 
+
+BEGIN CATCH
+
+	IF @@TRANCOUNT > 0 
+		ROLLBACK TRANSACTION	;
+
+	DECLARE @nError_Line						int				= ERROR_LINE()				,
+			@cerror_message						nvarchar(MAX)	= ERROR_MESSAGE()			,
+			@cNombre_Procedimiento_Almacenado	nvarchar(200)	= OBJECT_NAME(@@PROCID)	 	,
+			@nError_Numero						int				= ERROR_NUMBER()			;
+
+
+
+	SELECT '' as Retorno
+			, ERROR_NUMBER() 			AS 	cErrorNumber  
+			, ERROR_SEVERITY()			AS 	cErrorSeverity 
+			, ERROR_STATE() 			AS 	cErrorState
+			, OBJECT_NAME(@@PROCID)		AS 	cErrorProcedure 
+			, ERROR_LINE() 				AS 	cErrorLine
+			, ERROR_MESSAGE() 			AS 	cErrorMessage	;
+
+
+END CATCH

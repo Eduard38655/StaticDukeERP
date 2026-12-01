@@ -1,0 +1,1467 @@
+{
+  "checkedUtc": "2026-10-23T18:46:26.031Z",
+  "syntheticOnly": true,
+  "sql": false,
+  "browser": "Microsoft Edge headless; CDP via Node WebSocket",
+  "checks": [
+    {
+      "label": "launcher-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.",
+      "activeElement": {
+        "tag": "BODY",
+        "label": null,
+        "popup": null,
+        "text": "\n    \n    DDUKEERPGestión que avanzaPrincipalDashboardVentasPrefacturaFinancieroContabilidadSistema operativoDukeERP · v1.0DDUKEERPGestión que avanzaPrincipalDa"
+      },
+      "openDialogs": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Catálogo de cuentas-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Catálogo de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nCatálogo de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nCatálogo de cuentas\n\nCuentas, clasificación y saldos iniciales guardados.\n\nBuscar cuenta\nIncluir inactivas\nBuscar cuentas\n\n2 cuentas\n\nCUENTA / DESCRIPCIÓN\tCONTROL\tTIPO\tNATURALEZA\tGRUPO / NIVEL\tDÉBITO INICIAL\tCRÉDITO INICIAL\tESTADO / FECHA\n110101000001\n\nEFECTIVO SINTÉTICO QA\n\n\t1101\t2\t1\t1 / 4\t10.25\t0.00\tActivo\n\n1 ene 2026\n\n\n410101000001\n\nINGRESOS SINTÉTICOS QA\n\n\t4101\t2\t2\t4 / 4\t0.00\t10.25\tActivo\n\n1 ene 2026\n\nCerrar pantalla",
+      "dialogWidth": 352,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/catalog",
+          "search": "?search=&includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Tipos de transacción-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Tipos de transacción"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nTipos de transacción\n\nConsulta de información guardada.\n\nActualizar consulta\nTipos de transacción\n\nLa secuencia mostrada está guardada; no reserva una nueva entrada.\n\nIncluir tipos inactivos\nCÓDIGO / DESCRIPCIÓN\tÚLTIMA SECUENCIA\tINDICADOR (VER)\tORDEN\tESTADO\nDG\n\nDIARIO GENERAL QA\n\n\t123\t—\t—\tActivo\nCerrar pantalla",
+      "dialogWidth": 352,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-type-catalog",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Períodos contables-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Períodos contables"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nPeríodos contables\n\nConsulta de información guardada.\n\nActualizar consulta\nPeríodos contables\n\n2 períodos registrados\n\nPERÍODO\tMES\tDESDE\tHASTA\tESTADO\n2026\tSEPTIEMBRE QA\t1 sept 2026\t30 sept 2026\tCerrado\n2026\tOCTUBRE QA\t1 oct 2026\t31 oct 2026\tActivo\nCerrar pantalla",
+      "dialogWidth": 352,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Configuración de cuentas-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Configuración de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nConfiguración de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nConfiguración de cuentas\n\nConsulta las cuentas de inventario y costo asignadas. El mantenimiento aún está pendiente.\n\nBuscar configuración\nIncluir configuraciones inactivas\n\n2 de 2 configuraciones\n\n2 · MERCANCÍA SINTÉTICA QA\nActivo\nCuenta de inventario\n001101\n\nINVENTARIO SINTÉTICO QA\n\nCuenta de costo\n005101\n\nCOSTO SINTÉTICO QA\n\n3 · CONFIGURACIÓN SIN MAESTRO QA\nActivo\nCuenta de inventario\n009999\n\nDescripción no disponible\n\nCuenta de costo\nSin cuenta asignada\nLa cuenta de inventario no tiene una descripción inequívoca en el catálogo.\nCerrar pantalla",
+      "dialogWidth": 352,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/account-configurations",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Entradas de diario-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Entradas de diario"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 276,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 276,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nEntradas de diario\n\nConsulta de información guardada.\n\nActualizar consulta\nEntradas de diario\n\nBusca entradas y consulta su cabecera y renglones completos.\n\nDesde\nHasta\nNúmero de entrada\nReferencia\nTipo de transacción\nTodos los tipos\nEstado\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nConsultar entradas\n\nRango consultado: 2026-10-01 a 2026-10-31. Los cambios de filtros se aplican al consultar.\n\nNÚMERO / FECHA\tTIPO / REFERENCIA\tCONCEPTO\tDÉBITOS\tCRÉDITOS\tESTADO\tDETALLE\nJQA0000001\n\n1 oct 2026\n\n\tDG\n\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\n\n\tASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000002\n\n2 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tAnulado\n\nPosteo: 0\n\n\tVer\nJQA0000003\n\n3 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000004\n\n4 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000005\n\n5 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000006\n\n6 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000007\n\n7 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000008\n\n8 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000009\n\n9 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000010\n\n10 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000011\n\n11 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000012\n\n12 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000013\n\n13 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000014\n\n14 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000015\n\n15 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000016\n\n16 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000017\n\n17 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000018\n\n18 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000019\n\n19 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000020\n\n20 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000021\n\n21 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000022\n\n22 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000023\n\n23 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000024\n\n24 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000025\n\n25 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\n\n26 registros · Página 1 de 2\n\nAnterior\nSiguiente\nCerrar pantalla",
+      "dialogWidth": 352,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-history",
+          "search": "?from=2026-10-01&to=2026-10-31&status=all&page=1&pageSize=25",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "journal-detail-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Entradas de diario",
+        "Entrada de diario JQA0000001"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 276,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 276,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nEntradas de diario\n\nConsulta de información guardada.\n\nActualizar consulta\nEntradas de diario\n\nBusca entradas y consulta su cabecera y renglones completos.\n\nDesde\nHasta\nNúmero de entrada\nReferencia\nTipo de transacción\nTodos los tipos\nEstado\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nConsultar entradas\n\nRango consultado: 2026-10-01 a 2026-10-31. Los cambios de filtros se aplican al consultar.\n\nNÚMERO / FECHA\tTIPO / REFERENCIA\tCONCEPTO\tDÉBITOS\tCRÉDITOS\tESTADO\tDETALLE\nJQA0000001\n\n1 oct 2026\n\n\tDG\n\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\n\n\tASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000002\n\n2 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tAnulado\n\nPosteo: 0\n\n\tVer\nJQA0000003\n\n3 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000004\n\n4 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000005\n\n5 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000006\n\n6 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000007\n\n7 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000008\n\n8 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000009\n\n9 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000010\n\n10 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000011\n\n11 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000012\n\n12 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000013\n\n13 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000014\n\n14 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000015\n\n15 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000016\n\n16 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000017\n\n17 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000018\n\n18 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000019\n\n19 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000020\n\n20 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000021\n\n21 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000022\n\n22 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000023\n\n23 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000024\n\n24 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000025\n\n25 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\n\n26 registros · Página 1 de 2\n\nAnterior\nSiguiente\nEntrada de diario JQA0000001\n\nCabecera y renglones guardados del documento.\n\nRevisa las advertencias del documento\n\nLos totales guardados no coinciden con la suma de las líneas. Se muestran ambos valores sin modificarlos.\nAlgunas cuentas están ausentes o repetidas en el catálogo; se conservan sus líneas.\nNúmero\nJQA0000001\nFecha\n1 oct 2026\nTipo\nDG · DIARIO GENERAL QA\nReferencia\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\nConcepto\nASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\nConcepto adicional 2\nConcepto adicional sintético\nConcepto adicional 3\n—\nNCF\n—\nUsuario registrado\n9001\nFecha de registro\n1 oct 2026\nEstado\nActivo\nEstado de posteo guardado\n0\nORDEN / ID\tCUENTA / DESCRIPCIÓN\tDÉBITO\tCRÉDITO\n1\n\nID 1\n\n\t110101000001\n\nDescripción no disponible\n\n\t1,234,566.89\t0.00\n2\n\nID 2\n\n\t410101000001\n\nINGRESOS SINTÉTICOS QA\n\n\t0.00\t1,234,567.89\nTotales de renglones\t1,234,566.89\t1,234,567.89\nTotales de cabecera\t1,234,567.89\t1,234,567.89\nCerrar pantalla",
+      "dialogWidth": 352,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 2,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-history",
+          "search": "?from=2026-10-01&to=2026-10-31&status=all&page=1&pageSize=25",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries/JQA0000001",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Cierres fiscales-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Cierres fiscales guardados"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nCierres fiscales\n\nConsulta de información guardada.\n\nActualizar consulta\nCierres fiscales guardados\n\nConsulta los registros y sus importes almacenados.\n\nAño del cierre\nIncluir anulados\nConsultar cierres\nAÑO / ID\tENTRADA\tRANGO GUARDADO\tDÉBITOS\tCRÉDITOS\tSALDO FINAL\tESTADO\tDETALLE\n2025\n\nID 1\n\n\tCIQA000001\t1 ene 2025\n31 dic 2025\t100.00\t137.45\t-37.45\tActivo\tVer\n\n1 registros · Página 1 de 1\n\nAnterior\nSiguiente\nCerrar pantalla",
+      "dialogWidth": 352,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/fiscal-closes",
+          "search": "?includeCancelled=true&page=1&pageSize=25",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Reportes contables-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Reportes contables"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 242,
+          "height": 44,
+          "invalid": null
+        },
+        {
+          "width": 242,
+          "height": 44,
+          "invalid": null
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nReportes contables\n\nConsulta de información guardada.\n\nReportes contables\n\nAbre el documento autorizado para imprimir o guardar como PDF.\n\nCatálogo de cuentas\nFiltrar cuentas del reporte\nIncluir cuentas inactivas\nAbrir catálogo para imprimir\nDiario general\n\nMáximo 50 entradas por reporte. Reduce el rango o filtra por número, referencia o tipo si supera ese límite. Los totales generales excluyen entradas anuladas.\n\nDesde (reporte)\nHasta (reporte)\nNúmero (reporte)\nReferencia (reporte)\nTipo (reporte)\nTodos los tipos\nEstado (reporte)\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nAbrir diario para imprimir\nCerrar pantalla",
+      "dialogWidth": 352,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "launcher-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.",
+      "activeElement": {
+        "tag": "BODY",
+        "label": null,
+        "popup": null,
+        "text": "\n    \n    DDUKEERPGestión que avanzaPrincipalDashboardVentasPrefacturaFinancieroContabilidadSistema operativoDukeERP · v1.0DDUKEERPGestión que avanzaPrincipalDa"
+      },
+      "openDialogs": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Catálogo de cuentas-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Catálogo de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nCatálogo de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nCatálogo de cuentas\n\nCuentas, clasificación y saldos iniciales guardados.\n\nBuscar cuenta\nIncluir inactivas\nBuscar cuentas\n\n2 cuentas\n\nCUENTA / DESCRIPCIÓN\tCONTROL\tTIPO\tNATURALEZA\tGRUPO / NIVEL\tDÉBITO INICIAL\tCRÉDITO INICIAL\tESTADO / FECHA\n110101000001\n\nEFECTIVO SINTÉTICO QA\n\n\t1101\t2\t1\t1 / 4\t10.25\t0.00\tActivo\n\n1 ene 2026\n\n\n410101000001\n\nINGRESOS SINTÉTICOS QA\n\n\t4101\t2\t2\t4 / 4\t0.00\t10.25\tActivo\n\n1 ene 2026\n\nCerrar pantalla",
+      "dialogWidth": 730,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/catalog",
+          "search": "?search=&includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Tipos de transacción-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Tipos de transacción"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nTipos de transacción\n\nConsulta de información guardada.\n\nActualizar consulta\nTipos de transacción\n\nLa secuencia mostrada está guardada; no reserva una nueva entrada.\n\nIncluir tipos inactivos\nCÓDIGO / DESCRIPCIÓN\tÚLTIMA SECUENCIA\tINDICADOR (VER)\tORDEN\tESTADO\nDG\n\nDIARIO GENERAL QA\n\n\t123\t—\t—\tActivo\nCerrar pantalla",
+      "dialogWidth": 730,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-type-catalog",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Períodos contables-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Períodos contables"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nPeríodos contables\n\nConsulta de información guardada.\n\nActualizar consulta\nPeríodos contables\n\n2 períodos registrados\n\nPERÍODO\tMES\tDESDE\tHASTA\tESTADO\n2026\tSEPTIEMBRE QA\t1 sept 2026\t30 sept 2026\tCerrado\n2026\tOCTUBRE QA\t1 oct 2026\t31 oct 2026\tActivo\nCerrar pantalla",
+      "dialogWidth": 730,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Configuración de cuentas-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Configuración de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nConfiguración de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nConfiguración de cuentas\n\nConsulta las cuentas de inventario y costo asignadas. El mantenimiento aún está pendiente.\n\nBuscar configuración\nIncluir configuraciones inactivas\n\n2 de 2 configuraciones\n\n2 · MERCANCÍA SINTÉTICA QA\nActivo\nCuenta de inventario\n001101\n\nINVENTARIO SINTÉTICO QA\n\nCuenta de costo\n005101\n\nCOSTO SINTÉTICO QA\n\n3 · CONFIGURACIÓN SIN MAESTRO QA\nActivo\nCuenta de inventario\n009999\n\nDescripción no disponible\n\nCuenta de costo\nSin cuenta asignada\nLa cuenta de inventario no tiene una descripción inequívoca en el catálogo.\nCerrar pantalla",
+      "dialogWidth": 730,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/account-configurations",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Entradas de diario-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Entradas de diario"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 309.5,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 309.5,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nEntradas de diario\n\nConsulta de información guardada.\n\nActualizar consulta\nEntradas de diario\n\nBusca entradas y consulta su cabecera y renglones completos.\n\nDesde\nHasta\nNúmero de entrada\nReferencia\nTipo de transacción\nTodos los tipos\nEstado\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nConsultar entradas\n\nRango consultado: 2026-10-01 a 2026-10-31. Los cambios de filtros se aplican al consultar.\n\nNÚMERO / FECHA\tTIPO / REFERENCIA\tCONCEPTO\tDÉBITOS\tCRÉDITOS\tESTADO\tDETALLE\nJQA0000001\n\n1 oct 2026\n\n\tDG\n\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\n\n\tASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000002\n\n2 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tAnulado\n\nPosteo: 0\n\n\tVer\nJQA0000003\n\n3 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000004\n\n4 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000005\n\n5 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000006\n\n6 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000007\n\n7 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000008\n\n8 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000009\n\n9 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000010\n\n10 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000011\n\n11 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000012\n\n12 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000013\n\n13 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000014\n\n14 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000015\n\n15 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000016\n\n16 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000017\n\n17 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000018\n\n18 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000019\n\n19 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000020\n\n20 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000021\n\n21 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000022\n\n22 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000023\n\n23 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000024\n\n24 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000025\n\n25 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\n\n26 registros · Página 1 de 2\n\nAnterior\nSiguiente\nCerrar pantalla",
+      "dialogWidth": 730,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-history",
+          "search": "?from=2026-10-01&to=2026-10-31&status=all&page=1&pageSize=25",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "journal-detail-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Entradas de diario",
+        "Entrada de diario JQA0000001"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 309.5,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 309.5,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nEntradas de diario\n\nConsulta de información guardada.\n\nActualizar consulta\nEntradas de diario\n\nBusca entradas y consulta su cabecera y renglones completos.\n\nDesde\nHasta\nNúmero de entrada\nReferencia\nTipo de transacción\nTodos los tipos\nEstado\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nConsultar entradas\n\nRango consultado: 2026-10-01 a 2026-10-31. Los cambios de filtros se aplican al consultar.\n\nNÚMERO / FECHA\tTIPO / REFERENCIA\tCONCEPTO\tDÉBITOS\tCRÉDITOS\tESTADO\tDETALLE\nJQA0000001\n\n1 oct 2026\n\n\tDG\n\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\n\n\tASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000002\n\n2 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tAnulado\n\nPosteo: 0\n\n\tVer\nJQA0000003\n\n3 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000004\n\n4 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000005\n\n5 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000006\n\n6 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000007\n\n7 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000008\n\n8 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000009\n\n9 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000010\n\n10 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000011\n\n11 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000012\n\n12 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000013\n\n13 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000014\n\n14 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000015\n\n15 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000016\n\n16 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000017\n\n17 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000018\n\n18 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000019\n\n19 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000020\n\n20 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000021\n\n21 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000022\n\n22 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000023\n\n23 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000024\n\n24 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000025\n\n25 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\n\n26 registros · Página 1 de 2\n\nAnterior\nSiguiente\nEntrada de diario JQA0000001\n\nCabecera y renglones guardados del documento.\n\nRevisa las advertencias del documento\n\nLos totales guardados no coinciden con la suma de las líneas. Se muestran ambos valores sin modificarlos.\nAlgunas cuentas están ausentes o repetidas en el catálogo; se conservan sus líneas.\nNúmero\nJQA0000001\nFecha\n1 oct 2026\nTipo\nDG · DIARIO GENERAL QA\nReferencia\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\nConcepto\nASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\nConcepto adicional 2\nConcepto adicional sintético\nConcepto adicional 3\n—\nNCF\n—\nUsuario registrado\n9001\nFecha de registro\n1 oct 2026\nEstado\nActivo\nEstado de posteo guardado\n0\nORDEN / ID\tCUENTA / DESCRIPCIÓN\tDÉBITO\tCRÉDITO\n1\n\nID 1\n\n\t110101000001\n\nDescripción no disponible\n\n\t1,234,566.89\t0.00\n2\n\nID 2\n\n\t410101000001\n\nINGRESOS SINTÉTICOS QA\n\n\t0.00\t1,234,567.89\nTotales de renglones\t1,234,566.89\t1,234,567.89\nTotales de cabecera\t1,234,567.89\t1,234,567.89\nCerrar pantalla",
+      "dialogWidth": 730,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 2,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-history",
+          "search": "?from=2026-10-01&to=2026-10-31&status=all&page=1&pageSize=25",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries/JQA0000001",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Cierres fiscales-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Cierres fiscales guardados"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nCierres fiscales\n\nConsulta de información guardada.\n\nActualizar consulta\nCierres fiscales guardados\n\nConsulta los registros y sus importes almacenados.\n\nAño del cierre\nIncluir anulados\nConsultar cierres\nAÑO / ID\tENTRADA\tRANGO GUARDADO\tDÉBITOS\tCRÉDITOS\tSALDO FINAL\tESTADO\tDETALLE\n2025\n\nID 1\n\n\tCIQA000001\t1 ene 2025\n31 dic 2025\t100.00\t137.45\t-37.45\tActivo\tVer\n\n1 registros · Página 1 de 1\n\nAnterior\nSiguiente\nCerrar pantalla",
+      "dialogWidth": 730,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/fiscal-closes",
+          "search": "?includeCancelled=true&page=1&pageSize=25",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Reportes contables-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Reportes contables"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 300,
+          "height": 44,
+          "invalid": null
+        },
+        {
+          "width": 300,
+          "height": 44,
+          "invalid": null
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nReportes contables\n\nConsulta de información guardada.\n\nReportes contables\n\nAbre el documento autorizado para imprimir o guardar como PDF.\n\nCatálogo de cuentas\nFiltrar cuentas del reporte\nIncluir cuentas inactivas\nAbrir catálogo para imprimir\nDiario general\n\nMáximo 50 entradas por reporte. Reduce el rango o filtra por número, referencia o tipo si supera ese límite. Los totales generales excluyen entradas anuladas.\n\nDesde (reporte)\nHasta (reporte)\nNúmero (reporte)\nReferencia (reporte)\nTipo (reporte)\nTodos los tipos\nEstado (reporte)\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nAbrir diario para imprimir\nCerrar pantalla",
+      "dialogWidth": 730,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "launcher-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.",
+      "activeElement": {
+        "tag": "BODY",
+        "label": null,
+        "popup": null,
+        "text": "\n    \n    DDUKEERPGestión que avanzaPrincipalDashboardVentasPrefacturaFinancieroContabilidadSistema operativoDukeERP · v1.0DDUKEERPGestión que avanzaPrincipalDa"
+      },
+      "openDialogs": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Catálogo de cuentas-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Catálogo de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nCatálogo de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nCatálogo de cuentas\n\nCuentas, clasificación y saldos iniciales guardados.\n\nBuscar cuenta\nIncluir inactivas\nBuscar cuentas\n\n2 cuentas\n\nCUENTA / DESCRIPCIÓN\tCONTROL\tTIPO\tNATURALEZA\tGRUPO / NIVEL\tDÉBITO INICIAL\tCRÉDITO INICIAL\tESTADO / FECHA\n110101000001\n\nEFECTIVO SINTÉTICO QA\n\n\t1101\t2\t1\t1 / 4\t10.25\t0.00\tActivo\n\n1 ene 2026\n\n\n410101000001\n\nINGRESOS SINTÉTICOS QA\n\n\t4101\t2\t2\t4 / 4\t0.00\t10.25\tActivo\n\n1 ene 2026\n\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/catalog",
+          "search": "?search=&includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Tipos de transacción-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Tipos de transacción"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nTipos de transacción\n\nConsulta de información guardada.\n\nActualizar consulta\nTipos de transacción\n\nLa secuencia mostrada está guardada; no reserva una nueva entrada.\n\nIncluir tipos inactivos\nCÓDIGO / DESCRIPCIÓN\tÚLTIMA SECUENCIA\tINDICADOR (VER)\tORDEN\tESTADO\nDG\n\nDIARIO GENERAL QA\n\n\t123\t—\t—\tActivo\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-type-catalog",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Períodos contables-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Períodos contables"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nPeríodos contables\n\nConsulta de información guardada.\n\nActualizar consulta\nPeríodos contables\n\n2 períodos registrados\n\nPERÍODO\tMES\tDESDE\tHASTA\tESTADO\n2026\tSEPTIEMBRE QA\t1 sept 2026\t30 sept 2026\tCerrado\n2026\tOCTUBRE QA\t1 oct 2026\t31 oct 2026\tActivo\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Configuración de cuentas-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Configuración de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nConfiguración de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nConfiguración de cuentas\n\nConsulta las cuentas de inventario y costo asignadas. El mantenimiento aún está pendiente.\n\nBuscar configuración\nIncluir configuraciones inactivas\n\n2 de 2 configuraciones\n\n2 · MERCANCÍA SINTÉTICA QA\nActivo\nCuenta de inventario\n001101\n\nINVENTARIO SINTÉTICO QA\n\nCuenta de costo\n005101\n\nCOSTO SINTÉTICO QA\n\n3 · CONFIGURACIÓN SIN MAESTRO QA\nActivo\nCuenta de inventario\n009999\n\nDescripción no disponible\n\nCuenta de costo\nSin cuenta asignada\nLa cuenta de inventario no tiene una descripción inequívoca en el catálogo.\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/account-configurations",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Entradas de diario-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Entradas de diario"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 343,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 343,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nEntradas de diario\n\nConsulta de información guardada.\n\nActualizar consulta\nEntradas de diario\n\nBusca entradas y consulta su cabecera y renglones completos.\n\nDesde\nHasta\nNúmero de entrada\nReferencia\nTipo de transacción\nTodos los tipos\nTodos los tipos\nDG\nTodos los tipos\nEstado\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nConsultar entradas\n\nRango consultado: 2026-10-01 a 2026-10-31. Los cambios de filtros se aplican al consultar.\n\nNÚMERO / FECHA\tTIPO / REFERENCIA\tCONCEPTO\tDÉBITOS\tCRÉDITOS\tESTADO\tDETALLE\nJQA0000001\n\n1 oct 2026\n\n\tDG\n\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\n\n\tASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000002\n\n2 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tAnulado\n\nPosteo: 0\n\n\tVer\nJQA0000003\n\n3 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000004\n\n4 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000005\n\n5 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000006\n\n6 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000007\n\n7 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000008\n\n8 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000009\n\n9 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000010\n\n10 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000011\n\n11 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000012\n\n12 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000013\n\n13 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000014\n\n14 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000015\n\n15 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000016\n\n16 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000017\n\n17 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000018\n\n18 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000019\n\n19 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000020\n\n20 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000021\n\n21 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000022\n\n22 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000023\n\n23 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000024\n\n24 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000025\n\n25 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\n\n26 registros · Página 1 de 2\n\nAnterior\nSiguiente\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-history",
+          "search": "?from=2026-10-01&to=2026-10-31&status=all&page=1&pageSize=25",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "journal-detail-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Entradas de diario",
+        "Entrada de diario JQA0000001"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 343,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 343,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nEntradas de diario\n\nConsulta de información guardada.\n\nActualizar consulta\nEntradas de diario\n\nBusca entradas y consulta su cabecera y renglones completos.\n\nDesde\nHasta\nNúmero de entrada\nReferencia\nTipo de transacción\nTodos los tipos\nTodos los tipos\nDG\nTodos los tipos\nEstado\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nConsultar entradas\n\nRango consultado: 2026-10-01 a 2026-10-31. Los cambios de filtros se aplican al consultar.\n\nNÚMERO / FECHA\tTIPO / REFERENCIA\tCONCEPTO\tDÉBITOS\tCRÉDITOS\tESTADO\tDETALLE\nJQA0000001\n\n1 oct 2026\n\n\tDG\n\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\n\n\tASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000002\n\n2 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tAnulado\n\nPosteo: 0\n\n\tVer\nJQA0000003\n\n3 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000004\n\n4 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000005\n\n5 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000006\n\n6 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000007\n\n7 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000008\n\n8 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000009\n\n9 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000010\n\n10 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000011\n\n11 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000012\n\n12 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000013\n\n13 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000014\n\n14 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000015\n\n15 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000016\n\n16 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000017\n\n17 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000018\n\n18 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000019\n\n19 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000020\n\n20 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000021\n\n21 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000022\n\n22 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000023\n\n23 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000024\n\n24 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\nJQA0000025\n\n25 oct 2026\n\n\tDG\n\nQA\n\n\tEntrada sintética QA\t1,234,567.89\t1,234,567.89\tActivo\n\nPosteo: 0\n\n\tVer\n\n26 registros · Página 1 de 2\n\nAnterior\nSiguiente\nEntrada de diario JQA0000001\n\nCabecera y renglones guardados del documento.\n\nRevisa las advertencias del documento\n\nLos totales guardados no coinciden con la suma de las líneas. Se muestran ambos valores sin modificarlos.\nAlgunas cuentas están ausentes o repetidas en el catálogo; se conservan sus líneas.\nNúmero\nJQA0000001\nFecha\n1 oct 2026\nTipo\nDG · DIARIO GENERAL QA\nReferencia\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\nConcepto\nASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\nConcepto adicional 2\nConcepto adicional sintético\nConcepto adicional 3\n—\nNCF\n—\nUsuario registrado\n9001\nFecha de registro\n1 oct 2026\nEstado\nActivo\nEstado de posteo guardado\n0\nORDEN / ID\tCUENTA / DESCRIPCIÓN\tDÉBITO\tCRÉDITO\n1\n\nID 1\n\n\t110101000001\n\nDescripción no disponible\n\n\t1,234,566.89\t0.00\n2\n\nID 2\n\n\t410101000001\n\nINGRESOS SINTÉTICOS QA\n\n\t0.00\t1,234,567.89\nTotales de renglones\t1,234,566.89\t1,234,567.89\nTotales de cabecera\t1,234,567.89\t1,234,567.89\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 2,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-history",
+          "search": "?from=2026-10-01&to=2026-10-31&status=all&page=1&pageSize=25",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries/JQA0000001",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Cierres fiscales-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Cierres fiscales guardados"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nCierres fiscales\n\nConsulta de información guardada.\n\nActualizar consulta\nCierres fiscales guardados\n\nConsulta los registros y sus importes almacenados.\n\nAño del cierre\nIncluir anulados\nConsultar cierres\nAÑO / ID\tENTRADA\tRANGO GUARDADO\tDÉBITOS\tCRÉDITOS\tSALDO FINAL\tESTADO\tDETALLE\n2025\n\nID 1\n\n\tCIQA000001\t1 ene 2025\n31 dic 2025\t100.00\t137.45\t-37.45\tActivo\tVer\n\n1 registros · Página 1 de 1\n\nAnterior\nSiguiente\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/fiscal-closes",
+          "search": "?includeCancelled=true&page=1&pageSize=25",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "Reportes contables-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Reportes contables"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 238,
+          "height": 44,
+          "invalid": null
+        },
+        {
+          "width": 238,
+          "height": 44,
+          "invalid": null
+        }
+      ],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nCatálogo de cuentas\nCuentas, clasificación y saldos iniciales.\nTipos de transacción\nTipos registrados y sus secuencias.\nPeríodos contables\nPeríodos registrados, fechas y estados.\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\nEntradas de diario\nBusca entradas y revisa sus renglones.\nCierres fiscales\nConsulta los cierres que ya están guardados.\nReportes contables\nCatálogo y diario para imprimir o guardar PDF.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nReportes contables\n\nConsulta de información guardada.\n\nReportes contables\n\nAbre el documento autorizado para imprimir o guardar como PDF.\n\nCatálogo de cuentas\nFiltrar cuentas del reporte\nIncluir cuentas inactivas\nAbrir catálogo para imprimir\nDiario general\n\nMáximo 50 entradas por reporte. Reduce el rango o filtra por número, referencia o tipo si supera ese límite. Los totales generales excluyen entradas anuladas.\n\nDesde (reporte)\nHasta (reporte)\nNúmero (reporte)\nReferencia (reporte)\nTipo (reporte)\nTodos los tipos\nTodos los tipos\nTodos los tipos\nEstado (reporte)\nTodos los estados\nTodos los estados\nActivas\nAnuladas\nTodos los estados\nAbrir diario para imprimir\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "configurations-only18-local-filter",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Configuración de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nConfiguración de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nConfiguración de cuentas\n\nConsulta las cuentas de inventario y costo asignadas. El mantenimiento aún está pendiente.\n\nBuscar configuración\nIncluir configuraciones inactivas\n\n0 de 2 configuraciones\n\nNo hay configuraciones para estos filtros.\n\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/account-configurations",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "configurations-error",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Configuración de cuentas"
+      ],
+      "dates": [],
+      "alerts": [
+        "Fallo contable sintético QA.Reintentar consulta"
+      ],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nConfiguración de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nConfiguración de cuentas\n\nConsulta las cuentas de inventario y costo asignadas. El mantenimiento aún está pendiente.\n\nBuscar configuración\nIncluir configuraciones inactivas\n\nFallo contable sintético QA.\n\nReintentar consulta\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/account-configurations",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "configurations-empty",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Configuración de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.\n\nConfiguración de cuentas\n\nConsulta de información guardada.\n\nActualizar consulta\nConfiguración de cuentas\n\nConsulta las cuentas de inventario y costo asignadas. El mantenimiento aún está pendiente.\n\nBuscar configuración\nIncluir configuraciones inactivas\n\n0 de 0 configuraciones\n\nNo hay configuraciones para estos filtros.\n\nCerrar pantalla",
+      "dialogWidth": 1152,
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Cerrar",
+        "popup": null,
+        "text": ""
+      },
+      "openDialogs": 1,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/account-configurations",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "escape-restores-launcher-focus",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\n\nFINANCIERO\n\nContabilidad general\n\nElige una función para abrir su pantalla de consulta.\n\nConfiguración de cuentas\nCuentas de inventario y costo asignadas.\n\nLas altas y modificaciones de estos archivos y el diseño de estados financieros siguen pendientes de completar.",
+      "activeElement": {
+        "tag": "BUTTON",
+        "label": "Abrir Configuración de cuentas",
+        "popup": "dialog",
+        "text": "Configuración de cuentasCuentas de inventario y costo asignadas."
+      },
+      "openDialogs": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/account-configurations",
+          "search": "?includeInactive=false",
+          "synthetic": true
+        }
+      ]
+    }
+  ],
+  "status": "completed"
+}

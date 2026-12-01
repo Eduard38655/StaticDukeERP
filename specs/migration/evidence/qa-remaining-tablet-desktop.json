@@ -1,0 +1,282 @@
+[
+  {
+    "viewport": "768x1024x1,touch",
+    "route": "ordenes-compra",
+    "list": {
+      "route": "/inventario/ordenes-compra",
+      "heading": "Órdenes de compra",
+      "viewport": [
+        768,
+        1024
+      ],
+      "pageWidth": 768,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Órdenes de compra · OCQA0001\n\nDetalle del documento guardado\n\nDocumento\nOCQA0001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nSuplidor\nPROVEEDOR SINTETICO QA\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nTotal guardado\n1,234.56\nMoneda 1\nSubtotal\n1090.123456\nDescuento\n10.25\nITBIS\n194.42\nFlete\n—\nMoneda\n1\nTasa\n60.123456\nComentario\nDOCUMENTO SINTETICO QA\nRenglones guardados (1)\n1.PRODUCTO SINTETICO QA\nCódigo\n9001\nUnidad\nUNIDAD\nCantidad\n1.234567\nValor unitario\n1,090.123456\nDescuento\n10.25\nImpuesto\n194.42\nImporte\n1,234.56\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 730,
+        "left": 19,
+        "right": 749
+      },
+      "pageWidth": 768,
+      "viewport": [
+        768,
+        1024
+      ]
+    }
+  },
+  {
+    "viewport": "768x1024x1,touch",
+    "route": "compras",
+    "list": {
+      "route": "/inventario/compras",
+      "heading": "Compras",
+      "viewport": [
+        768,
+        1024
+      ],
+      "pageWidth": 768,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Compras · CPQA0001\n\nDetalle del documento guardado\n\nDocumento\nCPQA0001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nSuplidor\nPROVEEDOR SINTETICO QA\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nTotal guardado\n1,234.56\nMoneda 1\nSubtotal\n1090.123456\nDescuento\n10.25\nITBIS\n194.42\nFlete\n—\nMoneda\n1\nTasa\n60.123456\nComentario\nDOCUMENTO SINTETICO QA\nRenglones guardados (1)\n1.PRODUCTO SINTETICO QA\nCódigo\n9001\nUnidad\nUNIDAD\nCantidad\n1.234567\nValor unitario\n1,090.123456\nDescuento\n10.25\nImpuesto\n194.42\nImporte\n1,234.56\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 730,
+        "left": 19,
+        "right": 749
+      },
+      "pageWidth": 768,
+      "viewport": [
+        768,
+        1024
+      ]
+    }
+  },
+  {
+    "viewport": "768x1024x1,touch",
+    "route": "devoluciones-compra",
+    "list": {
+      "route": "/inventario/devoluciones-compra",
+      "heading": "Devoluciones de compras",
+      "viewport": [
+        768,
+        1024
+      ],
+      "pageWidth": 768,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Devoluciones de compras · DCQA0001\n\nDetalle del documento guardado\n\nDocumento\nDCQA0001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nSuplidor\nPROVEEDOR SINTETICO QA\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nTotal guardado\n1,234.56\nMoneda 1\nSubtotal\n1090.123456\nDescuento\n10.25\nITBIS\n194.42\nFlete\n—\nMoneda\n1\nTasa\n60.123456\nComentario\nDOCUMENTO SINTETICO QA\nRenglones guardados (1)\n1.PRODUCTO SINTETICO QA\nCódigo\n9001\nUnidad\nUNIDAD\nCantidad\n1.234567\nValor unitario\n1,090.123456\nDescuento\n10.25\nImpuesto\n194.42\nImporte\n1,234.56\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 730,
+        "left": 19,
+        "right": 749
+      },
+      "pageWidth": 768,
+      "viewport": [
+        768,
+        1024
+      ]
+    }
+  },
+  {
+    "viewport": "768x1024x1,touch",
+    "route": "inventario-inicial",
+    "list": {
+      "route": "/inventario/inventario-inicial",
+      "heading": "Inventario inicial",
+      "viewport": [
+        768,
+        1024
+      ],
+      "pageWidth": 768,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Inventario inicial · INQA0001\n\nDetalle del documento guardado\n\nDocumento\nINQA0001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nResponsable\n—\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nAlmacén\n2\nCódigo de responsable\n9001\nFecha de procesamiento guardada\n2026-10-17 09:15:00\nHora guardada\n09:15:00\nReferencia contable\n—\nRenglones guardados (1)\n1.PRODUCTO SINTETICO QA\nCódigo\n9001\nUnidad\nUNIDAD\nCantidad anterior\n2.1234\nCantidad\n12.3456\nConversión anterior\n0.9876\nConversión\n1.2345\nCosto unitario\n98.765432\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 730,
+        "left": 19,
+        "right": 749
+      },
+      "pageWidth": 768,
+      "viewport": [
+        768,
+        1024
+      ]
+    }
+  },
+  {
+    "viewport": "768x1024x1,touch",
+    "route": "cuadre-caja",
+    "list": {
+      "route": "/inventario/cuadre-caja",
+      "heading": "Cuadre de caja",
+      "viewport": [
+        768,
+        1024
+      ],
+      "pageWidth": 768,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Cuadre de caja · 900001\n\nDetalle del documento guardado\n\nDocumento\n900001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nResponsable\n—\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nTotal guardado\n900.25\nUsuario\n9001\nTurno\n2\nHora guardada\n09:15:00\nBilletes de 2000\n2\nBilletes de 1000\n1\nBilletes de 500\n0\nBilletes de 200\n3\nBilletes de 100\n2\nBilletes de 50\n1\nMonedas de 25\n0\nMonedas de 20\n0\nMonedas de 10\n0\nMonedas de 5\n2\nMonedas de 1\n4\nEfectivo declarado\n911.25\nEfectivo de sistema\n900.25\nCheques declarados\n—\nInicial de caja guardado\n100.00\nTarjetas declaradas\n200.00\nDepósitos guardados\n50.00\nOtros declarados\n0.00\nCantidad US guardada\n2.00\nTasa US guardada\n60.123456\nTotal US guardado\n120.246912\nCheques del sistema\n—\nTarjetas del sistema\n200.00\nTransferencias del sistema\n50.00\nCréditos del sistema\n400.00\nOtros del sistema\n0.00\nVentas guardadas\n1600.00\nDiferencia guardada\n-37.4500\nDocumentos asociados (1)\n1.CLIENTE SINTETICO QA\nReferencia\nFACQA0001\nTipo\nVENTA\nFecha\n17/10/2026\nEstado guardado\nCódigo 1\nImporte\n900.25\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 730,
+        "left": 19,
+        "right": 749
+      },
+      "pageWidth": 768,
+      "viewport": [
+        768,
+        1024
+      ]
+    }
+  },
+  {
+    "viewport": "1440x900x1",
+    "route": "ordenes-compra",
+    "list": {
+      "route": "/inventario/ordenes-compra",
+      "heading": "Órdenes de compra",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Órdenes de compra · OCQA0001\n\nDetalle del documento guardado\n\nDocumento\nOCQA0001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nSuplidor\nPROVEEDOR SINTETICO QA\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nTotal guardado\n1,234.56\nMoneda 1\nSubtotal\n1090.123456\nDescuento\n10.25\nITBIS\n194.42\nFlete\n—\nMoneda\n1\nTasa\n60.123456\nComentario\nDOCUMENTO SINTETICO QA\nRenglones guardados (1)\nRENGLÓN\tDESCRIPCIÓN\tCÓDIGO\tUNIDAD\tCANTIDAD\tVALOR UNITARIO\tDESCUENTO\tIMPUESTO\tIMPORTE\n1\tPRODUCTO SINTETICO QA\t9001\tUNIDAD\t1.234567\t1,090.123456\t10.25\t194.42\t1,234.56\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 1152,
+        "left": 144,
+        "right": 1296
+      },
+      "pageWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ]
+    }
+  },
+  {
+    "viewport": "1440x900x1",
+    "route": "compras",
+    "list": {
+      "route": "/inventario/compras",
+      "heading": "Compras",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Compras · CPQA0001\n\nDetalle del documento guardado\n\nDocumento\nCPQA0001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nSuplidor\nPROVEEDOR SINTETICO QA\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nTotal guardado\n1,234.56\nMoneda 1\nSubtotal\n1090.123456\nDescuento\n10.25\nITBIS\n194.42\nFlete\n—\nMoneda\n1\nTasa\n60.123456\nComentario\nDOCUMENTO SINTETICO QA\nRenglones guardados (1)\nRENGLÓN\tDESCRIPCIÓN\tCÓDIGO\tUNIDAD\tCANTIDAD\tVALOR UNITARIO\tDESCUENTO\tIMPUESTO\tIMPORTE\n1\tPRODUCTO SINTETICO QA\t9001\tUNIDAD\t1.234567\t1,090.123456\t10.25\t194.42\t1,234.56\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 1152,
+        "left": 144,
+        "right": 1296
+      },
+      "pageWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ]
+    }
+  },
+  {
+    "viewport": "1440x900x1",
+    "route": "devoluciones-compra",
+    "list": {
+      "route": "/inventario/devoluciones-compra",
+      "heading": "Devoluciones de compras",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Devoluciones de compras · DCQA0001\n\nDetalle del documento guardado\n\nDocumento\nDCQA0001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nSuplidor\nPROVEEDOR SINTETICO QA\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nTotal guardado\n1,234.56\nMoneda 1\nSubtotal\n1090.123456\nDescuento\n10.25\nITBIS\n194.42\nFlete\n—\nMoneda\n1\nTasa\n60.123456\nComentario\nDOCUMENTO SINTETICO QA\nRenglones guardados (1)\nRENGLÓN\tDESCRIPCIÓN\tCÓDIGO\tUNIDAD\tCANTIDAD\tVALOR UNITARIO\tDESCUENTO\tIMPUESTO\tIMPORTE\n1\tPRODUCTO SINTETICO QA\t9001\tUNIDAD\t1.234567\t1,090.123456\t10.25\t194.42\t1,234.56\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 1152,
+        "left": 144,
+        "right": 1296
+      },
+      "pageWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ]
+    }
+  },
+  {
+    "viewport": "1440x900x1",
+    "route": "inventario-inicial",
+    "list": {
+      "route": "/inventario/inventario-inicial",
+      "heading": "Inventario inicial",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Inventario inicial · INQA0001\n\nDetalle del documento guardado\n\nDocumento\nINQA0001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nResponsable\n—\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nAlmacén\n2\nCódigo de responsable\n9001\nFecha de procesamiento guardada\n2026-10-17 09:15:00\nHora guardada\n09:15:00\nReferencia contable\n—\nRenglones guardados (1)\nRENGLÓN\tDESCRIPCIÓN\tCÓDIGO\tUNIDAD\tCANTIDAD ANTERIOR\tCANTIDAD\tCONVERSIÓN ANTERIOR\tCONVERSIÓN\tCOSTO UNITARIO\n1\tPRODUCTO SINTETICO QA\t9001\tUNIDAD\t2.1234\t12.3456\t0.9876\t1.2345\t98.765432\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 1152,
+        "left": 144,
+        "right": 1296
+      },
+      "pageWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ]
+    }
+  },
+  {
+    "viewport": "1440x900x1",
+    "route": "cuadre-caja",
+    "list": {
+      "route": "/inventario/cuadre-caja",
+      "heading": "Cuadre de caja",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "detailCount": 20
+    },
+    "detail": {
+      "dialog": true,
+      "text": "Cuadre de caja · 900001\n\nDetalle del documento guardado\n\nDocumento\n900001\nFecha\n17/10/2026\nEstado guardado\nCódigo 7\nResponsable\n—\nReferencia\nREFERENCIA QA 1\nSucursal\n1\nTotal guardado\n900.25\nUsuario\n9001\nTurno\n2\nHora guardada\n09:15:00\nBilletes de 2000\n2\nBilletes de 1000\n1\nBilletes de 500\n0\nBilletes de 200\n3\nBilletes de 100\n2\nBilletes de 50\n1\nMonedas de 25\n0\nMonedas de 20\n0\nMonedas de 10\n0\nMonedas de 5\n2\nMonedas de 1\n4\nEfectivo declarado\n911.25\nEfectivo de sistema\n900.25\nCheques declarados\n—\nInicial de caja guardado\n100.00\nTarjetas declaradas\n200.00\nDepósitos guardados\n50.00\nOtros declarados\n0.00\nCantidad US guardada\n2.00\nTasa US guardada\n60.123456\nTotal US guardado\n120.246912\nCheques del sistema\n—\nTarjetas del sistema\n200.00\nTransferencias del sistema\n50.00\nCréditos del sistema\n400.00\nOtros del sistema\n0.00\nVentas guardadas\n1600.00\nDiferencia guardada\n-37.4500\nDocumentos asociados (1)\nRENGLÓN\tDESCRIPCIÓN\tREFERENCIA\tTIPO\tFECHA\tESTADO GUARDADO\tIMPORTE\n1\tCLIENTE SINTETICO QA\tFACQA0001\tVENTA\t17/10/2026\tCódigo 1\t900.25\n\nConsulta de documentos guardados. Las operaciones de registro quedan pendientes.\n\nVolver al historial",
+      "rect": {
+        "width": 1152,
+        "left": 144,
+        "right": 1296
+      },
+      "pageWidth": 1440,
+      "viewport": [
+        1440,
+        900
+      ]
+    }
+  }
+]

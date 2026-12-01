@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Duke Móvil",
+    "slug": "duke-movil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.grupovdt.dukemovil"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#5B5CE2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.grupovdt.dukemovil"
+    },
+    "plugins": [
+      "expo-router",
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "scheme": "dukemovil",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

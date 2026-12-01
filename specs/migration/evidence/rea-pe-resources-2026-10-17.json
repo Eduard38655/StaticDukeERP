@@ -1,0 +1,382 @@
+{
+  "evidence_id": "ev_69de3ea29649132a6122ceed741977a7ce56e232aa052ba26e74c608f3ff707c",
+  "subject": {
+    "name": "duke4.exe",
+    "digest": {
+      "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763"
+    },
+    "local_path": "C:\\Sistema_SPS\\duke4.exe",
+    "format": "pe",
+    "architecture": null
+  },
+  "provider": {
+    "id": "rea-pe-resources",
+    "name": "REA PE resource parser",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_pe_resources",
+  "parameters": {
+    "path": "C:\\Sistema_SPS\\duke4.exe",
+    "max_file_bytes": 67108864,
+    "max_entries": 16384
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "artifact": {
+      "path": "C:\\Sistema_SPS\\duke4.exe",
+      "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763",
+      "bytes": 42164068
+    },
+    "format": "pe32",
+    "machine": 332,
+    "directory": {
+      "rva": 16384,
+      "location": {
+        "offset": 6144,
+        "bytes": 3788
+      },
+      "data_directory_location": {
+        "offset": 376,
+        "bytes": 8
+      }
+    },
+    "directories": [
+      {
+        "location": {
+          "offset": 6144,
+          "bytes": 48
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 4
+      },
+      {
+        "location": {
+          "offset": 6192,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "location": {
+          "offset": 6288,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "location": {
+          "offset": 6216,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "location": {
+          "offset": 6312,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "location": {
+          "offset": 6240,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "location": {
+          "offset": 6336,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "location": {
+          "offset": 6264,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      },
+      {
+        "location": {
+          "offset": 6360,
+          "bytes": 24
+        },
+        "characteristics": 0,
+        "timestamp": 0,
+        "major_version": 4,
+        "minor_version": 0,
+        "named_entries": 0,
+        "id_entries": 1
+      }
+    ],
+    "resources": [
+      {
+        "index": 0,
+        "type": {
+          "kind": "id",
+          "id": 3
+        },
+        "name": {
+          "kind": "id",
+          "id": 1
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 6160,
+            "bytes": 8
+          },
+          {
+            "offset": 6208,
+            "bytes": 8
+          },
+          {
+            "offset": 6304,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 6384,
+          "bytes": 16
+        },
+        "code_page": 1252,
+        "reserved": 0,
+        "payload": {
+          "rva": 16688,
+          "location": {
+            "offset": 6448,
+            "bytes": 2216
+          },
+          "sha256": "f7556135c4d3e10e876cec36b627a9c37a4cdee5221e36de9b26765058abff02"
+        }
+      },
+      {
+        "index": 1,
+        "type": {
+          "kind": "id",
+          "id": 6
+        },
+        "name": {
+          "kind": "id",
+          "id": 1
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 6168,
+            "bytes": 8
+          },
+          {
+            "offset": 6232,
+            "bytes": 8
+          },
+          {
+            "offset": 6328,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 6400,
+          "bytes": 16
+        },
+        "code_page": 1252,
+        "reserved": 0,
+        "payload": {
+          "rva": 18904,
+          "location": {
+            "offset": 8664,
+            "bytes": 396
+          },
+          "sha256": "bcdae1ceb34a6111a0cd9275552139235ce7dcdda29466bfc0f86e26cc7d83d9"
+        }
+      },
+      {
+        "index": 2,
+        "type": {
+          "kind": "id",
+          "id": 14
+        },
+        "name": {
+          "kind": "id",
+          "id": 15000
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 6176,
+            "bytes": 8
+          },
+          {
+            "offset": 6256,
+            "bytes": 8
+          },
+          {
+            "offset": 6352,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 6416,
+          "bytes": 16
+        },
+        "code_page": 1252,
+        "reserved": 0,
+        "payload": {
+          "rva": 19300,
+          "location": {
+            "offset": 9060,
+            "bytes": 20
+          },
+          "sha256": "494e4fd717fa1ee0c5c7bb3b4e28fdab4b7f6e95b4f9865f5ab86f03f62ae62c"
+        }
+      },
+      {
+        "index": 3,
+        "type": {
+          "kind": "id",
+          "id": 24
+        },
+        "name": {
+          "kind": "id",
+          "id": 1
+        },
+        "language": {
+          "kind": "id",
+          "id": 1033
+        },
+        "entry_locations": [
+          {
+            "offset": 6184,
+            "bytes": 8
+          },
+          {
+            "offset": 6280,
+            "bytes": 8
+          },
+          {
+            "offset": 6376,
+            "bytes": 8
+          }
+        ],
+        "data_entry_location": {
+          "offset": 6432,
+          "bytes": 16
+        },
+        "code_page": 1252,
+        "reserved": 0,
+        "payload": {
+          "rva": 19320,
+          "location": {
+            "offset": 9080,
+            "bytes": 852
+          },
+          "sha256": "e630f54e94f763dbed54418cc3b0bc61de86f7fae39c679ca9c37490fef76d4d"
+        }
+      }
+    ],
+    "icon_groups": [
+      {
+        "resource_index": 2,
+        "images": [
+          {
+            "location": {
+              "offset": 9066,
+              "bytes": 14
+            },
+            "width": 32,
+            "height": 32,
+            "color_count": 0,
+            "reserved": 0,
+            "planes": 1,
+            "bit_count": 8,
+            "declared_bytes": 2216,
+            "resource_id": 1,
+            "candidate_resource_indices": [
+              0
+            ],
+            "same_language_resource_index": 0,
+            "size_matches": true
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "status": "complete",
+      "examined_entries": 12,
+      "resources": 4
+    },
+    "limitations": [
+      "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+      "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+      "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+    "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+    "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "C:\\Sistema_SPS\\duke4.exe"
+    }
+  ],
+  "evidence_links": []
+}

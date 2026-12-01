@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-18",
+  "source": "Root Chrome DevTools MCP; isolated synthetic API; no SQL",
+  "layouts": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dialogWidth": 352,
+      "overflow": false,
+      "formOverflow": false,
+      "editorVisible": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "dialogWidth": 730,
+      "overflow": false,
+      "formOverflow": false,
+      "editorVisible": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dialogWidth": 1152,
+      "overflow": false,
+      "formOverflow": false,
+      "editorVisible": true,
+      "unprocessedSentinel": true
+    }
+  ],
+  "flow": {
+    "mobileConflict409DraftPreserved": true,
+    "explicitReviewRequired": true,
+    "automaticRetry": false,
+    "priorRejectedPuts": 1,
+    "successfulPutsAfterDoubleClick": 1,
+    "totalPuts": 2,
+    "confirmDisabledDuringRequest": true,
+    "closeDisabledDuringRequest": true,
+    "savedDetailReloaded": true
+  },
+  "permission": {
+    "editorHidden": true,
+    "reviewRequests": 0,
+    "putRequests": 0
+  },
+  "nonEditable": {
+    "inputAbsent": true,
+    "reasonVisible": true
+  },
+  "screenshots": [
+    "qa-opening-reference-mobile.png",
+    "qa-opening-reference-desktop.png"
+  ],
+  "limits": [
+    "No real stored procedure or database authentication executed.",
+    "Synthetic fixtures do not establish persistence or runtime lock behavior."
+  ]
+}

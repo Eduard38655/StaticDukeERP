@@ -1,0 +1,728 @@
+{
+  "date": "2026-10-17",
+  "scope": "Current client REA rejections and read-only MCP metadata. No legacy execution, business rows or credentials.",
+  "results": {
+    "remaining-rea-open": {
+      "content": [
+        {
+          "type": "text",
+          "text": "MCP tool call requires approval, but approval policy is never"
+        }
+      ],
+      "isError": true
+    },
+    "remaining-rea-session": {
+      "content": [
+        {
+          "type": "text",
+          "text": "MCP tool call requires approval, but approval policy is never"
+        }
+      ],
+      "isError": true
+    },
+    "remaining-initial-header": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[{\"orden\":1,\"nombre\":\"numreg\",\"tipo\":\"char\",\"longitudMaximaBytes\":10,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":2,\"nombre\":\"fecreg\",\"tipo\":\"datetime\",\"longitudMaximaBytes\":8,\"precision\":23,\"escala\":3,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":3,\"nombre\":\"canpro\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":4,\"nombre\":\"totinv\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":5,\"nombre\":\"CodUsu\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false}]"
+        }
+      ],
+      "structuredContent": {
+        "result": [
+          {
+            "orden": 1,
+            "nombre": "numreg",
+            "tipo": "char",
+            "longitudMaximaBytes": 10,
+            "precision": 0,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 2,
+            "nombre": "fecreg",
+            "tipo": "datetime",
+            "longitudMaximaBytes": 8,
+            "precision": 23,
+            "escala": 3,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 3,
+            "nombre": "canpro",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 4,
+            "nombre": "totinv",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 5,
+            "nombre": "CodUsu",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          }
+        ]
+      }
+    },
+    "remaining-initial-detail": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[{\"orden\":1,\"nombre\":\"numreg\",\"tipo\":\"char\",\"longitudMaximaBytes\":10,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":2,\"nombre\":\"codpro\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":3,\"nombre\":\"invini\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":4,\"nombre\":\"cospro\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false}]"
+        }
+      ],
+      "structuredContent": {
+        "result": [
+          {
+            "orden": 1,
+            "nombre": "numreg",
+            "tipo": "char",
+            "longitudMaximaBytes": 10,
+            "precision": 0,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 2,
+            "nombre": "codpro",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 3,
+            "nombre": "invini",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 4,
+            "nombre": "cospro",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          }
+        ]
+      }
+    },
+    "remaining-initial-sp": {
+      "content": [
+        {
+          "type": "text",
+          "text": "An error occurred invoking 'describir_procedimiento'."
+        }
+      ],
+      "isError": true
+    },
+    "remaining-cash-header": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[{\"orden\":1,\"nombre\":\"numcua\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":2,\"nombre\":\"feccua\",\"tipo\":\"datetime\",\"longitudMaximaBytes\":8,\"precision\":23,\"escala\":3,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":3,\"nombre\":\"turno\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":4,\"nombre\":\"codusu\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":5,\"nombre\":\"hora\",\"tipo\":\"varchar\",\"longitudMaximaBytes\":10,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":6,\"nombre\":\"cantidad_2000\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":7,\"nombre\":\"cantidad_1000\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":8,\"nombre\":\"cantidad_500\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":9,\"nombre\":\"cantidad_200\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":10,\"nombre\":\"cantidad_100\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":11,\"nombre\":\"cantidad_50\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":12,\"nombre\":\"cantidad_25\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":13,\"nombre\":\"cantidad_20\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":14,\"nombre\":\"cantidad_10\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":15,\"nombre\":\"cantidad_5\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":16,\"nombre\":\"cantidad_1\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":17,\"nombre\":\"inicaj\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":18,\"nombre\":\"totefe\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":19,\"nombre\":\"totche\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":20,\"nombre\":\"tottar\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":21,\"nombre\":\"cantidad_us\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":22,\"nombre\":\"tasa_us\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":23,\"nombre\":\"total_us\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":24,\"nombre\":\"totdep\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":25,\"nombre\":\"tototr\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":26,\"nombre\":\"totcua\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":12,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":27,\"nombre\":\"nulo\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":28,\"nombre\":\"feccan\",\"tipo\":\"datetime\",\"longitudMaximaBytes\":8,\"precision\":23,\"escala\":3,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":29,\"nombre\":\"usucan\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":30,\"nombre\":\"notcan\",\"tipo\":\"varchar\",\"longitudMaximaBytes\":100,\"precision\":0,\"escala\":0,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":31,\"nombre\":\"Efectivo\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":32,\"nombre\":\"Cheque\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":33,\"nombre\":\"Tarjeta\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":34,\"nombre\":\"Transferencia\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":35,\"nombre\":\"Creditos\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":36,\"nombre\":\"otros\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":37,\"nombre\":\"Sucursal\",\"tipo\":\"smallint\",\"longitudMaximaBytes\":2,\"precision\":5,\"escala\":0,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":38,\"nombre\":\"totven\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":39,\"nombre\":\"diferencia\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":40,\"nombre\":\"idcaja\",\"tipo\":\"varchar\",\"longitudMaximaBytes\":5,\"precision\":0,\"escala\":0,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":41,\"nombre\":\"fecha_registro\",\"tipo\":\"datetime\",\"longitudMaximaBytes\":8,\"precision\":23,\"escala\":3,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false}]"
+        }
+      ],
+      "structuredContent": {
+        "result": [
+          {
+            "orden": 1,
+            "nombre": "numcua",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 2,
+            "nombre": "feccua",
+            "tipo": "datetime",
+            "longitudMaximaBytes": 8,
+            "precision": 23,
+            "escala": 3,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 3,
+            "nombre": "turno",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 4,
+            "nombre": "codusu",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 5,
+            "nombre": "hora",
+            "tipo": "varchar",
+            "longitudMaximaBytes": 10,
+            "precision": 0,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 6,
+            "nombre": "cantidad_2000",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 7,
+            "nombre": "cantidad_1000",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 8,
+            "nombre": "cantidad_500",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 9,
+            "nombre": "cantidad_200",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 10,
+            "nombre": "cantidad_100",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 11,
+            "nombre": "cantidad_50",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 12,
+            "nombre": "cantidad_25",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 13,
+            "nombre": "cantidad_20",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 14,
+            "nombre": "cantidad_10",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 15,
+            "nombre": "cantidad_5",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 16,
+            "nombre": "cantidad_1",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 17,
+            "nombre": "inicaj",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 18,
+            "nombre": "totefe",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 19,
+            "nombre": "totche",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 20,
+            "nombre": "tottar",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 21,
+            "nombre": "cantidad_us",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 22,
+            "nombre": "tasa_us",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 23,
+            "nombre": "total_us",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 24,
+            "nombre": "totdep",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 25,
+            "nombre": "tototr",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 26,
+            "nombre": "totcua",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 12,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 27,
+            "nombre": "nulo",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 28,
+            "nombre": "feccan",
+            "tipo": "datetime",
+            "longitudMaximaBytes": 8,
+            "precision": 23,
+            "escala": 3,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 29,
+            "nombre": "usucan",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 30,
+            "nombre": "notcan",
+            "tipo": "varchar",
+            "longitudMaximaBytes": 100,
+            "precision": 0,
+            "escala": 0,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 31,
+            "nombre": "Efectivo",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 32,
+            "nombre": "Cheque",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 33,
+            "nombre": "Tarjeta",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 34,
+            "nombre": "Transferencia",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 35,
+            "nombre": "Creditos",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 36,
+            "nombre": "otros",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 37,
+            "nombre": "Sucursal",
+            "tipo": "smallint",
+            "longitudMaximaBytes": 2,
+            "precision": 5,
+            "escala": 0,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 38,
+            "nombre": "totven",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 39,
+            "nombre": "diferencia",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 40,
+            "nombre": "idcaja",
+            "tipo": "varchar",
+            "longitudMaximaBytes": 5,
+            "precision": 0,
+            "escala": 0,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 41,
+            "nombre": "fecha_registro",
+            "tipo": "datetime",
+            "longitudMaximaBytes": 8,
+            "precision": 23,
+            "escala": 3,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          }
+        ]
+      }
+    },
+    "remaining-cash-detail": {
+      "content": [
+        {
+          "type": "text",
+          "text": "[{\"orden\":1,\"nombre\":\"iddetalle\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":true,\"esClavePrimaria\":false},{\"orden\":2,\"nombre\":\"idcuadre\",\"tipo\":\"int\",\"longitudMaximaBytes\":4,\"precision\":10,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":3,\"nombre\":\"numfac\",\"tipo\":\"varchar\",\"longitudMaximaBytes\":10,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":4,\"nombre\":\"fecfac\",\"tipo\":\"datetime\",\"longitudMaximaBytes\":8,\"precision\":23,\"escala\":3,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":5,\"nombre\":\"nomcli\",\"tipo\":\"varchar\",\"longitudMaximaBytes\":100,\"precision\":0,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":6,\"nombre\":\"totfac\",\"tipo\":\"numeric\",\"longitudMaximaBytes\":9,\"precision\":18,\"escala\":2,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":7,\"nombre\":\"nulo\",\"tipo\":\"bit\",\"longitudMaximaBytes\":1,\"precision\":1,\"escala\":0,\"permiteNulos\":false,\"esIdentidad\":false,\"esClavePrimaria\":false},{\"orden\":8,\"nombre\":\"tipo\",\"tipo\":\"varchar\",\"longitudMaximaBytes\":20,\"precision\":0,\"escala\":0,\"permiteNulos\":true,\"esIdentidad\":false,\"esClavePrimaria\":false}]"
+        }
+      ],
+      "structuredContent": {
+        "result": [
+          {
+            "orden": 1,
+            "nombre": "iddetalle",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": true,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 2,
+            "nombre": "idcuadre",
+            "tipo": "int",
+            "longitudMaximaBytes": 4,
+            "precision": 10,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 3,
+            "nombre": "numfac",
+            "tipo": "varchar",
+            "longitudMaximaBytes": 10,
+            "precision": 0,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 4,
+            "nombre": "fecfac",
+            "tipo": "datetime",
+            "longitudMaximaBytes": 8,
+            "precision": 23,
+            "escala": 3,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 5,
+            "nombre": "nomcli",
+            "tipo": "varchar",
+            "longitudMaximaBytes": 100,
+            "precision": 0,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 6,
+            "nombre": "totfac",
+            "tipo": "numeric",
+            "longitudMaximaBytes": 9,
+            "precision": 18,
+            "escala": 2,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 7,
+            "nombre": "nulo",
+            "tipo": "bit",
+            "longitudMaximaBytes": 1,
+            "precision": 1,
+            "escala": 0,
+            "permiteNulos": false,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          },
+          {
+            "orden": 8,
+            "nombre": "tipo",
+            "tipo": "varchar",
+            "longitudMaximaBytes": 20,
+            "precision": 0,
+            "escala": 0,
+            "permiteNulos": true,
+            "esIdentidad": false,
+            "esClavePrimaria": false
+          }
+        ]
+      }
+    },
+    "remaining-cash-sp": {
+      "content": [
+        {
+          "type": "text",
+          "text": "An error occurred invoking 'describir_procedimiento'."
+        }
+      ],
+      "isError": true
+    }
+  }
+}

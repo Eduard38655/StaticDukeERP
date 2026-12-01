@@ -1,0 +1,2774 @@
+{
+  "collected_utc": "2026-10-16T19:04:53.754190+00:00",
+  "root": "C:\\Sistema_SPS",
+  "files": [
+    {
+      "path": "backup 20-08-2026\\duke.bak",
+      "bytes": 2115617280
+    },
+    {
+      "path": "backup 20-08-2026\\duke2.bak",
+      "bytes": 16101888
+    },
+    {
+      "path": "backup 20-08-2026\\duke_comun.bak",
+      "bytes": 57824768
+    },
+    {
+      "path": "BarCodeLibrary.dll",
+      "bytes": 264704,
+      "sha256": "8cb753dd7c6e6e466bb1c1c908059d29e1bc8367d399092774bd09701f86925f"
+    },
+    {
+      "path": "configuracion.DBF",
+      "bytes": 892
+    },
+    {
+      "path": "configuracion.ERR",
+      "bytes": 39
+    },
+    {
+      "path": "configuracion.FXP",
+      "bytes": 258
+    },
+    {
+      "path": "duke4.exe",
+      "bytes": 42164068,
+      "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763"
+    },
+    {
+      "path": "foxbarcodeqr.FXP",
+      "bytes": 5860
+    },
+    {
+      "path": "foxbarcodeqr.prg",
+      "bytes": 13328,
+      "sha256": "be5aa9961ae8a1802fd72be0917b35032192a115399b9b061195f1b2dc363e20"
+    },
+    {
+      "path": "FOXUSER.DBF",
+      "bytes": 3737
+    },
+    {
+      "path": "FOXUSER.FPT",
+      "bytes": 9920
+    },
+    {
+      "path": "libhpdf.dll",
+      "bytes": 786432,
+      "sha256": "c13c05303974e9da2cddc8be89adf1b332eb35f89a33beecd566ac4b8bdeb80b"
+    },
+    {
+      "path": "Librerias\\chilkatax-win32.msi",
+      "bytes": 5494784
+    },
+    {
+      "path": "Librerias\\register.cmd",
+      "bytes": 205
+    },
+    {
+      "path": "Librerias\\xFirmaRd.dll",
+      "bytes": 7680,
+      "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+    },
+    {
+      "path": "lubri.txt",
+      "bytes": 164
+    },
+    {
+      "path": "main.FXP",
+      "bytes": 1877
+    },
+    {
+      "path": "main.PRG",
+      "bytes": 1772,
+      "sha256": "946a0fafbd60ce1e6a73024fadedc20a44a5c09e5910ac0b6cda59796a7226fa"
+    },
+    {
+      "path": "main_old.FXP",
+      "bytes": 1877
+    },
+    {
+      "path": "main_old.PRG",
+      "bytes": 1772,
+      "sha256": "946a0fafbd60ce1e6a73024fadedc20a44a5c09e5910ac0b6cda59796a7226fa"
+    },
+    {
+      "path": "qrcodelib.dll",
+      "bytes": 416768,
+      "sha256": "d3d10e2d9359741a003e7507fe930900a5e8ba45738b4144fdaf87927bf2af1f"
+    },
+    {
+      "path": "Registro_encf_log.txt",
+      "bytes": 10261
+    },
+    {
+      "path": "Reports\\Bancos\\banrepCHEQUES001.FRT",
+      "bytes": 5808,
+      "sha256": "ad6a859a9e78b868684c18d97ee8ab0b1e0f22087857885b9946fb70727b916c"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepCHEQUES001.FRX",
+      "bytes": 11628,
+      "sha256": "6102c9af8d6ad3e94c67b31eca1fe9062d227a595f4c47f01fac3ea944717db9"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepcheques002.FRT",
+      "bytes": 6732,
+      "sha256": "ec0bc2efaa6427d318885fe1e35674d214b94e3f209503b252f0b9aa63b0d23c"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepcheques002.FRX",
+      "bytes": 12773,
+      "sha256": "89073b4c3f203dfbbe5cd1383428954a48043a64c0c4a77baa1941997ef40982"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepcheques003.FRT",
+      "bytes": 6468,
+      "sha256": "011128bae9f332ac367c449ec3f21318642b038ce727c97236a2f09cbdefa155"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepcheques003.FRX",
+      "bytes": 11857,
+      "sha256": "38b6f4040767f9498bde67bc149c8aace4a19b55bf888426ed249b046626ff39"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros001.FRT",
+      "bytes": 8250,
+      "sha256": "be6130c6608e86c5b037ced48b43a2c0efa3dae6617725d1ecd5db013a69b558"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros001.FRX",
+      "bytes": 14834,
+      "sha256": "9f98018e839ceca27e2eedeecbf9de4c848e3e0b7bfe83ac2510ca08366b9ed1"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros002.FRT",
+      "bytes": 8184,
+      "sha256": "5c398119f73e9f6bb6b7d56db19f02efc679d262645a7cc908bd88e10409149c"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros002.FRX",
+      "bytes": 14834,
+      "sha256": "2778dc7babc2fa80eaadd340f7e8b91d1a8004c8408cf90328196b9d5345df44"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros003.FRT",
+      "bytes": 6402,
+      "sha256": "d8ed1b2d08cd6728d89f724d889b6085c894f9796976427eb6efc53b7a6b7d99"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros003.frx",
+      "bytes": 12086,
+      "sha256": "d75d7df8a1e52e6ade2a3d63ff691790240cbfb37176705898aea4f8682285eb"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros004.FRT",
+      "bytes": 6336,
+      "sha256": "8062606592e189c701ef174658dbfc35003d6a614c5825ee71c236a4a2549224"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros004.frx",
+      "bytes": 11170,
+      "sha256": "d144c51e85c9ce6782e1cceeefd44a4c5b5e2fa7f31b96da3a4061489827f666"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros005.FRT",
+      "bytes": 19668,
+      "sha256": "1c55a81dd4b239c4b217d4ac36f6e51b7b566ce0aaf7b08d470c398832a3ca2f"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepregistros005.frx",
+      "bytes": 15521,
+      "sha256": "6a4d0b1e2caf8e20bab19bc0d60375cda3954e5ed3f83069069284fef16da239"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepsolicitud001.FRT",
+      "bytes": 6402,
+      "sha256": "3ffe057748d0bc7195acb287f2056a9d398a79586883db8535cb01aad47cd6bd"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepsolicitud001.FRX",
+      "bytes": 12773,
+      "sha256": "926f4dac6ebe9c95899bd91e8de3e2b6e2a7dfec2825a7b37b978d2432f67e22"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepsolicitud002.FRT",
+      "bytes": 7854,
+      "sha256": "9981d32c934ae9d5a6d89ca7824353cc4707a2875868991d90c6862f6f59f9a0"
+    },
+    {
+      "path": "Reports\\Bancos\\banrepsolicitud002.FRX",
+      "bytes": 14376,
+      "sha256": "639f2fb8ef75bba10a7072b7d5cb74e8e829f713bb6de1cae75709abe8b6436d"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepdebcre01.FRT",
+      "bytes": 15510,
+      "sha256": "0fb77836a1051311660ee2cdf24e2151670ef546dd82d1432f2c5c4053389991"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepdebcre01.FRX",
+      "bytes": 15063,
+      "sha256": "4b154793d7674d233a30fec83b2dfd7c2fe2b37d6f55c135b692883cf68c0124"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepgastos001.FRT",
+      "bytes": 4752,
+      "sha256": "d6f5c4d377362eda7f99954df778b81f6f62380fba2f729a1864e1bde1b14599"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepgastos001.FRX",
+      "bytes": 10712,
+      "sha256": "237108c7c14abd1d51ec90e96bb45d3899367396d8aa1277801b0b26cf1878cf"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepgastos002.FRT",
+      "bytes": 5544,
+      "sha256": "2dcd179d726e3fa77f48e3ae4fa822ccbf8db3cfe605054ce4ab212a4682eca1"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepgastos002.FRX",
+      "bytes": 12086,
+      "sha256": "8326b1bd938c9681f349f9f03be8d8cd0a810e9412612f2b5b2186936f0f22ae"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepregistros001.FRT",
+      "bytes": 17490,
+      "sha256": "6cd699d5377d8424c73fe1e5b408cb2278ebe7e73c0365a9454a975befa5bea4"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepregistros001.FRX",
+      "bytes": 12773,
+      "sha256": "0269929b69994c8f845802d0bd8b0e7b23e81d85332c9ea0a6100bb4b8410ce0"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepregistros002.FRT",
+      "bytes": 17688,
+      "sha256": "f27f831cd46f52801f8b65488febd0e6249b8390d2fb7f72aea96eb1e143fd8a"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepregistros002.FRX",
+      "bytes": 25139,
+      "sha256": "39b65d29140d269836150d1e931c6a86f809078cb28d0b252e479ad23a2132cc"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepregistros003.FRT",
+      "bytes": 18810,
+      "sha256": "4b810e814c9817115e83b2a3407b70fd6c893c4183f4dd44ddc9c95a4c2ad84f"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepregistros003.FRX",
+      "bytes": 25597,
+      "sha256": "2a8360a93740134823ed088ea78531ce1062a111973bb6eaf2ca6f2e6d7a96a9"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepregistros004.FRT",
+      "bytes": 6996,
+      "sha256": "0a8bdacbafd03a400edcbbb9de4a038ca98c5ae09c16ce7ea1e7885bb6e4a5da"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajrepregistros004.FRX",
+      "bytes": 15063,
+      "sha256": "2a0092d5cc531539516c2c5a915cacf8e9c2013bf4bafc1721fef3be615a57d5"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajreprEPOSICION001.FRT",
+      "bytes": 5676,
+      "sha256": "ba9d7dc57fa63c888c9b947bf14a68644cb2c93445a8037f9d54586a9abd22f3"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajreprEPOSICION001.FRX",
+      "bytes": 11399,
+      "sha256": "9c07cc698e7c107378ef8a42d3b6396eca84bcd24b2e6d21d490f85ad363b5e0"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajreprEPOSICION002.FRT",
+      "bytes": 6138,
+      "sha256": "c13b2b6444ee65e4d3b03091474d147424444470e9289d5fb3b2a61f5ba489bd"
+    },
+    {
+      "path": "Reports\\CajaChica\\cajreprEPOSICION002.FRX",
+      "bytes": 13231,
+      "sha256": "7fd0cd9c95a077609cd5e632f954879b67c7f239adf5c03974b0837a42e892fe"
+    },
+    {
+      "path": "Reports\\Contabilidad\\CONREPACTIVIDAD001.FRT",
+      "bytes": 7433,
+      "sha256": "1b9aa51c3ec130f3b2288edcc2d35dfc2a309634c24a9a3a241f2b62369702b8"
+    },
+    {
+      "path": "Reports\\Contabilidad\\CONREPACTIVIDAD001.FRX",
+      "bytes": 15521,
+      "sha256": "0cc1fd3b247314350acf86b70e47be881bea264e83f2d0cf3a8c2ce500afdf04"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepactividad002.FRT",
+      "bytes": 9042,
+      "sha256": "33f064b6daed854c2d066dc11cfefc0824a3eb3b6d12085f12722ac4517d86db"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepactividad002.FRX",
+      "bytes": 15979,
+      "sha256": "05fa1fc59c82e9f16565bc532a08a1c688712b6b2a552f30acff57255957dc9c"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepactividad003.FRT",
+      "bytes": 6666,
+      "sha256": "1525a45a09b1c9b697788e88f800868a69fa0f963b9e224bf37445a45e677095"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepactividad003.FRX",
+      "bytes": 12773,
+      "sha256": "d153fd2b40b4e24843d561ebff81d0abd6f49858cd0be46d016ffc1f569d58af"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepbalanza001.FRT",
+      "bytes": 6666,
+      "sha256": "de0c60c86811ea0ae35d5a3238ceb48d56a9fd19c59a91ec024dafc1726eddc4"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepbalanza001.FRX",
+      "bytes": 13231,
+      "sha256": "0c21b035ff77c6087f9a9261fe43a1599754c62e1246be98930756b665c58d47"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepbalanza002.FRT",
+      "bytes": 6468,
+      "sha256": "25a3bd1a0db9d656c0948c481002264911bb2d1505f1c6a4b793708e68762078"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepbalanza002.frx",
+      "bytes": 13002,
+      "sha256": "8eb1eee4479e78ba03c530231e3fff1f766c92da78b84e1a29ce6e03b199386c"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepcatalogo.FRT",
+      "bytes": 8382,
+      "sha256": "d27969d51f5d5635deaad73f267007bf5209c39594a0cd2bcd6f012aed24833d"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepcatalogo.FRX",
+      "bytes": 14376,
+      "sha256": "16b314a2b63edc6cf01ae0880cbd653999ee7b6513473326694198807b134ce6"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepdiario001.FRT",
+      "bytes": 17094,
+      "sha256": "341d8964a52d8be972ebd151d18b668aeeceab765ea787c69f3ed2e5d3ecd357"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepdiario001.FRX",
+      "bytes": 12544,
+      "sha256": "268e189c22fc8c0140e0580bde52516f1e5011d797f94d4d9550e81e3906872e"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepestados001.FRT",
+      "bytes": 6666,
+      "sha256": "de0c60c86811ea0ae35d5a3238ceb48d56a9fd19c59a91ec024dafc1726eddc4"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepestados001.frx",
+      "bytes": 13231,
+      "sha256": "1d720991609929b62d0c62ab87c3af2a0faacda0a0c3b048d27c03a9152f0bff"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepestados002.FRT",
+      "bytes": 3432,
+      "sha256": "57478e50cd1a9a713e878aa5b2418adad49f267f34ed3a11c5789614fa3c509f"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepestados002.frx",
+      "bytes": 7506,
+      "sha256": "d32e5e81046e7effa4772feb3c515576077743313d291bc78c116c55eef580d3"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepregistros01.FRT",
+      "bytes": 6006,
+      "sha256": "b9748cb9cd8ba80a4978c4eed0ac292560c2b07d09002b31e4e1a28e84ba13b2"
+    },
+    {
+      "path": "Reports\\Contabilidad\\conrepregistros01.frx",
+      "bytes": 11857,
+      "sha256": "bd4ba5101ffa2e590f304207cc235a8d3652f79f433be3fad71e68be3791454f"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepajustes001.FRT",
+      "bytes": 17094,
+      "sha256": "42cffcaecfaa852012ebe9ba01a50a4dc7b525070f465e8b2a300dcad5658eca"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepajustes001.FRX",
+      "bytes": 12086,
+      "sha256": "a659b4482bb90563dc9f255c9e78a763dd52cd77634373a712ae27c9319e32c5"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepbalancefecha001.FRT",
+      "bytes": 18480,
+      "sha256": "9e4509ae412356305ea2ad86b23e2dc57db96716d5ff0136fc87c2d1b838a75e"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepbalancefecha001.FRX",
+      "bytes": 13002,
+      "sha256": "aa7f43829dd8a763b9a9cd9109239cc1870d69a50a1f03eeb70919b04420ab80"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepbalancefecha002.FRT",
+      "bytes": 19668,
+      "sha256": "8148cb70d3daa5f2374dbeaa5f4663fb2546e77e83b3fa041306da47e7ca67ef"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepbalancefecha002.FRX",
+      "bytes": 14834,
+      "sha256": "1e4aec2c5053cc3f6ebfe5d7ed36c639bc7a2b679373cb434bd77bf417d0f271"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcompras001.FRT",
+      "bytes": 25080,
+      "sha256": "df4eadedfde36d577d8d3831bbc07b04ea78bdb20ff2100d98618cac56c0a12e"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcompras001.FRX",
+      "bytes": 22849,
+      "sha256": "fa2aee52cda8969f0094825308f4a54d4a79c611722b4dda86a34a1519edcc85"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcompras002.FRT",
+      "bytes": 10362,
+      "sha256": "7b565821dc020f4efbdc5c3e518cc9280230e6216e0a077a45aa32096de5b31f"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcompras002.FRX",
+      "bytes": 15292,
+      "sha256": "d885833dddb649f15eef431de3be5e8896ce252e3404578317c9039eb89807d1"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepconduces001.FRT",
+      "bytes": 13629,
+      "sha256": "d17468d80186a349187af4d5b345f3f3728e72cad536e3b520658978411a4e95"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepconduces001.FRX",
+      "bytes": 11628,
+      "sha256": "300de13295a1d7e9eb4f65ee572139ed0cc272df315589d8407190509cf99f6f"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepconduces002.FRT",
+      "bytes": 6369,
+      "sha256": "7647018b8d241f3f450d5ff375e795efd7561528aecd0bbf9175751be0f1ba74"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepconduces002.FRX",
+      "bytes": 12544,
+      "sha256": "500f67a6e705859b3639c4db6a23a5c1e37db51a4005ae52a52ea863bf17fbf5"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepconduces003.FRT",
+      "bytes": 6303,
+      "sha256": "5cf137151e0574802889ccc7a1dd9d330e7412defa5be35d8b4fdb95618715ea"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepconduces003.FRX",
+      "bytes": 12315,
+      "sha256": "93cbb5ec748755ddcee1618f8697440e22a07916269c777b09bb4da93fa5a8ea"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepconduces004.FRT",
+      "bytes": 17127,
+      "sha256": "66c512cd368d3c790d98b828e9aafd7ef6af31c71a366f296f99ede8dfd26899"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepconduces004.FRX",
+      "bytes": 12773,
+      "sha256": "a41871995e849b7cfb6fd51d63f22eb6da837ab93019e1cd043981af045af810"
+    },
+    {
+      "path": "Reports\\Inventario\\INVREPCOSTOINVENTARIOS001.FRT",
+      "bytes": 13596,
+      "sha256": "ea0366df206728e401f2719c13c397b963ed744a838a28a426c5a9834bd407e7"
+    },
+    {
+      "path": "Reports\\Inventario\\INVREPCOSTOINVENTARIOS001.FRX",
+      "bytes": 11399,
+      "sha256": "d332865275da6b6d573ede602a91b4d2d720b7b8017b86230ab5fef175ebd49d"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcotizaciones001.FRT",
+      "bytes": 18315,
+      "sha256": "d6676045ee9c6eb6fe43f85c7b350728c09de7629a117896a1b1b3b2cb878025"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcotizaciones001.FRX",
+      "bytes": 14147,
+      "sha256": "2aad43d6bc9fb6bf3f9358efc89c25598192cd3b2f2c3f8ff14dc42addbb172f"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcuadre001.FRT",
+      "bytes": 12738,
+      "sha256": "bd36fb31e17450ec03f9b7f0f36fb382ed556602f01d075a730cb154b3100c06"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcuadre001.frx",
+      "bytes": 25139,
+      "sha256": "ba7cba43064af634b918d518b02c1047f4d92298ebf9f64056d4a28661ca28a0"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcuadre002.FRT",
+      "bytes": 11880,
+      "sha256": "51708348ac59facd709e1224457f28992379f8f8f3f4fbe757d4b8bcd1ba9c9d"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepcuadre002.frx",
+      "bytes": 23994,
+      "sha256": "6309dafb4350f67f5ba211e21e70f61718d7e947224aa23bfb82b2e72ad8b107"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetcompras001.FRT",
+      "bytes": 6402,
+      "sha256": "f047e9da5db444e8c495187f435bffd3fe6ae40fab11d35ddb5821988b7ec4a8"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetcompras001.frx",
+      "bytes": 13689,
+      "sha256": "8fb17f0f33ea696fbf170f952711b3bbb1fab5cb5ee477704d11c83f210c055e"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetventas001.FRT",
+      "bytes": 17754,
+      "sha256": "309014cc04d906a47111acf0cd01bd69e3d033f46b6117f651e9eefaba45d237"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetventas001.FRX",
+      "bytes": 12544,
+      "sha256": "2f038bebdb686aa279ca5d5ac19622be6a93b676079e4c2a4efcd1580e1f4991"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetventas002.FRT",
+      "bytes": 7194,
+      "sha256": "81de400d054efd4ba8ec1f75d757856979d2d8aee2b4e743585e5ab215ff1490"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetventas002.FRX",
+      "bytes": 13002,
+      "sha256": "69e32eba38bdc3b6c49960f8663768ba6352b4b95b3a0e2b66ba63ef13d20a52"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetventas003.FRT",
+      "bytes": 18546,
+      "sha256": "346ed70763d3461dbb4d8ccf2e7330960278d8a731e8be4aba6b3328cb9b5f7d"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetventas003.FRX",
+      "bytes": 13689,
+      "sha256": "9122e0dc515c7ff69a2bc3273c26070a8310fc205873bfa69f0d9908bee90c0f"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetventas004.FRT",
+      "bytes": 16698,
+      "sha256": "cbc600e2572dab7a2b5afe4e337c5cda18ec281b28ec6c8855e860c30b53034a"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdetventas004.frx",
+      "bytes": 11628,
+      "sha256": "164cb628832746ee91a7b1c5210f46cac856d6ea63238101659f7916e3b828c2"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdevcompras001.FRT",
+      "bytes": 20064,
+      "sha256": "7e694bfb713d9f84f831ec8121e81bb81125c29be961c9ca9cb632af53dc8fe3"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdevcompras001.FRX",
+      "bytes": 15292,
+      "sha256": "ea800518d5eecccebfa249b980da5b3e8a843e43f08ad3305125e664e6e7324f"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdevventas001.FRT",
+      "bytes": 12210,
+      "sha256": "0fb881dc795aadb9ee5debaacbc066255c059c92d77a5c060d06218c0d50694b"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdevventas001.FRX",
+      "bytes": 20788,
+      "sha256": "6e0f9f4eac671505ac1d30f5a739120d1e2c68e14b612929b206a0f8d1057ea9"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdevventas002.FRT",
+      "bytes": 17490,
+      "sha256": "dcd88c2124e044eb43371033af2116d2e03bc7be4b2ac91644c22d2a414eb6e8"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepdevventas002.FRX",
+      "bytes": 12773,
+      "sha256": "22e1a42a531ac3e6b92c0e4f18a18db2b0d4926a5268a2c8e650209629bb26c9"
+    },
+    {
+      "path": "Reports\\Inventario\\invreplistaproductos001.FRT",
+      "bytes": 16962,
+      "sha256": "595324a7514f3e4f4b5f312792099ef616a291e648aa0bd30467a5699a2b2ab0"
+    },
+    {
+      "path": "Reports\\Inventario\\invreplistaproductos001.FRX",
+      "bytes": 11628,
+      "sha256": "794a24e78a51056722f1ece3bad8816ff0e5156ad1ea1ad8e030cda9a0c44729"
+    },
+    {
+      "path": "Reports\\Inventario\\invreplistaproductos002.FRT",
+      "bytes": 17424,
+      "sha256": "3cf13121f606b5762a51238db6b9e13188436450d3b0943c353886c6873ac331"
+    },
+    {
+      "path": "Reports\\Inventario\\invreplistaproductos002.FRX",
+      "bytes": 12086,
+      "sha256": "89f076095556d2afc67c7f8bedf875f61c69d3a7a300e7a03eb201e8726f3fbc"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepmovimientos001.FRT",
+      "bytes": 17622,
+      "sha256": "4aa508c02afd166b3aafeab4d69bfb6c36bf66d643f4ef92f0bcf4d57b2a2d4e"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepmovimientos001.FRX",
+      "bytes": 12544,
+      "sha256": "70b5e534375bfd7f1c98400d9676faef8320adfb91ab201480cbae9f2a832fce"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepmovimientos002.FRT",
+      "bytes": 8976,
+      "sha256": "a9a158cdeccf54b62e3d33c29aa9b76ff6dc20e9065f13759a61233b8b107ae6"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepmovimientos002.FRX",
+      "bytes": 15979,
+      "sha256": "2d60701586028823e32a6249acf958c72f848e754ff201e2a218d136e95d8b40"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepordenes001.FRT",
+      "bytes": 17853,
+      "sha256": "533a0c52cc2dd8db83eb9a34e8077fdeb7c1216ebd5e08977c26095e160ff90b"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepordenes001.FRX",
+      "bytes": 13002,
+      "sha256": "1b68466192995608771b8b523e3bb790c5a450b5f50c7341de23e787ef224a3a"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepordenes002.FRT",
+      "bytes": 10098,
+      "sha256": "6614b2194ac387b6883e9965a83735ed993d27abec30ff03c2b28f6b2e02da5d"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepordenes002.FRX",
+      "bytes": 18040,
+      "sha256": "42501a7afb9d4d645f777b0b83fce4898b0d48be357191cb1879ae5f8290ade5"
+    },
+    {
+      "path": "Reports\\Inventario\\invreppedidos001.FRT",
+      "bytes": 17226,
+      "sha256": "29bdb0aa4cb1fcfa826bee75daed0af080bb4fccd88c0b94972e8b5cd58ac167"
+    },
+    {
+      "path": "Reports\\Inventario\\invreppedidos001.FRX",
+      "bytes": 12086,
+      "sha256": "5bef0f34ed41056f4044ef7c4fd8f01f499a3bdacfa150f8b7a6e0a696d683ea"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos001.FRT",
+      "bytes": 5874,
+      "sha256": "1f784c1664ab7bd156e566bf359d0ba9a9cc0913d43f2c3c731157ee24364b21"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos001.frx",
+      "bytes": 12544,
+      "sha256": "f7483d4179b766f8dcbac9602201f4471274760a2ac6ca903887d2d6e4e8a0e2"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos0010.FRT",
+      "bytes": 4950,
+      "sha256": "6ed468170c4afa7a3824292b58e18aeddf647673c705ddc8748b0340b6beff53"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos0010.FRX",
+      "bytes": 10483,
+      "sha256": "2319c4d2f205b22ac8307a71a2970f6399198b457b44db77579bc9e890200cdf"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos002.FRT",
+      "bytes": 16500,
+      "sha256": "29bf0c78243999ae39b4861c10988fbcc046a082da61f309032a55e873d23779"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos002.FRX",
+      "bytes": 11399,
+      "sha256": "20272a8a592d591ea9ce66b2deb429a2d00df88e4b8b55ab6ae63e811bef7917"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos003.FRT",
+      "bytes": 16764,
+      "sha256": "c88d57fd1fb0ee29d875930ca2965bd2afde9c41290758cc69d9f6ee843ddab0"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos003.FRX",
+      "bytes": 10941,
+      "sha256": "772efc6400bacea17cb4c9846c6addd3018d9a5e07353e53fbbe8df6bdf4950b"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos004.FRT",
+      "bytes": 17160,
+      "sha256": "34e778ea98d7a5629bb7d8e3b00a16dad058b29bdd192382b0064866de6e601b"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos004.FRX",
+      "bytes": 12315,
+      "sha256": "9dab98171d393fea1c36e58fec7b73a6803ae722096aa3c438ba8ce2ab5ccd33"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos005.FRT",
+      "bytes": 15774,
+      "sha256": "e6f8e242e2e5278565140b7184e40a28575f40c7ad06e58357b7d068617679cd"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos005.FRX",
+      "bytes": 10483,
+      "sha256": "f65aa1790fcff85d9b90c845d510f3bd1c4a37a5fa9c88346a7574e88f88ac3d"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos006.FRT",
+      "bytes": 6072,
+      "sha256": "1ffbda57281874f07ee525cdc65f631059a684348c8aa2e3a6136054041d5319"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos006.FRX",
+      "bytes": 11628,
+      "sha256": "e98f7752c3651d04701d7d2be23abd798584a6a89a691e306f00a4c9b171b3a2"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos007.FRT",
+      "bytes": 5808,
+      "sha256": "c7ad9b87e716097111f8afbaa28f5b80686d4effe8ef47090f747a4a7a3c8b5d"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos007.FRX",
+      "bytes": 11170,
+      "sha256": "30df86aea3c9fc2fd2179c17d2023734f1687a88a2487469ba0a2b6d3ba4f1a1"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos008.FRT",
+      "bytes": 19800,
+      "sha256": "07cb3b0894bdacf36d2a3f61a97c285a7f9966036d7b7b154aa6e2ea3ce8f339"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepproductos008.FRX",
+      "bytes": 15521,
+      "sha256": "f70ff0fb8604a38370f48555557eb45ae9bc6a0186f669969b0910f2c7ed2ab4"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios001.FRT",
+      "bytes": 16698,
+      "sha256": "7abdbb4d846cda300c402e1df079ab66cbbaabbd814dfdaa7205c07f42c5bba7"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios001.FRX",
+      "bytes": 11399,
+      "sha256": "6780742c1bf04c2b77a1c18fb5905738f08b94928c3e3919c5c9c8fe086082fa"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios002.FRT",
+      "bytes": 16698,
+      "sha256": "2fd6cf8eb17ca3e99f218813986c3811c47563fe774334c0481db4a7397ab8f1"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios002.FRX",
+      "bytes": 11628,
+      "sha256": "95d789157a5697e35f119538c5313ca26cf9cf8dc8dc84705d6e3859d73cc4f3"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios003.FRT",
+      "bytes": 16632,
+      "sha256": "9bad83fff1d43680f8c22dda9d765335366ce112dac3c4d507e0ee36d1e20511"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios003.FRX",
+      "bytes": 11399,
+      "sha256": "c7426dab70db363af4f63b3a81a4a06b34cdf7965850741589b0adcbe82d43e8"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios004.FRT",
+      "bytes": 16698,
+      "sha256": "d9caced500b0cb40f10311d15a73a824004b04d5c65a5b5414af32baf822dff0"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios004.FRX",
+      "bytes": 11628,
+      "sha256": "c3a0941965d9a523ac608f05b0f527aa8f00ae27607047a13757e4461c5b01d0"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios005.FRT",
+      "bytes": 17358,
+      "sha256": "2a91b1c7d52b0640494c3f4d3e5d3b94d57fa775c8da7737a86522dd117f6838"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepvarios005.FRX",
+      "bytes": 12315,
+      "sha256": "9ade0fa1a1e1bb306b5af5bb92eaa504b65850ea663a93f85fca35adcccaeb52"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas001.FRT",
+      "bytes": 16401,
+      "sha256": "33d9a2b907f598d123876c4e03748a9a68e97fb2262e2d5a6dbb504e5c1e6839"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas001.frx",
+      "bytes": 25139,
+      "sha256": "b01ba7575a926f0222956d6005f7d126dceb286520b9305d3f1fb86ae22e24c4"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas002.FRT",
+      "bytes": 23100,
+      "sha256": "bafc06dc239fd66689b3224355724960dcad496a463cee7241e0268631ecde29"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas002.frx",
+      "bytes": 32696,
+      "sha256": "f1722eb0f332de9dd2346f17f1774ae39407c2bccd2b0ab6dbe575289a43065c"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas003.FRT",
+      "bytes": 18546,
+      "sha256": "0e9621d98aacf20216d02484fae9683dd143b3f79aa536916b7e5f3d52f24835"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas003.frx",
+      "bytes": 27200,
+      "sha256": "d8636d8017170e0493de42b9fa83a00285deaa67d8bc578a14fe76e2f02fc706"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas004.FRT",
+      "bytes": 18546,
+      "sha256": "20ca843c8702c36bb3a256360353a0a33c8ed794ed67eb474a86d3a10ccd1937"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas004.frx",
+      "bytes": 27200,
+      "sha256": "b110eee9a550dbb80a0da1940654ccebd74e07ca0ba95500abb325661e38b629"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas005.FRT",
+      "bytes": 8514,
+      "sha256": "4c17f407daa726eed6dc7805bc73b5f805e1cf2bc3024bf68e0992fce79e361d"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas005.frx",
+      "bytes": 15979,
+      "sha256": "a4a20fc1a0dce8d780d46d0c1eac8b845c739b535ac80852af7c87af192b19aa"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas006.FRT",
+      "bytes": 8184,
+      "sha256": "6e3ea0f60054e491e589871d495cbc0b0cfd57c97588e8d58023e711842691ad"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas006.frx",
+      "bytes": 18727,
+      "sha256": "942e9d43f20e951c5e726651e7b6fb4ecec11783079ee4a882892ee3995cdd0a"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas007.FRT",
+      "bytes": 14157,
+      "sha256": "df0c734ed8e9e21f247e512d157d247b1a4e4e4a609ebdda80766f6f5be3acc4"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas007.frx",
+      "bytes": 19872,
+      "sha256": "6ccfa09f0d31dc952b9feb0319da35215dcb635784365a1804fb101ea410a1f9"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas008.FRT",
+      "bytes": 6336,
+      "sha256": "4471ce164a3cc03d4bf6eacb611bd49dd30d2e0eb89744f7cc8a6151066eaa5d"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas008.frx",
+      "bytes": 12773,
+      "sha256": "961e09df8ab8e6ee54f5966bf2c962cd51853b71fc0e022531f9fffdbfe1d120"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas009.FRT",
+      "bytes": 5808,
+      "sha256": "4eed6ae5a9cff0b03d940580409f44d7f944f33266013404433a8fcbb7821b69"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas009.frx",
+      "bytes": 12086,
+      "sha256": "c187f1e56c2d1456b493ccff5024b42e4e968be7235d6045d9c35614ddea4951"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas010.FRT",
+      "bytes": 6468,
+      "sha256": "3e43179e63f19f389a154b6da3254fc9cc0efa69e3b28a9044e2c47b8663db34"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas010.FRX",
+      "bytes": 14147,
+      "sha256": "6e83e981401563ebc43abf17d9cab5ffe1d7cf87fa4ce3c845b48184ea16fdcc"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas011.FRT",
+      "bytes": 6006,
+      "sha256": "95a519fac9e6a37fa195f8e5193479b3b309ff158e1bae65b92384859d8d93cf"
+    },
+    {
+      "path": "Reports\\Inventario\\invrepventas011.frx",
+      "bytes": 12544,
+      "sha256": "488373db2089d3e7819c91107ba15d1d77885f5bf44572f52a3a90749a85915e"
+    },
+    {
+      "path": "Reports\\invrepventas01.FRT",
+      "bytes": 11756,
+      "sha256": "37dae07c9136313e1d60116516faebd909a12b01e0ac1ee74a9dcdb18ad687a2"
+    },
+    {
+      "path": "Reports\\invrepventas01.FRX",
+      "bytes": 23307,
+      "sha256": "3deb6d55ca652b5458c6f0ded2e6b3a204227608b3817f1998f0a941295932c4"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepcobros001.FRT",
+      "bytes": 5610,
+      "sha256": "7a57f4d0e837c6ea0d5e97c893cb285014f1610c56bff7ff454be2314996fe62"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepcobros001.FRX",
+      "bytes": 11628,
+      "sha256": "500fd82bee738ce3f63355d86f0cb87ef92f2517de565d0233298c0a736a3a1c"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepdespidos001.FRT",
+      "bytes": 8064,
+      "sha256": "31185608d2ae2ad6e313930d587caec6a81cde78fe1f745eb94db7dd589ef9fe"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepdespidos001.FRX",
+      "bytes": 7964,
+      "sha256": "26a977b39fb9b39c0fab2527d34966557b1edbc0ffd3ec278d902f4fa2cdfdd1"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepdespidos002.FRT",
+      "bytes": 9984,
+      "sha256": "5bb95e0b04283227cf3115949be1b764d4957b9219de020eb74a584bd48f4b3b"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepdespidos002.FRX",
+      "bytes": 9567,
+      "sha256": "a4bab1f6725c5f368f668413ae44b6e6d2aca4f115edd899db1660b5bb1ebaa6"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepempleados001.FRT",
+      "bytes": 4422,
+      "sha256": "316e21651d95ddf71ae52b8d8a409d667a662af8f91215beb33e31f8202f198b"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepempleados001.FRX",
+      "bytes": 9796,
+      "sha256": "455ea30f36ed884771608e756914e16e388e1ba16bd06efa747313de34a9be66"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepempleados002.FRT",
+      "bytes": 17028,
+      "sha256": "29b1073fdc8f26fa319c2784ada6179cb0c23adeacc54da790c8431ee91020fd"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepempleados002.FRX",
+      "bytes": 13002,
+      "sha256": "281a218cba35797fb92d2b41d9447e3af4faad74b203c8ecdc2169318203acd8"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepempleados003.FRT",
+      "bytes": 17792,
+      "sha256": "ca5887f8ef9c7113abf3366de28f3b2427a3805525809bb5e7f311982db78468"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepempleados003.FRX",
+      "bytes": 14834,
+      "sha256": "adc5b5910fadbdf6e81502f9bfc25a0b58774a8579877777a6b5c5099907057b"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepempleados004.FRT",
+      "bytes": 5016,
+      "sha256": "684f96170331fb32a17b989d75546851b87b7b4fa0ecbbb1c8435de5d9e83715"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepempleados004.FRX",
+      "bytes": 10483,
+      "sha256": "1c1e621ae189e394a1cba401933eff98e4e2e855b90f64d8ccb670123324904a"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepestado001.FRT",
+      "bytes": 7722,
+      "sha256": "013fce18a6badc175245a77d52e6c96263c70006c7897df9601e5e1ccd6c1b39"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepestado001.FRX",
+      "bytes": 15979,
+      "sha256": "d6cd387e7ebdc735cd644d2b988d9ecbcf59bf266db5a566590f3f7957ed62a3"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina001.FRT",
+      "bytes": 11022,
+      "sha256": "d86b244d19b3991d7dd51529223448a38cb038fe4fe84197a1fef6e72e350e88"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina001.FRX",
+      "bytes": 18956,
+      "sha256": "274bbf41b7619e07d5321342be04bad57bbef2874ef9a248209c594d0b910d24"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina003.FRT",
+      "bytes": 12608,
+      "sha256": "f8691748f590d551d074e179053b9021f1c548cfb45156b75fd17eb1a76f0582"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina003.FRX",
+      "bytes": 10941,
+      "sha256": "16d9e58bff846cc37abf611a333422a310d9339beb351d0c8b88a94bd536577b"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina004.FRT",
+      "bytes": 8712,
+      "sha256": "f0f54a21a9291d5151adc0e0335011fb46345c1237f513b609d85bba86f7ece1"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina004.FRX",
+      "bytes": 13689,
+      "sha256": "ffe990fedcc120b9be8a4156a65cb13c82cf1f4b836b359d1ce849f4c36f604b"
+    },
+    {
+      "path": "Reports\\Nomina\\NOMREPNOMINA005.FRT",
+      "bytes": 6666,
+      "sha256": "072479b03663d541d9c5fde1812b73ea0acc2057d661cf8b17bcc87420e7f94e"
+    },
+    {
+      "path": "Reports\\Nomina\\NOMREPNOMINA005.FRX",
+      "bytes": 10254,
+      "sha256": "3b5eb0612ac501fc729d5ef40a5012fe9a1942dd7dbe4380945bbcf1e575b50b"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina006.FRT",
+      "bytes": 28544,
+      "sha256": "8133ab50d65551e4fb069adb58d59b12867e056c6c44f7231f3b406e8f0f53ad"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina006.FRX",
+      "bytes": 21704,
+      "sha256": "f97ccd4fd41ab76d64c4e29e8c06e03206c4b2cec87afde5edec458b609d2fd4"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina007.FRT",
+      "bytes": 21120,
+      "sha256": "ce0149e90b88ca941a16b1d408341c58a85a47b673562a5bfd23da0fafec5a7f"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina007.FRX",
+      "bytes": 16437,
+      "sha256": "c9d987535a9bd289064764263a0d72ca6b4026d76997089e18e85d7feb8b34d6"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina008.FRT",
+      "bytes": 8654,
+      "sha256": "dc1b2a62db31c50aab0e6b45108bee7072e580e1dd2029c9e524b99ab57a0cc0"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina008.FRX",
+      "bytes": 9796,
+      "sha256": "91be078cd399537bf6e5d3d2e435ba56987dae189206ca21ffb85f60d931f99b"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina009.FRT",
+      "bytes": 10494,
+      "sha256": "337f3f67d9fb4802cc38121e5bc5936831e7e04b2049372e93c6eaf54f51af31"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepnomina009.frx",
+      "bytes": 7277,
+      "sha256": "b74ed7b853a566f3588342ba5edea566172d5722cb04d41bfbb1cdecdd58b557"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepponches001.FRT",
+      "bytes": 11520,
+      "sha256": "d8bcc1c63fab11112675cef7cb7568c8b2048831646b0f554cb69633cb8e77c2"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepponches001.FRX",
+      "bytes": 10712,
+      "sha256": "383ee48fd767a0e636b9544fa02be583f9ef8b44c6370e5ffdb76fca7c9dd4ce"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepponches002.FRT",
+      "bytes": 13440,
+      "sha256": "d27e81aa451faab19053ea3de8e51fe7c76778d99adbe59e9500c3aa61b8487e"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepponches002.FRX",
+      "bytes": 12773,
+      "sha256": "40423d851d822db8073eb79809633def50def25193e55b7f5d67928c1f307de9"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepprestamo_balance_fecha001.FRT",
+      "bytes": 5247,
+      "sha256": "b0d9f4db0bab0f90d6fe9e8431d2c40d138dfec3ef5ef07781d78684feab7fd0"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepprestamo_balance_fecha001.FRX",
+      "bytes": 10025,
+      "sha256": "76e93165da3f29e64d2bf6c58196a624a66b716af74940a503052ba97283d720"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepprestamos001.FRT",
+      "bytes": 5412,
+      "sha256": "7440afb3dd6dd10b25133578ea1bf35e7adaf331dc0c734f61f1beab1a2fdf7d"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepprestamos001.FRX",
+      "bytes": 11399,
+      "sha256": "7660e87f8369e5d8548cbd693908bb6a63461d3fcce3989bf49cee25f6b78ac3"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepprestamos002.FRT",
+      "bytes": 7392,
+      "sha256": "572b7f2352c7f4aa4d7e62f823cb31ba5010bbcbe26b3be500e1b237580f1d48"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepprestamos002.FRX",
+      "bytes": 13918,
+      "sha256": "f14120f238f8d8874ba9947cce9364560cfc9508d2fffa6a05c2fc8454264df9"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepprestamos003.FRT",
+      "bytes": 5808,
+      "sha256": "de3213c4204762fc642f731ddb186c3ed567e899e1ab30bf9e8b40b7d9f632bc"
+    },
+    {
+      "path": "Reports\\Nomina\\nomrepprestamos003.FRX",
+      "bytes": 11857,
+      "sha256": "0d7ee10e78fd237d2af24aa4f06b690110e031248a8649cf67427b0f3ac4e291"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha002.FRT",
+      "bytes": 9438,
+      "sha256": "a4b7508b685c8fccee8ad65a8ec6433352d8dbbe82334da75399c9b222712899"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha002.frx",
+      "bytes": 16437,
+      "sha256": "edb44d8c893f741a64c637540c1a4a5967b94de1b4884a47ad6a484fb2605e14"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha006.FRT",
+      "bytes": 12936,
+      "sha256": "37123672b12b18e4b9e30f88ac74d638ddb497edf2972261e9a33587a3d34471"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha006.frx",
+      "bytes": 21246,
+      "sha256": "d4af1cc9a1c0cf02cb3dd978ef15f7d7cce5cb3389aa069f51b2f044d5410df5"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha007.FRT",
+      "bytes": 9438,
+      "sha256": "ec3d2bada01ce3ac99b9813a637452921eb513d285e63a5ce5e5dc3394417583"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha007.frx",
+      "bytes": 16666,
+      "sha256": "995379662b4daeea8563d204b5d6e55b373a1cd23c69dad895fb0ed92c96b019"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha008.FRT",
+      "bytes": 12936,
+      "sha256": "8a6893b0b66107a5294d5190a795dc8c15564783cb1ad3edf5849dacb8adfa33"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha008.frx",
+      "bytes": 21246,
+      "sha256": "c951b03313d1cc594cfc37cba049b4d9eb9d9ec4ce2e75f3ef1879b6515bf489"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha009.FRT",
+      "bytes": 9438,
+      "sha256": "8bec21d63b8ad690cac5887d4780f5ac51d74eba7fb62be71695e9b9e9c9319a"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcbalancefecha009.frx",
+      "bytes": 16437,
+      "sha256": "ef2b9bb0a4c5e8728889902d742f3f6f9dc97c6ed284fb9bda32c69b8d1ce401"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcentradafactura.FRT",
+      "bytes": 18432,
+      "sha256": "0bbceec1809b0da0ff0bab851b2603aa04f3ec84a9a464454ba67a2e2e538d24"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcentradafactura.frx",
+      "bytes": 23765,
+      "sha256": "2823fd9fe3dcb00a21ee370b266b8d47651ae54ea88271af92575accfbe0f00e"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepantigueda001.FRT",
+      "bytes": 19584,
+      "sha256": "7a030e903a743a1a9912fde3e0b89119d6229dea58cb0fe5d33a9e801a8c072c"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepantigueda001.FRX",
+      "bytes": 18269,
+      "sha256": "0e5df5007dba7b1f5f9b225897d519e4fe79cade9b3309f6e2a6a0291b2c8b32"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPBALANCEFECHA001.FRT",
+      "bytes": 13827,
+      "sha256": "d8edfeb097420158f99bddb0280c464f403aeaa1796e7526e65c132ab6700f8b"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPBALANCEFECHA001.FRX",
+      "bytes": 21246,
+      "sha256": "ebffba8162256eb02e18b05637772353c18a9c0505826aa86aa9ff57c5a54c56"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha002.FRT",
+      "bytes": 12177,
+      "sha256": "bddf7565b0380241d8f607df07cef08f78bea0b048def82719ac438d45875b36"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha002.FRX",
+      "bytes": 19414,
+      "sha256": "ae608b6b35611c1bcf4ae522822387d404847365c484d6b41e7e05231a25e68d"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha003.FRT",
+      "bytes": 9743,
+      "sha256": "588d9f09337d4809585d944773def1974c83a8fe8ec14bddac2c7b1e9db39ab4"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha003.FRX",
+      "bytes": 13918,
+      "sha256": "753e82ad0945a61312f2191470f54dddef7087713ad3c4fd73cce61269437108"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha004.FRT",
+      "bytes": 10626,
+      "sha256": "eaebcbef8dcc8d08f550c5eb404f16e5124d240f21625635eb737ba591996aa4"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha004.FRX",
+      "bytes": 18727,
+      "sha256": "a9847e2c08f820e21de38a53c98204536b254ec6def77ec6d9fc95779596414a"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha005.FRT",
+      "bytes": 6402,
+      "sha256": "4ee079c2962abff90067fbdd64f0c78978d18a48f912669bc561ad53ab5e61b3"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha005.FRX",
+      "bytes": 13002,
+      "sha256": "dac236ce8398583e598968b50b11e82a820ba939cd6bf958de6ad563186519aa"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha006.FRT",
+      "bytes": 19008,
+      "sha256": "76706ed833978d5365c7e89ee51607d51f260e86b0d8f74ac501b115ce657b1e"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha006.FRX",
+      "bytes": 28116,
+      "sha256": "d90ea02ef9ea9c47435d701afd9fce73acb233fd058530ac8f81f25847955c3b"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha007.FRT",
+      "bytes": 17424,
+      "sha256": "3885d90ee0b10609546d50f9e1202e1e5748c901d937f6d5369a4f9b7c7556ab"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha007.FRX",
+      "bytes": 20559,
+      "sha256": "e0b1c737098da5bdcbc4d25730bc005bb32d9adf55255ffb93e0f4f837aadf87"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha008.FRT",
+      "bytes": 13530,
+      "sha256": "fb35194d043719bf5c297603297e0b1b63046ae776208b4b4210a8f49ce79f69"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha008.FRX",
+      "bytes": 21017,
+      "sha256": "5e5be34b558664caf05e2518759d3c01076ffb9cedd6f7534f0b9eda04c696ca"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha009.FRT",
+      "bytes": 9966,
+      "sha256": "32ba7abd160f63f7b107f9d7060b356c16d3b905403762838bd317bb8c9adf6a"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha009.FRX",
+      "bytes": 16208,
+      "sha256": "f53d9beee13243bbef41a94e3a702a6e7a553c96279e423092f8dfbba6ac48b6"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha010.FRT",
+      "bytes": 13200,
+      "sha256": "e056a834e56d2222e8a381c03f04d18db4706a54466f8bfb63f712024f551253"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha010.FRX",
+      "bytes": 14147,
+      "sha256": "0206593bed24e3a6529890038650c860016442e81e7ae8582330aba48c1632f5"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha013.FRT",
+      "bytes": 36736,
+      "sha256": "28c0150a904016fda9b9aac708349217c5faf734d89a7b99b3b6a6c97c072a53"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha013.FRX",
+      "bytes": 28116,
+      "sha256": "0dacd407c1c3cffb92498b15322f20db5a6930f1c4bdb45b8ecff0307f163b47"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha014.FRT",
+      "bytes": 36992,
+      "sha256": "6e1068d5089f96079618ce0004f7483d7fb4f885101fcd22f19c84834692aa33"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha014.FRX",
+      "bytes": 29490,
+      "sha256": "575af7587b3a1b2f80b148012dbeef6c72790572ab9730028319a0da151b70fa"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha015.FRT",
+      "bytes": 17792,
+      "sha256": "b6065373e243c8d24bcfbaeb33cace2f297ae8a6798c41f36cb219175a79c636"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepbalancefecha015.FRX",
+      "bytes": 14376,
+      "sha256": "e0d7d15236273175aaaaeca9a38708c3d9b391b232255c5a0debb8989731d2a0"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcarta001.FRT",
+      "bytes": 21846,
+      "sha256": "d73f7cb4259ab8af243b48b624e592f7571a9007afbb961da12a7303b104d8ab"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcarta001.FRX",
+      "bytes": 19185,
+      "sha256": "ca71f04c643fe8128e6128b4504d57929785310852afe00d8d19b8d6ab98773f"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepchequesfuturos002.FRT",
+      "bytes": 5676,
+      "sha256": "c63b6c18d624bdff170c5b00b352582e7e165a29ff6019570fd08aaf26d180bb"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepchequesfuturos002.FRX",
+      "bytes": 12315,
+      "sha256": "ef5a4195542e2c6ff37457a4065a7245769cc6da26919c42697e91ca7321d948"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCLIENTES001.FRT",
+      "bytes": 4752,
+      "sha256": "ceece625822fb93ef7c93fb19e2ecfe0a1c2403a526ef6c81dda9fa7fa9900a5"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCLIENTES001.FRX",
+      "bytes": 10712,
+      "sha256": "9b619c4bd5d7e23a54300adb05a34bf5bf40e488e5ea3d6d72f92136d8bd9308"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes002.FRT",
+      "bytes": 5280,
+      "sha256": "7088b29146d7653971113cb5c1388f091186a3ce1e02032bd395603879aafb52"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes002.FRX",
+      "bytes": 11399,
+      "sha256": "dbe8293087ddd47c6a2d65a6fd3561104b63b2e5cc2d3ee4d511e3a338e6c0a7"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes003.FRT",
+      "bytes": 5280,
+      "sha256": "fb3ba71b9db5b2bdb2cbc2b3cd49efd57122eb851aaa0e758cc806427d900028"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes003.FRX",
+      "bytes": 11399,
+      "sha256": "16c4919121b7f27a9a832727803c0db61f7201bb05daac3530187f45b34f271a"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCLIENTES004.FRT",
+      "bytes": 14208,
+      "sha256": "a27e9840b6f42f5220deed4c178c89f7e72cb4892f2063ecdc81ff02080032ee"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCLIENTES004.FRX",
+      "bytes": 11857,
+      "sha256": "6e50f4b851060d83610b7f49024445785e4f77984f5331c756b36981b90584a8"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes005.FRT",
+      "bytes": 9984,
+      "sha256": "74a556b3f53cb30e5613375f2f130ea0661997d6820854e2bd50cbe7cacdddb0"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes005.frx",
+      "bytes": 9109,
+      "sha256": "bce422c66ef5cb14cdcc1163124074019f2822f2e3f0b80fc08894e8cabdebcc"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes006.FRT",
+      "bytes": 9834,
+      "sha256": "a7cedfbee92bc33ad502ff56877589e227c1a7807fb0da9ef264139726cf9321"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes006.frx",
+      "bytes": 11628,
+      "sha256": "e2890e62177ba7fbaadea355758feff837533c1485e3c9480e0640eb8ad19603"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes007.FRT",
+      "bytes": 5478,
+      "sha256": "20694322fa0e543295c843ffc670e903113eea48e9a095b3ee8657c7c8ccd651"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes007.FRX",
+      "bytes": 11857,
+      "sha256": "f7646df6641c522bbf43448646aa2ddcee1806ee72458ec11fb46eb4fa7ea4a8"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes008.FRT",
+      "bytes": 19272,
+      "sha256": "865a81dcc0da559308598c5e6ef87de20b0870d264575e2b9fcd9209d313c9d9"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes008.FRX",
+      "bytes": 15292,
+      "sha256": "d67c8e224d671837c9cf673324f7cd5c26dd65cd1b845f5a5a2519d491c53550"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes009.FRT",
+      "bytes": 16698,
+      "sha256": "0492ebc8e7eaa6c9d5ffe4bdd1965febe3e1590bb306b8bfcc07ccc09bb26539"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes009.FRX",
+      "bytes": 12315,
+      "sha256": "a9b32a54fb2d0f980c2515cba58cee503c650f2aa6416a576ab1f55af29435ee"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes010.FRT",
+      "bytes": 13056,
+      "sha256": "d0d24b3571a172888ca9d7640ce806fc6e99ebb85987936cd0c37c309179281d"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepclientes010.FRX",
+      "bytes": 11628,
+      "sha256": "ad4f72144cfa0dde248a2d5300bff747f7250b2d2859bcd0f993e3ca2c9c0837"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobroadelantado001.FRT",
+      "bytes": 6600,
+      "sha256": "38b5775bd91c40bae4c0fc597193571beb5f8f42fa9ed1f1e564671f9dd74270"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobroadelantado001.FRX",
+      "bytes": 12315,
+      "sha256": "96249980cd9ccd1ee9159388e211b19e1ae9935c8f50335c4a235e12900f22b4"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROADELANTADO01.FRT",
+      "bytes": 18546,
+      "sha256": "7219c17bc7067d6323fefb337d076e869c0837e151d0a904f183c10193d081d7"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROADELANTADO01.FRX",
+      "bytes": 13002,
+      "sha256": "24de54219c513c26a8dfeef390f09c55109ed390fa12a7fb8ac03efca28fd05c"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROADELANTADO02.FRT",
+      "bytes": 13056,
+      "sha256": "0d39bd9c3e1ec962a946bd8c399ff57f3076f40c667391f9c67344cab95850e2"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROADELANTADO02.FRX",
+      "bytes": 11857,
+      "sha256": "527937d563c6dce34ae86ad9f144de5b01f9dc0acd12a11f687bfa313f07d876"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROS001.FRT",
+      "bytes": 11195,
+      "sha256": "103d901005d8b218ba4b0e77109fdff0fd6746f53999038dda73de4a43183695"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROS001.FRX",
+      "bytes": 17353,
+      "sha256": "ab09e8a83ba5b4fab419fbc47a168421ea83ad2612a8bf5f09a4a956ea3ffb6d"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros002.FRT",
+      "bytes": 16599,
+      "sha256": "978c7cf56572bf02d74f12432658d396a41d0adecbccd09632c66201de81ac5a"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros002.FRX",
+      "bytes": 17811,
+      "sha256": "cddfdecba3d2f88be0b5c26c2cd7e75635712cd7708dd549742f3dde389fd224"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros003.FRT",
+      "bytes": 8976,
+      "sha256": "0058448c7d180d2e3fe3b0b0d0159d41a38c99b4d1676e0f1fb1c2e06502a8e8"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros003.FRX",
+      "bytes": 15063,
+      "sha256": "12dc998dacd7944a251aee6db611698fbe7fd04315919ea69004da747b4ebba3"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros004.FRT",
+      "bytes": 12936,
+      "sha256": "32e09e48c0fa12355486004885e565b2e7a2db93605f6c8f7d59a9cf836924ed"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros004.FRX",
+      "bytes": 14834,
+      "sha256": "fe05d5a80ca4e2dd28b7ede2250f0072090f2d37225824d2530b44ab7edbfd10"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROS01.FRT",
+      "bytes": 11946,
+      "sha256": "7852cc8649fabc92812184402d2d0ac4f125870eef5ea2ea27561a2ed528e636"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROS01.FRX",
+      "bytes": 19414,
+      "sha256": "79b6b969362d56dd52b8405317b83ba6bdddebd82724aeb1e68302de1dc06b35"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros010.FRT",
+      "bytes": 17490,
+      "sha256": "b0505306d54ada393974b0116b81ced525903054687473107dccc9b262ce24a4"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros010.FRX",
+      "bytes": 23994,
+      "sha256": "f85e02c813e1c374c4676f32339350aeec26e8314920478f275c58fe6e4ebd4a"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROS011.FRT",
+      "bytes": 20460,
+      "sha256": "316140bba73ebd5906b86af8596f96633a473afa9671150d1554a2030b2b4f73"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROS011.FRX",
+      "bytes": 26742,
+      "sha256": "edd362f926bc4773607862b9bc51d03cfd2cecd3fdc8628f3c06499adafbe37c"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros012.FRT",
+      "bytes": 17193,
+      "sha256": "1167d511d1785a255947edeb4e33b76582bc517e2157bb8a3412fbf62936ab29"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros012.FRX",
+      "bytes": 22849,
+      "sha256": "020abf1c80656dab79b30a1fa00400294bc4e2ee72e5c36ccb63e3a5764f350d"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros013.FRT",
+      "bytes": 8052,
+      "sha256": "d4523d5e5691368df2dbeaa6b03859390a8a36f5590224e93470bfe5a242a29a"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros013.FRX",
+      "bytes": 15063,
+      "sha256": "fb6b58629d304b4855ed14e5496ad6288e5f9fa785ef42ced5c6b0402becbebd"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros014.FRT",
+      "bytes": 16005,
+      "sha256": "62b2a63d0f1f80af73dfdba47a402e6503734bf81cf139139e7c0175523a7cc4"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcobros014.FRX",
+      "bytes": 23536,
+      "sha256": "c1caf651e1bca2db6d129dc27742e50dd46982f645c5b306d2c5f56535460d1e"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROSADELANTADO001.FRT",
+      "bytes": 7367,
+      "sha256": "425904c842d9a07ef1d96807e62ae1dca6f5ab5352da3ddc91ca5aa416cf551c"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROSADELANTADO001.FRX",
+      "bytes": 9796,
+      "sha256": "7278531ea122f9d77621083b0b64a73a74f97ac96c9ff2ee4e715ee7c6915f36"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROSDEPOSITOS001.FRT",
+      "bytes": 19107,
+      "sha256": "afe52a6c7a6169de98a0e68acb091f02ceb1505c0686ea3ceb007945f8fa579c"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOBROSDEPOSITOS001.FRX",
+      "bytes": 13460,
+      "sha256": "a5bd9762ae43a406a627e3631283b52e915883f5655350124a5085b8372bf663"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOMISIONES001.FRT",
+      "bytes": 19437,
+      "sha256": "939bd75940d5a143a4000e78923e2f2090dfa22ea977a43b410b4f2be98e01a8"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCOMISIONES001.FRX",
+      "bytes": 13918,
+      "sha256": "b5076bf429deac1133d330b50c83c0722f5d3040eba315dde8cb737579c2e330"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcomisiones002.FRT",
+      "bytes": 20544,
+      "sha256": "9f63bd3337d50e9cf01e1f7dfe5a7303be6b4a1e0891ff6323e636edce7e19c8"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcomisiones002.FRX",
+      "bytes": 16208,
+      "sha256": "6a0d30cca6772d96f5137893ab6ae351eefea6db05fc0904d600e59d5b2dadc7"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcomisiones003.FRT",
+      "bytes": 5280,
+      "sha256": "c2103f4dcf71bd1586703542ee1877159e7024dd621af6a8ed2aeb099becc49f"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcomisiones003.FRX",
+      "bytes": 13689,
+      "sha256": "dcd1740cb5360751fe04106628913be31e49bdf3094a5686b48c2d621628d94d"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcomisiones004.FRT",
+      "bytes": 18496,
+      "sha256": "39fa25d50109a0a2cff751aba9bc7f8f2771d0bd7cface7ea68554c1a4d75695"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcomisiones004.FRX",
+      "bytes": 17353,
+      "sha256": "1400915297c557478111d03667ad90b75dab26d9e376b0acd4081330f6b34f7f"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcomisiones005.FRT",
+      "bytes": 11968,
+      "sha256": "69127b2965f60e4989c1f7693c67b949ae386d5fd72ae897e178abc1606b5720"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcomisiones005.FRX",
+      "bytes": 13460,
+      "sha256": "2819b5f5b3282d8051cb399092b37f39559faf5a0d98b4cb6730a4cf82864b22"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcxc004.FRT",
+      "bytes": 10824,
+      "sha256": "0588bacfb7fd883b2e0be38e7805286075846edfb61991749629770fe48be465"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcxc004.FRX",
+      "bytes": 18727,
+      "sha256": "810823457f895d16671c968c554b548f78f82eb7cdd393baf60d3ba6e0a48eaa"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC006.FRT",
+      "bytes": 13893,
+      "sha256": "e4f06d12aa1b1d6278ad44b3485eb8e5942f981fcba5f9c7cf7080602074e65f"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC006.FRX",
+      "bytes": 21475,
+      "sha256": "a9b735b40fcf186997874f18b7da57802935004b423cecb19ab90e5519be6ae9"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcxc0066.FRT",
+      "bytes": 15360,
+      "sha256": "509e45365b2910dbe35a86b27c088f4ca02225288b0684b466081c593c05ee46"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcxc0066.frx",
+      "bytes": 16666,
+      "sha256": "46cb05146ce0a488a66a641014d4c99a5445886eabbcad78f78d46b06a962cda"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC007.FRT",
+      "bytes": 10329,
+      "sha256": "3f52e593e1581a4df86dc3d7eb38fd9c63cddf114925e085717b0e215add551d"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC007.FRX",
+      "bytes": 16895,
+      "sha256": "e835ebfde4395d8b66eb184985d2dfec869630de2a3de111e27e6a8b00d48aa1"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC008.FRT",
+      "bytes": 13893,
+      "sha256": "7b4e02dede55c08b2032e5ed09d4ed799003a080cf3adb3eec7a9714b0dd31a2"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC008.FRX",
+      "bytes": 21475,
+      "sha256": "3dc6f37af8bfc1161518b8174ae7a6f05d409065e9fef6595d93485726e262cb"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC009.FRT",
+      "bytes": 10329,
+      "sha256": "d019da66a7ba198e0f3d5c87d22f8193c524b2e13d98dfca877510f9724ff366"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC009.FRX",
+      "bytes": 16666,
+      "sha256": "c96110f5f11d5ed2c46ec0b5977f4e311954ddd8e57435a223c627296344ab79"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC010.FRT",
+      "bytes": 20526,
+      "sha256": "446308dff797fb28fa7bb1ea9f0e007face768f9140e72a4ef9741d093c21c31"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPCXC010.FRX",
+      "bytes": 18956,
+      "sha256": "2bef455bd27c5215c87ad21473c0c820c362994592546e57f1cf983a8101abf2"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcxcdetalle.FRT",
+      "bytes": 5888,
+      "sha256": "ea490a738c4aa29fcf19e6afb6a0dcc1e6acd7cc9968e9a468b00a50935eb6fa"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepcxcdetalle.FRX",
+      "bytes": 7048,
+      "sha256": "05f906dbc9401079c700d03c086e43be496bd14615701b26f37d31990d30ccb6"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPDEBCRE001.FRT",
+      "bytes": 11616,
+      "sha256": "2d5b5df23e97c71c3245f93b299fb9a321432efc599b3d52f487364be9d7e92b"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPDEBCRE001.FRX",
+      "bytes": 18498,
+      "sha256": "6e55612be0638ea98d1bd49d1e5b2f5adfed6756de7064f24cc9a920fcaaa4fc"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPDEJADOS001.FRT",
+      "bytes": 12837,
+      "sha256": "56f9723939b1a40d2b0f9421a28f74cee2ab5b12697c7c74c4ebaf2e4cca4dbd"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPDEJADOS001.FRX",
+      "bytes": 20101,
+      "sha256": "6cd0d8e2329dee347c83dc3f38a01a0a78470314ddcde39d40df6678fc11580d"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepetiquetas001.FRT",
+      "bytes": 7936,
+      "sha256": "c85e4541c25bcbeef500c6d828f7b48669510499cad3fe1606c83a583cc317cc"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepetiquetas001.FRX",
+      "bytes": 7048,
+      "sha256": "1025a888b0d5bd3152cf0b2063bd202236f3d360f6fe269f2bbc7b98c4469dfb"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPFACTURAS01.FRT",
+      "bytes": 19456,
+      "sha256": "341434614cd25959debc6976fe2d901ff97a07e47dbf3afb32ec77485abb458d"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPFACTURAS01.FRX",
+      "bytes": 15979,
+      "sha256": "7565c953483251cb2001c4c04a262b5523701293bc8c07fced695dfd0bccb5a5"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente001.FRT",
+      "bytes": 20658,
+      "sha256": "fdf4bc6e7f9b1313d684e3ac338bc7e9e08868bf1386b6885e3703fe0b138402"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente001.frx",
+      "bytes": 16208,
+      "sha256": "e228f67f38dd73b5dedfd12fa1752a578f38ef67b49188e9165a0d5f70da9730"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente002.FRT",
+      "bytes": 15232,
+      "sha256": "8a45b30cdb910788bdaa84003feccc29435343ceebe6517988ff90ec9857ed00"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente002.frx",
+      "bytes": 12773,
+      "sha256": "7e68a241965c0cd7241efd49d5c4e39455d5d92e678a188732a6a7d914141368"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente003.FRT",
+      "bytes": 18880,
+      "sha256": "ad85f55d2b114aec2a831db26272b0b6991142dd6a9506754e8a65d702d068cd"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente003.FRX",
+      "bytes": 14147,
+      "sha256": "6e968ca6238208951c74bd7a164ed033b1daf896101035600c26200a51ce3c46"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente004.FRT",
+      "bytes": 17280,
+      "sha256": "902eac1fe1b9f26fc5f764aca02fda47ea45cc5f7e8182e333bd5cfc7b7cb1d5"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente004.FRX",
+      "bytes": 14834,
+      "sha256": "a03c3662aa2db4c566102db1bab670a52aa8096b8a068cb1423efa0c7af58163"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente005.FRT",
+      "bytes": 24064,
+      "sha256": "e644ac2f7b7f235da9ec9e664538458157df34c0b0d004cb2feb1fdfe3fd4228"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente005.frx",
+      "bytes": 19872,
+      "sha256": "980ac2d80b4b7dc21f84f9c98731c2627e55d0b60dcc54de37dc5c4c8b052c52"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente006.FRT",
+      "bytes": 18432,
+      "sha256": "572e99e97e22fb4e53fccf003e2c737d0d71be9e3bbae3802560d17ec635e7fa"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente006.FRX",
+      "bytes": 14834,
+      "sha256": "ba9cdc1354b9313c3e76a6313cc9bed1b84b1175fe8de60a51a0f365c55847c3"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente010.FRT",
+      "bytes": 15104,
+      "sha256": "52761a8e2d4cdc8225713c1ec1b7d7d9b39342e10a883712d376a270ac52f5f9"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrephistorialcliente010.frx",
+      "bytes": 12773,
+      "sha256": "2cf67bbb6543f67ff5eaa64f9510cc5e0902c095e17d8e8a466b19fedae0d6f6"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepingresos001.FRT",
+      "bytes": 5874,
+      "sha256": "362dc9595f67c0150f0c98320dbd3c9af270ee2cc9873c7c15f7f9c313ee59ec"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepingresos001.FRX",
+      "bytes": 12315,
+      "sha256": "daeb0ee98ff5772591ffb5f1bd2d2cd01d2a5b8dad6432d6e82f17c6939870f1"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepingresos002.FRT",
+      "bytes": 7392,
+      "sha256": "87a3a48fb966bceb30121e0a36619e76fcc26709f750c61008e75fbb4398a028"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepingresos002.FRX",
+      "bytes": 13918,
+      "sha256": "a8bd918d2356b469f1291895a1a17a8e0c1fcbc5ed63a72d84e70b2a781e323c"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepmovimientos.FRT",
+      "bytes": 12032,
+      "sha256": "1cf436eddaa28a1cfe96659ba1c701e8161770fddc8b7e2c1a711551825c7d1a"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepmovimientos.FRX",
+      "bytes": 10941,
+      "sha256": "69074fc4fd18c176bdc73347a761d231ca2628bf579451c8dc769745169b8e86"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepnotas002.FRT",
+      "bytes": 6534,
+      "sha256": "5a2e9c46e5c787430e46a8826fac3413d9613f46aa7c31f87b91f7135ea8af45"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepnotas002.FRX",
+      "bytes": 11857,
+      "sha256": "11fa4361791f03ae9f629230549501fe2bee0c284666f351043a0bf311b91c79"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepnotas003.FRT",
+      "bytes": 6237,
+      "sha256": "3f0f7460d7d1ab8b80cc08d79d9b44a43ed3f25a977f2719a619a4d1cfc9c004"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepnotas003.FRX",
+      "bytes": 11399,
+      "sha256": "60fad3f823956ba1b0343b61cfde43ad41fecbb3f81c601174682cd9824304c8"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPREGISTROS001.FRT",
+      "bytes": 8547,
+      "sha256": "2845524c2211ae10bd3173ea81dbf5c0533891dd5fbe56466771c907d44c8db4"
+    },
+    {
+      "path": "Reports\\PorCobrar\\CXCREPREGISTROS001.FRX",
+      "bytes": 13689,
+      "sha256": "9045e1fb43f54881d9dcd575bce27f0fd6dde0cbab52da38bcf34e799ff87c41"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepregistros002.FRT",
+      "bytes": 23364,
+      "sha256": "51a8bc7c8e3f076034379b08f7cd21ad745849144bd635345d91b99f17bbbbbb"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepregistros002.FRX",
+      "bytes": 18498,
+      "sha256": "54d0b1334d678c2a166a05d2928693a7a90066afecd25c95a7ae94a2fca0d0b9"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepregistros003.FRT",
+      "bytes": 8910,
+      "sha256": "16523fb4e6220f6ee6a63baae60915d66b847a0425c7ecd41da6e6e7b17a658b"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepregistros003.FRX",
+      "bytes": 15521,
+      "sha256": "5afc9cc5ea25046b2c34e16120871ed7ecb0b16d02f1592d9f235a6645851446"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepregistrosfacturas012.FRT",
+      "bytes": 22400,
+      "sha256": "d2315b06eeba85a1e98bf726aa857eda8ae7dcf6ef459a92d2cd2d5bce2b1703"
+    },
+    {
+      "path": "Reports\\PorCobrar\\cxcrepregistrosfacturas012.frx",
+      "bytes": 23078,
+      "sha256": "8d7a9c1f2aaa8225b2eeca55dc8d081884dce8c398fd2ff2f9810e597deb95f6"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepantigueda001.FRT",
+      "bytes": 19072,
+      "sha256": "eb82e7a4ca0f40cae6e353a060148161616828432a7f99aff4be0120fee81466"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepantigueda001.frx",
+      "bytes": 18269,
+      "sha256": "f325d5d47b38fc7e2d2e8fd1d7129b1daf9a3bab1f911e4170cbe162da65aca9"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepantigueda002.FRT",
+      "bytes": 13440,
+      "sha256": "b86b30e2948d7ec033b1c9f3ce59e3e362565098532759d00c69e272a77a0181"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepantigueda002.frx",
+      "bytes": 13689,
+      "sha256": "47b901fbfc87a428199cbd4628a00f15be6a7e253cf221159aaa7e1e6f1103fe"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepbalancefecha001.FRT",
+      "bytes": 6204,
+      "sha256": "504f09da14dadef1ae4f030a18c7b74a8925717cf6ff7dcd3c27d36d71568a65"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepbalancefecha001.FRX",
+      "bytes": 11857,
+      "sha256": "9ca7fedb3758663d427af4134cb984d26f95268eae87e6fd20c1f8372dc2a28f"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepbalancefecha002.FRT",
+      "bytes": 8118,
+      "sha256": "74b6678cd71471d044c2ceca7304c0e1505ce39b70522a48a37265a93dd46b63"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepbalancefecha002.FRX",
+      "bytes": 13231,
+      "sha256": "a38b2a11e9f0f4164b7f88c10b238ab7537e9f3dddac224e5a03ff93c8a23de8"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepbalancefecha003.FRT",
+      "bytes": 16192,
+      "sha256": "c84ab2c447ba24e6890a6ce8e70875d5b96000cd68ac096c7576f56f4c2e8b58"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepbalancefecha003.FRX",
+      "bytes": 13689,
+      "sha256": "bc814f0f15e0bd8405f47f7135b5739cbde9c76536524602950b7a9acd384c78"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepcxp001.FRT",
+      "bytes": 8910,
+      "sha256": "3fb9bd954dd087d245fbb173ba50559a4ad1a492e1f7729badfc1c9c19170558"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepcxp001.FRX",
+      "bytes": 15750,
+      "sha256": "37e84f4948edd22b5997a2b58d6415240ae75c5db2d4e5df290272a854f54ffd"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepcxp002.FRT",
+      "bytes": 12804,
+      "sha256": "05fa148f279a94e7a9130b1002c811f1a05c233e05faa64616d5ff2652178fe5"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepcxp002.FRX",
+      "bytes": 18727,
+      "sha256": "adb1b392dbecfaf3ab7e97e638b9b87ac62cd646cc0176c3ed85dcb60fb06d7b"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepcxp003.FRT",
+      "bytes": 7128,
+      "sha256": "882b97b9c233ff712118f1016281769ac2fca63118028fbba2975d4443b3fb10"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepcxp003.FRX",
+      "bytes": 13460,
+      "sha256": "482499443296fef7df14442a3c91590760f558ecfec3d09f3bb430603e42f531"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepcxp004.FRT",
+      "bytes": 11264,
+      "sha256": "61a45d9b5319348e3eb0ba2a48ee0ebcbc639056ebf036e103bd2044b2930222"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepcxp004.frx",
+      "bytes": 12086,
+      "sha256": "dcf89d004e63ba87b3c0527300e681f111c974d8fb0be38ebaf1574c798e77b6"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepdebcre001.FRT",
+      "bytes": 7326,
+      "sha256": "f4f791addcacfab1a2a453d97e3562b4e218b26e0f0dca7bc7eb62c70bb30725"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepdebcre001.FRX",
+      "bytes": 13002,
+      "sha256": "19a6d132631de65978e840ff5fb43c8d75bc107a9fecdc7f552c8e65a27ef054"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepdebcre002.FRT",
+      "bytes": 7326,
+      "sha256": "f0f5908cef2925f0f4162168aa602918d8eee7e731c71c11d650c9fda8730696"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepdebcre002.FRX",
+      "bytes": 13689,
+      "sha256": "aff3ff04c38310c98db10a602ff770f594105bf3dca72407c4d30d5da5c1edda"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepEGRESOS001.FRT",
+      "bytes": 5742,
+      "sha256": "957ac63010dadbb504f875a119faa774e6b92d15a42c839b01306749ef72a3cb"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepEGRESOS001.FRX",
+      "bytes": 12086,
+      "sha256": "1c5c3f5fd40f8a6cfe0cdce47b4cd458f46c706aefbd339bea9f35f8b6ebda4b"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepestado001.FRT",
+      "bytes": 9174,
+      "sha256": "ff72d3aaee5b8d51b49f6d84f411ba06de6f72519360e500a1ea336186ad8db9"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepestado001.FRX",
+      "bytes": 17582,
+      "sha256": "5e54b7c3af843864e94dc6460bbf220f6a32ea7d2812a7d29b91314460dfe5da"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprephistorialsuplidor001.FRT",
+      "bytes": 20352,
+      "sha256": "686b00a97c089ebf1d48bda7e8f71134288197a956323489eb2227a90dcd95c9"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprephistorialsuplidor001.frx",
+      "bytes": 16208,
+      "sha256": "398847df096635fde1893e9ea5883bb95f00c98578e7df4839bd13c3a2c1756d"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprephistorialsuplidor002.FRT",
+      "bytes": 19840,
+      "sha256": "b032cdd7d10518f1e4cc5ec131afc0d1f28f9d1e4b94d0de575cdf03a03c3cab"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprephistorialsuplidor002.FRX",
+      "bytes": 15750,
+      "sha256": "ba858c326a47ac3fe1a7f9783ea2179ba7250d6f58b6d6e771bf606bd0207326"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprephistorialsuplidor003.FRT",
+      "bytes": 18816,
+      "sha256": "bef5c2f7f6d40006305825adb21a135a6d34e2714f510a3944dff19b07c078c5"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprephistorialsuplidor003.FRX",
+      "bytes": 15063,
+      "sha256": "2d357fc2f27f7e9cb7b0a0571124611a3d50ffe7bfbff72db2402b252729d91a"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprephistorialsuplidor004.FRT",
+      "bytes": 15360,
+      "sha256": "7d50602c47ab03da6bcafaf044b8ae3e6f23b1d389fcd787f20e06db24b1704b"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprephistorialsuplidor004.FRX",
+      "bytes": 12773,
+      "sha256": "944f0200fe0cbebcabce8782b59aaf3c56b47aa71486b346d0b9dcf2d374c0d8"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepmenores001.FRT",
+      "bytes": 14208,
+      "sha256": "146725c40399c5b85e5f7694e8a9908683e509d3a68f579c97dea86c9c90c08d"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepmenores001.FRX",
+      "bytes": 11399,
+      "sha256": "ff06733e69d7bba1c7abe9b92477487f900563faf3aed5df76d06d7c050054cd"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepmenores01.FRT",
+      "bytes": 10752,
+      "sha256": "14d376b634a75085b612b9c5986442392fbe4890e06411b21f9182f4e993eaff"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepmenores01.FRX",
+      "bytes": 11170,
+      "sha256": "b20b5bd9e91e405ba52b9431f3c9c16c58873ca64f2171897c67553d0b503269"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepmovimientos001.FRT",
+      "bytes": 8704,
+      "sha256": "1a76ac2f34d193b261977190d09ec3df56212f9f2d22c50877038da7940437ce"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepmovimientos001.FRX",
+      "bytes": 10025,
+      "sha256": "5840a0a6c16da4af18602149beeba4b410792f3935d79ca40800b5c4d9d82542"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepmovimientos_suplidor001.FRT",
+      "bytes": 11286,
+      "sha256": "11fda6e663c0d50d0f491b401ab1db287cf22f7d3a72b3fb8ca71d3b290bbb04"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepmovimientos_suplidor001.FRX",
+      "bytes": 19185,
+      "sha256": "efc8ce3d53c2997acaef5077c6dbf4abfcf8407c6c9d3b8e0defd5a12b60b00c"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxpreppagoadelantado001.FRT",
+      "bytes": 6072,
+      "sha256": "0c44fdfb94beca03084692de96d407ca03b9977c651aaffbab92b98457ed84db"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxpreppagoadelantado001.FRX",
+      "bytes": 12315,
+      "sha256": "7b717a14e4a0bb0dd6e1b8b6e2c672159f9222b1db94baf1212392afd2bad2bf"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxpreppagos001.FRT",
+      "bytes": 8151,
+      "sha256": "c6332b5e8cf6cb7aceb4049963bfcaa0811025b0af60ea07db18ee755efc1cc5"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxpreppagos001.FRX",
+      "bytes": 14834,
+      "sha256": "d6ab5cc5abb1d60bf3f5af9b4b23c3e96052e6add8335ee86435f1faedbeb4fe"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxpreppagos002.FRT",
+      "bytes": 10824,
+      "sha256": "1c199f378d6fc9d5b8d3a2e964b9fbf3462e250d109614cfa7a8478864c721bb"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxpreppagos002.FRX",
+      "bytes": 17811,
+      "sha256": "11eb420e401e7a0f6d2dbb840f635e515e0ec22f43cb3937b295579fe373025e"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxpreppagos003.FRT",
+      "bytes": 10230,
+      "sha256": "b5925bf96f0bf8d95453617f2ebc6a8fa42444bca5a8cfa7f4e5819ba8cc3279"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxpreppagos003.FRX",
+      "bytes": 17353,
+      "sha256": "c931105a607cd876341f1c8f0e3c36efdc7a92bdef5af39e61f9e54f10bd8003"
+    },
+    {
+      "path": "Reports\\PorPagar\\CXPREPREGISTROS001.FRT",
+      "bytes": 17490,
+      "sha256": "9fd2c5523c651a561017c0ae7e06b8d1726693e9139c481d8aae1f7a1635f558"
+    },
+    {
+      "path": "Reports\\PorPagar\\CXPREPREGISTROS001.FRX",
+      "bytes": 25597,
+      "sha256": "c0a5231388bcd9a9f84e1382ec992a4230aef75de628f313d19ac49202ec982f"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepregistros001_02.FRT",
+      "bytes": 17490,
+      "sha256": "090980a82e8b8cb6b212a448d8c7bedf38366f6c574988a03febb8c4dabcbdd7"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepregistros001_02.frx",
+      "bytes": 25139,
+      "sha256": "3944e2853aa88f267f1873f06c9bdbb1c338d62ba20be78b727f7c8b796bb713"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepregistros002.FRT",
+      "bytes": 8960,
+      "sha256": "e25965a0f32b2ad85e3b4aad62a7fea1e739501fe1921a66e1c166061ff5e525"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepregistros002.FRX",
+      "bytes": 9796,
+      "sha256": "20401df6d44c64a1982da7700acbf3a0fbbc8724c75a230f1ad06ad4df5a4505"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepregistros003.FRT",
+      "bytes": 6336,
+      "sha256": "7e67a4dbc5949a8fddef0399cb7e1ed3b1036af56003c44400777a5d1b9bf167"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepregistros003.FRX",
+      "bytes": 9796,
+      "sha256": "fac9008b6913cabbf43b3dec1b60011e7fd912bd8a50ee807d8b2c5f808230ee"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepsuplidores001.FRT",
+      "bytes": 4554,
+      "sha256": "d8442f8cab8a3655515887e59ffad62b9f2a16e61535c463bd8c0f42fb3ee42b"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepsuplidores001.FRX",
+      "bytes": 10254,
+      "sha256": "b43e1a6547ea33244e35016ccac4f0017e12b4d70ba45fb22b319c0b01f88c68"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepsuplidores002.FRT",
+      "bytes": 5544,
+      "sha256": "861e6cc1c560318ca58bab93f06ed9ab8716c723f1192330088c419b8598898f"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepsuplidores002.FRX",
+      "bytes": 10712,
+      "sha256": "91eec248bf941698ace61b562324385827a73f7d41af9f74fb421072c303341a"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepsuplidores003.FRT",
+      "bytes": 12864,
+      "sha256": "2316d7969d7dd6cf21a82620f1ebfa804e0c3f44d3e78e7c6b0e71e980e8935e"
+    },
+    {
+      "path": "Reports\\PorPagar\\cxprepsuplidores003.FRX",
+      "bytes": 13002,
+      "sha256": "679897621578bce3045ea7f18381f207a3d12e3002a9649829ce438874ddbfb3"
+    },
+    {
+      "path": "Reports.rar",
+      "bytes": 718488
+    },
+    {
+      "path": "SPS_Errores.log",
+      "bytes": 10596
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Backup_Manual.bat",
+      "bytes": 478
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Backup_Manual_Borrado(SQL).sql",
+      "bytes": 1420
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Backup_Manual_Borrado.bat",
+      "bytes": 985
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Backup_Manual_F.bat",
+      "bytes": 478
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Borrar_Backup_Comprimido.bat",
+      "bytes": 464
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\borrar_todo.bat",
+      "bytes": 92
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\comprimir.bat",
+      "bytes": 93
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Comprimir_Backup.bat",
+      "bytes": 989
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Copiado_Automatico.bat",
+      "bytes": 360
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\correo.ps1",
+      "bytes": 494
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\correo_gmail.ps1",
+      "bytes": 490
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Enviar Correo.bat",
+      "bytes": 160
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\enviar_correo_soporte.sql",
+      "bytes": 3488
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Pasos de Instalacion de Correos.txt",
+      "bytes": 2426
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\procedimiento_backup_manual.sql",
+      "bytes": 4904
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\query correo sql 2008.txt",
+      "bytes": 231
+    },
+    {
+      "path": "Utilitarios\\Backup Manual\\Windows PowerShell.lnk",
+      "bytes": 2539
+    },
+    {
+      "path": "Utilitarios\\BMP\\LadoB.bmp",
+      "bytes": 16730
+    },
+    {
+      "path": "Utilitarios\\InstalacionDGII\\1 - Crea_DataBase_Utilitarios.txt",
+      "bytes": 468
+    },
+    {
+      "path": "Utilitarios\\InstalacionDGII\\1.5- Create Table DGII_RNC.txt",
+      "bytes": 686
+    },
+    {
+      "path": "Utilitarios\\InstalacionDGII\\2 - LLena_DGII.txt",
+      "bytes": 2430
+    },
+    {
+      "path": "Utilitarios\\InstalacionDGII\\3 - view_invdbfrncdgii duke y duke2.txt",
+      "bytes": 673
+    },
+    {
+      "path": "Utilitarios\\InstalacionDGII\\DGII_RNC.zip",
+      "bytes": 20233700
+    },
+    {
+      "path": "Utilitarios\\InstalacionDGII\\Pasos de intalación.txt",
+      "bytes": 388
+    },
+    {
+      "path": "Utilitarios\\InstalacionDGII\\utilitarios_20241228_23037.rar",
+      "bytes": 50695051
+    },
+    {
+      "path": "Utilitarios\\Libreria\\VFP9SP1RT.exe",
+      "bytes": 12753291,
+      "sha256": "70595ba3a0044e824ddcfb3a887aec3a0228a080d4a7ad24b316cc4a7e5d6689"
+    },
+    {
+      "path": "Utilitarios\\Libreria\\VFP9SP2RT.exe",
+      "bytes": 12837733,
+      "sha256": "27db071d581561ab431b08e8c7fe5b2daf4ac86fda25679976340009e9a3613e"
+    },
+    {
+      "path": "Utilitarios\\Net Framework\\Net Framework\\Net Framework\\DHtmlHeader.html",
+      "bytes": 16118
+    },
+    {
+      "path": "Utilitarios\\Net Framework\\Net Framework\\Net Framework\\DisplayIcon.ico",
+      "bytes": 88533
+    },
+    {
+      "path": "Utilitarios\\Net Framework\\Net Framework\\Net Framework\\dotNetFx40LP_Full_x86es.exe",
+      "bytes": 6531728,
+      "sha256": "1f76e3fb969168c86d17f3c6a2dd3e1527d1ef14c874af5e8eafefa79c4ecaa5"
+    },
+    {
+      "path": "Utilitarios\\Net Framework\\Net Framework\\Net Framework\\header.bmp",
+      "bytes": 3628
+    },
+    {
+      "path": "Utilitarios\\Net Framework.rar",
+      "bytes": 49701581
+    },
+    {
+      "path": "Utilitarios\\VFP\\CLIREG32.EXE",
+      "bytes": 39936,
+      "sha256": "ef7cca150d1c465fc3e4d057ea9870df03089ed6a737dc8974f726d335380e4d"
+    },
+    {
+      "path": "Utilitarios\\VFP\\CONVERT.APP",
+      "bytes": 593864,
+      "sha256": "ffe1bad660461a1971120c8e07abe6d1e62f383c78eabb06babf0d6fee23d5f3"
+    },
+    {
+      "path": "Utilitarios\\VFP\\DDEREG.EXE",
+      "bytes": 21216,
+      "sha256": "67f1a2226b4593d55a8163cfddba9e6a6aa9aaf9316c8a995a985734911a898e"
+    },
+    {
+      "path": "Utilitarios\\VFP\\EUROPEAN.MEM",
+      "bytes": 577
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOX.BMP",
+      "bytes": 534
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOX.MSK",
+      "bytes": 166
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOXFONT.FON",
+      "bytes": 15872
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOXPRO.H",
+      "bytes": 16580
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOXPRO.INT",
+      "bytes": 48583
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOXRUN.PIF",
+      "bytes": 707
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOXTOOLS.FLL",
+      "bytes": 69120
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOXUSER.DBF",
+      "bytes": 9449
+    },
+    {
+      "path": "Utilitarios\\VFP\\FOXUSER.FPT",
+      "bytes": 154944
+    },
+    {
+      "path": "Utilitarios\\VFP\\genmenu.FXP",
+      "bytes": 39613
+    },
+    {
+      "path": "Utilitarios\\VFP\\GENMENU.PRG",
+      "bytes": 70121,
+      "sha256": "68a0827d689747ae52035d8dcd46c3cd6b70ed99297b761436a4c34ad2aeea45"
+    },
+    {
+      "path": "Utilitarios\\VFP\\LABELS.DBF",
+      "bytes": 6622
+    },
+    {
+      "path": "Utilitarios\\VFP\\LABELS.FPT",
+      "bytes": 11520
+    },
+    {
+      "path": "Utilitarios\\VFP\\MSCREATE.DIR",
+      "bytes": 0
+    },
+    {
+      "path": "Utilitarios\\VFP\\README.SCC",
+      "bytes": 436
+    },
+    {
+      "path": "Utilitarios\\VFP\\REGSVR32.EXE",
+      "bytes": 20480,
+      "sha256": "43adb88c97f18473838e2cf46fd14260ea69b1cbb0d62b531f2afd897c4b4d6a"
+    },
+    {
+      "path": "Utilitarios\\VFP\\RESERVED.FLL",
+      "bytes": 10240
+    },
+    {
+      "path": "Utilitarios\\VFP\\SCCTEXT.PRG",
+      "bytes": 59605,
+      "sha256": "2af49da54e2777ae6331eefba4b0e62f19ebcab9e51f3c3d41de8d82fe179d2c"
+    },
+    {
+      "path": "Utilitarios\\VFP\\SETUP\\MSCREATE.DIR",
+      "bytes": 0
+    },
+    {
+      "path": "Utilitarios\\VFP\\SETUP\\vfp5.stf",
+      "bytes": 126570
+    },
+    {
+      "path": "Utilitarios\\VFP\\SS.REG",
+      "bytes": 413
+    },
+    {
+      "path": "Utilitarios\\VFP\\Thumbs.db",
+      "bytes": 7168
+    },
+    {
+      "path": "Utilitarios\\VFP\\TOOLS\\FOXTOOLS.GID",
+      "bytes": 8628
+    },
+    {
+      "path": "Utilitarios\\VFP\\TOOLS\\FOXTOOLS.HLP",
+      "bytes": 38923
+    },
+    {
+      "path": "Utilitarios\\VFP\\TOOLS\\MSCREATE.DIR",
+      "bytes": 0
+    },
+    {
+      "path": "Utilitarios\\VFP\\VFP\\CLIREG32.EXE",
+      "bytes": 39936,
+      "sha256": "ef7cca150d1c465fc3e4d057ea9870df03089ed6a737dc8974f726d335380e4d"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\CLIREG32.EXE",
+      "bytes": 39936,
+      "sha256": "ef7cca150d1c465fc3e4d057ea9870df03089ed6a737dc8974f726d335380e4d"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\CONVERT.APP",
+      "bytes": 593864,
+      "sha256": "ffe1bad660461a1971120c8e07abe6d1e62f383c78eabb06babf0d6fee23d5f3"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\DDEREG.EXE",
+      "bytes": 21216,
+      "sha256": "67f1a2226b4593d55a8163cfddba9e6a6aa9aaf9316c8a995a985734911a898e"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\EUROPEAN.MEM",
+      "bytes": 577
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOX.BMP",
+      "bytes": 534
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOX.MSK",
+      "bytes": 166
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOXFONT.FON",
+      "bytes": 15872
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOXPRO.H",
+      "bytes": 16580
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOXPRO.INT",
+      "bytes": 48583
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOXRUN.PIF",
+      "bytes": 707
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOXTOOLS.FLL",
+      "bytes": 69120
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOXUSER.DBF",
+      "bytes": 8441
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\FOXUSER.FPT",
+      "bytes": 149440
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\genmenu.FXP",
+      "bytes": 39613
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\GENMENU.PRG",
+      "bytes": 70121,
+      "sha256": "68a0827d689747ae52035d8dcd46c3cd6b70ed99297b761436a4c34ad2aeea45"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\LABELS.DBF",
+      "bytes": 6622
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\LABELS.FPT",
+      "bytes": 11520
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\MSCREATE.DIR",
+      "bytes": 0
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\README.SCC",
+      "bytes": 436
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\REGSVR32.EXE",
+      "bytes": 20480,
+      "sha256": "43adb88c97f18473838e2cf46fd14260ea69b1cbb0d62b531f2afd897c4b4d6a"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\RESERVED.FLL",
+      "bytes": 10240
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\SCCTEXT.PRG",
+      "bytes": 59605,
+      "sha256": "2af49da54e2777ae6331eefba4b0e62f19ebcab9e51f3c3d41de8d82fe179d2c"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\SETUP\\MSCREATE.DIR",
+      "bytes": 0
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\SETUP\\vfp5.stf",
+      "bytes": 126570
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\SS.REG",
+      "bytes": 413
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\TOOLS\\FOXTOOLS.GID",
+      "bytes": 8628
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\TOOLS\\FOXTOOLS.HLP",
+      "bytes": 38923
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\TOOLS\\MSCREATE.DIR",
+      "bytes": 0
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\VFP\\CLIREG32.EXE",
+      "bytes": 39936,
+      "sha256": "ef7cca150d1c465fc3e4d057ea9870df03089ed6a737dc8974f726d335380e4d"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\VFP.EXE",
+      "bytes": 4168976,
+      "sha256": "63f6318fe31398278ac98edf844e02758a8686c42c164b243000835056de3402"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\VFP5.DLL",
+      "bytes": 1008128,
+      "sha256": "0f1f3d6465bad2b1a30dfac05d4825ca0afac38362ab9c8eeaec8c939b87d5ab"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\VFP5.TLB",
+      "bytes": 144967
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\VFP5STRT.APP",
+      "bytes": 762504,
+      "sha256": "73c2b82cd89429fb219ba18556b0ce8f3584fbe54dbfcf3331cccc1527a341eb"
+    },
+    {
+      "path": "Utilitarios\\VFP\\vfp-1\\VFPXTAB.PRG",
+      "bytes": 43009,
+      "sha256": "64ee5c5fa06bac700ba07aeedd9c7b6949e6d221fbce4b6d54c27ca4dbf41f60"
+    },
+    {
+      "path": "Utilitarios\\VFP\\VFP.EXE",
+      "bytes": 4168976,
+      "sha256": "63f6318fe31398278ac98edf844e02758a8686c42c164b243000835056de3402"
+    },
+    {
+      "path": "Utilitarios\\VFP\\VFP5.DLL",
+      "bytes": 1008128,
+      "sha256": "0f1f3d6465bad2b1a30dfac05d4825ca0afac38362ab9c8eeaec8c939b87d5ab"
+    },
+    {
+      "path": "Utilitarios\\VFP\\VFP5.TLB",
+      "bytes": 144967
+    },
+    {
+      "path": "Utilitarios\\VFP\\VFP5STRT.APP",
+      "bytes": 762504,
+      "sha256": "73c2b82cd89429fb219ba18556b0ce8f3584fbe54dbfcf3331cccc1527a341eb"
+    },
+    {
+      "path": "Utilitarios\\VFP\\VFPXTAB.PRG",
+      "bytes": 43009,
+      "sha256": "64ee5c5fa06bac700ba07aeedd9c7b6949e6d221fbce4b6d54c27ca4dbf41f60"
+    },
+    {
+      "path": "Utilitarios\\VFP.rar",
+      "bytes": 6121576
+    },
+    {
+      "path": "Utilitarios\\winra-x86-res.exe",
+      "bytes": 3203720,
+      "sha256": "f30594f632a78e4d86512a53d591524fa79c380c2f91cdf4170bfa8467b71261"
+    },
+    {
+      "path": "Utilitarios\\winrar-x64-580es.exe",
+      "bytes": 3307744,
+      "sha256": "c01e41595e01fce7d322a38b0740822adddca8de0e701e93716173ea4ddfd30a"
+    }
+  ],
+  "extensions": {
+    ".bak": 3,
+    ".dll": 6,
+    ".dbf": 6,
+    ".err": 1,
+    ".fxp": 6,
+    ".exe": 16,
+    ".prg": 9,
+    ".fpt": 5,
+    ".msi": 1,
+    ".cmd": 1,
+    ".txt": 9,
+    ".frt": 217,
+    ".frx": 217,
+    ".rar": 4,
+    ".log": 1,
+    ".bat": 9,
+    ".sql": 3,
+    ".ps1": 2,
+    ".lnk": 1,
+    ".bmp": 4,
+    ".zip": 1,
+    ".html": 1,
+    ".ico": 1,
+    ".app": 4,
+    ".mem": 2,
+    ".msk": 2,
+    ".fon": 2,
+    ".h": 2,
+    ".int": 2,
+    ".pif": 2,
+    ".fll": 4,
+    ".dir": 6,
+    ".scc": 2,
+    ".stf": 2,
+    ".reg": 2,
+    ".db": 1,
+    ".gid": 2,
+    ".hlp": 2,
+    ".tlb": 2
+  },
+  "duke4_identifier_candidates": [],
+  "limitations": [
+    "Ordinary Python byte-string scan, not REA decompilation.",
+    "Embedded identifier presence does not establish reachability or runtime use.",
+    "File contents, configuration values, logs and business rows are not exported."
+  ]
+}

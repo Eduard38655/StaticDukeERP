@@ -1,0 +1,1665 @@
+{
+  "source": "Read-only configuration dictionary, not observed screen execution",
+  "programs": [
+    {
+      "numreg": 1,
+      "desreg": "PRODUCTOS",
+      "nommen": "invarc",
+      "numfil": 1,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "invmanproductos",
+      "ordreg": 1
+    },
+    {
+      "numreg": 2,
+      "desreg": "DEPARTAMENTOS",
+      "nommen": "invarc",
+      "numfil": 2,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "invmandepartamentos",
+      "ordreg": 2
+    },
+    {
+      "numreg": 3,
+      "desreg": "MARCAS",
+      "nommen": "invarc",
+      "numfil": 3,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "invmanmarcas",
+      "ordreg": 3
+    },
+    {
+      "numreg": 4,
+      "desreg": "UNIDADES",
+      "nommen": "invarc",
+      "numfil": 4,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "invmanunidades",
+      "ordreg": 4
+    },
+    {
+      "numreg": 5,
+      "desreg": "TIPOS DE AJUSTES",
+      "nommen": "invarc",
+      "numfil": 6,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "INVMANTIPOS",
+      "ordreg": 5
+    },
+    {
+      "numreg": 6,
+      "desreg": "COMPONENTES POR PRODUCTO",
+      "nommen": "invarc",
+      "numfil": 7,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "invmancomponentes",
+      "ordreg": 6
+    },
+    {
+      "numreg": 120,
+      "desreg": "VEHICULOS",
+      "nommen": "invarc",
+      "numfil": 9,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "vehmanvehiculos",
+      "ordreg": 7
+    },
+    {
+      "numreg": 121,
+      "desreg": "Aceites Por Modelo y Año",
+      "nommen": "invarc",
+      "numfil": 10,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "vehmanaceites",
+      "ordreg": 8
+    },
+    {
+      "numreg": 122,
+      "desreg": "Filtro Aire Por Modelo y Año",
+      "nommen": "invarc",
+      "numfil": 11,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "vehmanfiltroaire",
+      "ordreg": 9
+    },
+    {
+      "numreg": 123,
+      "desreg": "Filtro Aceite Por Modelo y Año",
+      "nommen": "invarc",
+      "numfil": 12,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "vehmanfiltroACEITE",
+      "ordreg": 10
+    },
+    {
+      "numreg": 125,
+      "desreg": "Ciclos de Cambio",
+      "nommen": "invarc",
+      "numfil": 14,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "vehmancambios",
+      "ordreg": 12
+    },
+    {
+      "numreg": 126,
+      "desreg": "Marcas Vehículos",
+      "nommen": "invarc",
+      "numfil": 16,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "vehmanmarcas",
+      "ordreg": 12
+    },
+    {
+      "numreg": 127,
+      "desreg": "Modelos  Vehículos",
+      "nommen": "invarc",
+      "numfil": 18,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "vehmanmodelos",
+      "ordreg": 13
+    },
+    {
+      "numreg": 128,
+      "desreg": "Color  Vehículos",
+      "nommen": "invarc",
+      "numfil": 19,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "vehmancolor",
+      "ordreg": 14
+    },
+    {
+      "numreg": 129,
+      "desreg": "Tipos de Anulaciones",
+      "nommen": "invarc",
+      "numfil": 20,
+      "tipreg": 1,
+      "modreg": 1,
+      "nompro": "invmananulacion",
+      "ordreg": 15
+    },
+    {
+      "numreg": 100,
+      "desreg": "FACTURACION",
+      "nommen": "invcon",
+      "numfil": 1,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invconventas",
+      "ordreg": 1
+    },
+    {
+      "numreg": 115,
+      "desreg": "DEVOLUCIONES DE VENTAS",
+      "nommen": "invcon",
+      "numfil": 2,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invcondevventas",
+      "ordreg": 2
+    },
+    {
+      "numreg": 34,
+      "desreg": "AJUSTES DE INVENTARIO",
+      "nommen": "invcon",
+      "numfil": 4,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invconajustes",
+      "ordreg": 4
+    },
+    {
+      "numreg": 35,
+      "desreg": "COTIZACIONES",
+      "nommen": "invcon",
+      "numfil": 5,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invconcotizaciones",
+      "ordreg": 5
+    },
+    {
+      "numreg": 36,
+      "desreg": "CONDUCES",
+      "nommen": "invcon",
+      "numfil": 12,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invconconduces",
+      "ordreg": 6
+    },
+    {
+      "numreg": 102,
+      "desreg": "ORDEN DE COMPRAS",
+      "nommen": "invcon",
+      "numfil": 8,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invconorden",
+      "ordreg": 7
+    },
+    {
+      "numreg": 116,
+      "desreg": "PEDIDOS",
+      "nommen": "invcon",
+      "numfil": 6,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invconpedidos",
+      "ordreg": 7
+    },
+    {
+      "numreg": 37,
+      "desreg": "COMPRAS",
+      "nommen": "invcon",
+      "numfil": 9,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invconcompras",
+      "ordreg": 8
+    },
+    {
+      "numreg": 38,
+      "desreg": "DEVOLUCIONES DE COMPRAS",
+      "nommen": "invcon",
+      "numfil": 10,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invcondevcompras",
+      "ordreg": 11
+    },
+    {
+      "numreg": 111,
+      "desreg": "ESTADISTICAS",
+      "nommen": "invcon",
+      "numfil": 14,
+      "tipreg": 4,
+      "modreg": 1,
+      "nompro": "invconconduce",
+      "ordreg": 12
+    },
+    {
+      "numreg": 7,
+      "desreg": "FACTURACION",
+      "nommen": "invpro",
+      "numfil": 1,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "invproventas",
+      "ordreg": 1
+    },
+    {
+      "numreg": 8,
+      "desreg": "DEVOLUCIONES DE VENTAS",
+      "nommen": "invpro",
+      "numfil": 2,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "invprodevventas",
+      "ordreg": 2
+    },
+    {
+      "numreg": 9,
+      "desreg": "AJUSTES DE INVENTARIO",
+      "nommen": "invpro",
+      "numfil": 4,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "INVPROAJUSTES",
+      "ordreg": 3
+    },
+    {
+      "numreg": 10,
+      "desreg": "COTIZACIONES",
+      "nommen": "invpro",
+      "numfil": 5,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "INVPROCOTIZACIONES",
+      "ordreg": 4
+    },
+    {
+      "numreg": 11,
+      "desreg": "PEDIDOS",
+      "nommen": "invpro",
+      "numfil": 6,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "INVPROPEDIDOS",
+      "ordreg": 6
+    },
+    {
+      "numreg": 12,
+      "desreg": "ORDEN DE COMPRAS",
+      "nommen": "invpro",
+      "numfil": 8,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "INVPROORDEN",
+      "ordreg": 7
+    },
+    {
+      "numreg": 13,
+      "desreg": "COMPRAS",
+      "nommen": "invpro",
+      "numfil": 9,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "INVPROCOMPRAS",
+      "ordreg": 8
+    },
+    {
+      "numreg": 14,
+      "desreg": "DEVOLUCIONES DE COMPRAS",
+      "nommen": "invpro",
+      "numfil": 10,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "INVPROCOMPRAS",
+      "ordreg": 9
+    },
+    {
+      "numreg": 15,
+      "desreg": "INVENTARIO INICIAL",
+      "nommen": "invpro",
+      "numfil": 12,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "invproinventario",
+      "ordreg": 10
+    },
+    {
+      "numreg": 16,
+      "desreg": "PERMISOS A USUARIOS",
+      "nommen": "invpro",
+      "numfil": 14,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "invproPERMISOS",
+      "ordreg": 11
+    },
+    {
+      "numreg": 17,
+      "desreg": "CONFIGURACION GENERAL",
+      "nommen": "invpro",
+      "numfil": 15,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "INVPROCONFIGURACION",
+      "ordreg": 12
+    },
+    {
+      "numreg": 18,
+      "desreg": "CONFIGURACION CTAS CONTABLES",
+      "nommen": "invpro",
+      "numfil": 16,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "invprocuentas",
+      "ordreg": 13
+    },
+    {
+      "numreg": 101,
+      "desreg": "CUADRE DE CAJA",
+      "nommen": "invpro",
+      "numfil": 18,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "invprocuentas",
+      "ordreg": 14
+    },
+    {
+      "numreg": 105,
+      "desreg": "CIERRE DE FACTURACION",
+      "nommen": "invpro",
+      "numfil": 19,
+      "tipreg": 2,
+      "modreg": 1,
+      "nompro": "invprocierre",
+      "ordreg": 15
+    },
+    {
+      "numreg": 19,
+      "desreg": "PRODUCTOS",
+      "nommen": "invrep",
+      "numfil": 1,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepproductos",
+      "ordreg": 1
+    },
+    {
+      "numreg": 20,
+      "desreg": "ETIQUETAS",
+      "nommen": "invrep",
+      "numfil": 2,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepetiquetas",
+      "ordreg": 2
+    },
+    {
+      "numreg": 21,
+      "desreg": "VENTAS",
+      "nommen": "invrep",
+      "numfil": 4,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepventas",
+      "ordreg": 3
+    },
+    {
+      "numreg": 22,
+      "desreg": "DETALLE DE VENTAS",
+      "nommen": "invrep",
+      "numfil": 5,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepdetventas",
+      "ordreg": 4
+    },
+    {
+      "numreg": 23,
+      "desreg": "DEVOLUCIONES DE VENTAS",
+      "nommen": "invrep",
+      "numfil": 6,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepdevventas",
+      "ordreg": 5
+    },
+    {
+      "numreg": 24,
+      "desreg": "CUADRE DIARIO",
+      "nommen": "invrep",
+      "numfil": 7,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepcuadre",
+      "ordreg": 6
+    },
+    {
+      "numreg": 25,
+      "desreg": "COMPRAS",
+      "nommen": "invrep",
+      "numfil": 9,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepcompras",
+      "ordreg": 7
+    },
+    {
+      "numreg": 26,
+      "desreg": "DETALLE DE COMPRAS",
+      "nommen": "invrep",
+      "numfil": 10,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepdetcompras",
+      "ordreg": 8
+    },
+    {
+      "numreg": 27,
+      "desreg": "DEVOLUCIONES DE COMPRAS",
+      "nommen": "invrep",
+      "numfil": 11,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepdevcompras",
+      "ordreg": 9
+    },
+    {
+      "numreg": 28,
+      "desreg": "ORDENES DE COMPRAS",
+      "nommen": "invrep",
+      "numfil": 12,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepordenes",
+      "ordreg": 10
+    },
+    {
+      "numreg": 29,
+      "desreg": "INVENTARIO A LA FECHA ",
+      "nommen": "invrep",
+      "numfil": 14,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepordenes",
+      "ordreg": 11
+    },
+    {
+      "numreg": 30,
+      "desreg": "AJUSTES DE INVENTARIO",
+      "nommen": "invrep",
+      "numfil": 16,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepajustes",
+      "ordreg": 13
+    },
+    {
+      "numreg": 31,
+      "desreg": "COTIZACIONES",
+      "nommen": "invrep",
+      "numfil": 17,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invrepcotizaciones",
+      "ordreg": 14
+    },
+    {
+      "numreg": 33,
+      "desreg": "PEDIDOS",
+      "nommen": "invrep",
+      "numfil": 18,
+      "tipreg": 3,
+      "modreg": 1,
+      "nompro": "invreppedidos",
+      "ordreg": 16
+    },
+    {
+      "numreg": 39,
+      "desreg": "CLIENTES",
+      "nommen": "cxcarc",
+      "numfil": 1,
+      "tipreg": 1,
+      "modreg": 2,
+      "nompro": "cxcmanclientes",
+      "ordreg": 1
+    },
+    {
+      "numreg": 40,
+      "desreg": "CONDICIONES",
+      "nommen": "cxcarc",
+      "numfil": 3,
+      "tipreg": 1,
+      "modreg": 2,
+      "nompro": "cxcmancondiciones",
+      "ordreg": 2
+    },
+    {
+      "numreg": 41,
+      "desreg": "CONCEPTOS",
+      "nommen": "cxcarc",
+      "numfil": 4,
+      "tipreg": 1,
+      "modreg": 2,
+      "nompro": "cxcmanconceptos",
+      "ordreg": 3
+    },
+    {
+      "numreg": 42,
+      "desreg": "TIPOS DE CLIENTES",
+      "nommen": "cxcarc",
+      "numfil": 5,
+      "tipreg": 1,
+      "modreg": 2,
+      "nompro": "cxcmantipos",
+      "ordreg": 4
+    },
+    {
+      "numreg": 43,
+      "desreg": "CIUDADES",
+      "nommen": "cxcarc",
+      "numfil": 7,
+      "tipreg": 1,
+      "modreg": 2,
+      "nompro": "cxcmanciudades",
+      "ordreg": 5
+    },
+    {
+      "numreg": 44,
+      "desreg": "RUTAS",
+      "nommen": "cxcarc",
+      "numfil": 8,
+      "tipreg": 1,
+      "modreg": 2,
+      "nompro": "cxcmanrutas",
+      "ordreg": 6
+    },
+    {
+      "numreg": 59,
+      "desreg": "REGISTROS DE FACTURAS",
+      "nommen": "cxccon",
+      "numfil": 1,
+      "tipreg": 4,
+      "modreg": 2,
+      "nompro": "cxcconregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 60,
+      "desreg": "RECIBOS DE INGRESOS",
+      "nommen": "cxccon",
+      "numfil": 2,
+      "tipreg": 4,
+      "modreg": 2,
+      "nompro": "cxcconcobros",
+      "ordreg": 2
+    },
+    {
+      "numreg": 61,
+      "desreg": "NOTAS DE DEBITOS/CREDITOS",
+      "nommen": "cxccon",
+      "numfil": 3,
+      "tipreg": 4,
+      "modreg": 2,
+      "nompro": "cxccondebcre",
+      "ordreg": 3
+    },
+    {
+      "numreg": 62,
+      "desreg": "OTROS INGRESOS",
+      "nommen": "cxccon",
+      "numfil": 4,
+      "tipreg": 4,
+      "modreg": 2,
+      "nompro": "cxcconingresos",
+      "ordreg": 4
+    },
+    {
+      "numreg": 63,
+      "desreg": "CHEQUES DEVUELTOS",
+      "nommen": "cxccon",
+      "numfil": 6,
+      "tipreg": 4,
+      "modreg": 2,
+      "nompro": "cxcconchequedevuelto",
+      "ordreg": 5
+    },
+    {
+      "numreg": 109,
+      "desreg": "CHEQUES FUTUROS",
+      "nommen": "cxccon",
+      "numfil": 7,
+      "tipreg": 4,
+      "modreg": 2,
+      "nompro": "cxcconchesfuturos",
+      "ordreg": 6
+    },
+    {
+      "numreg": 110,
+      "desreg": "COBROS POR ADELANTADO",
+      "nommen": "cxccon",
+      "numfil": 8,
+      "tipreg": 4,
+      "modreg": 2,
+      "nompro": "cxcconchequedevuelto",
+      "ordreg": 7
+    },
+    {
+      "numreg": 118,
+      "desreg": "MOVIMIENTOS POR FACTURAS",
+      "nommen": "cxccon",
+      "numfil": 10,
+      "tipreg": 4,
+      "modreg": 2,
+      "nompro": "cxcconmovimientofacturas",
+      "ordreg": 8
+    },
+    {
+      "numreg": 45,
+      "desreg": "REGISTROS DE FACTURAS",
+      "nommen": "cxcpro",
+      "numfil": 1,
+      "tipreg": 2,
+      "modreg": 2,
+      "nompro": "cxcproregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 46,
+      "desreg": "RECIBOS DE INGRESOS",
+      "nommen": "cxcpro",
+      "numfil": 2,
+      "tipreg": 2,
+      "modreg": 2,
+      "nompro": "cxcprocobros",
+      "ordreg": 2
+    },
+    {
+      "numreg": 47,
+      "desreg": "NOTA DE DEBITO/CREDITO",
+      "nommen": "cxcpro",
+      "numfil": 3,
+      "tipreg": 2,
+      "modreg": 2,
+      "nompro": "cxcprodebcre",
+      "ordreg": 3
+    },
+    {
+      "numreg": 48,
+      "desreg": "OTROS INGRESOS",
+      "nommen": "cxcpro",
+      "numfil": 5,
+      "tipreg": 2,
+      "modreg": 2,
+      "nompro": "cxcproingresos",
+      "ordreg": 4
+    },
+    {
+      "numreg": 49,
+      "desreg": "CHEQUES DEVUELTOS",
+      "nommen": "cxcpro",
+      "numfil": 6,
+      "tipreg": 2,
+      "modreg": 2,
+      "nompro": "cxcprochequedevuelto",
+      "ordreg": 5
+    },
+    {
+      "numreg": 104,
+      "desreg": "CHEQUES FUTUROS",
+      "nommen": "cxcpro",
+      "numfil": 7,
+      "tipreg": 2,
+      "modreg": 2,
+      "nompro": "cxcprochequesfuturos",
+      "ordreg": 6
+    },
+    {
+      "numreg": 106,
+      "desreg": "COBROS POR ADELANTADO",
+      "nommen": "cxcpro",
+      "numfil": 8,
+      "tipreg": 2,
+      "modreg": 2,
+      "nompro": "cxcprocobrosadelantado",
+      "ordreg": 7
+    },
+    {
+      "numreg": 50,
+      "desreg": "CLIENTES",
+      "nommen": "cxcrep",
+      "numfil": 1,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepclientes",
+      "ordreg": 1
+    },
+    {
+      "numreg": 51,
+      "desreg": "REGISTROS DE FACTURAS",
+      "nommen": "cxcrep",
+      "numfil": 2,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepregistros",
+      "ordreg": 2
+    },
+    {
+      "numreg": 52,
+      "desreg": "FACTURAS PENDIENTES",
+      "nommen": "cxcrep",
+      "numfil": 3,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepctascobrar",
+      "ordreg": 3
+    },
+    {
+      "numreg": 53,
+      "desreg": "RECIBOS DE INGRESOS",
+      "nommen": "cxcrep",
+      "numfil": 4,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepregistros",
+      "ordreg": 4
+    },
+    {
+      "numreg": 54,
+      "desreg": "NOTAS DE DEBITO/CREDITO",
+      "nommen": "cxcrep",
+      "numfil": 5,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepdebcre",
+      "ordreg": 5
+    },
+    {
+      "numreg": 55,
+      "desreg": "ESTADO DE CUENTAS",
+      "nommen": "cxcrep",
+      "numfil": 7,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepestado",
+      "ordreg": 6
+    },
+    {
+      "numreg": 56,
+      "desreg": "BALANCE A UNA FECHA ",
+      "nommen": "cxcrep",
+      "numfil": 8,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepbalancefecha",
+      "ordreg": 7
+    },
+    {
+      "numreg": 57,
+      "desreg": "OTROS INGRESOS",
+      "nommen": "cxcrep",
+      "numfil": 10,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepotrosingresos",
+      "ordreg": 8
+    },
+    {
+      "numreg": 107,
+      "desreg": "CHEQUES FUTUROS",
+      "nommen": "cxcrep",
+      "numfil": 11,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepchequesfuturos",
+      "ordreg": 9
+    },
+    {
+      "numreg": 108,
+      "desreg": "COBROS POR ADELANTADO",
+      "nommen": "cxcrep",
+      "numfil": 12,
+      "tipreg": 3,
+      "modreg": 2,
+      "nompro": "cxcrepchequesfuturos",
+      "ordreg": 10
+    },
+    {
+      "numreg": 64,
+      "desreg": "SUPLIDORES",
+      "nommen": "cxparc",
+      "numfil": 1,
+      "tipreg": 1,
+      "modreg": 3,
+      "nompro": "cxpmansuplidores",
+      "ordreg": 1
+    },
+    {
+      "numreg": 65,
+      "desreg": "TIPOS DE SUPLIDORES",
+      "nommen": "cxparc",
+      "numfil": 3,
+      "tipreg": 1,
+      "modreg": 3,
+      "nompro": "cxpmantipos",
+      "ordreg": 2
+    },
+    {
+      "numreg": 66,
+      "desreg": "TIPOS DE GASTOS",
+      "nommen": "cxparc",
+      "numfil": 4,
+      "tipreg": 1,
+      "modreg": 3,
+      "nompro": "cxpmangastos",
+      "ordreg": 3
+    },
+    {
+      "numreg": 67,
+      "desreg": "CONCEPTOS",
+      "nommen": "cxparc",
+      "numfil": 6,
+      "tipreg": 1,
+      "modreg": 3,
+      "nompro": "cxpamanconceptos",
+      "ordreg": 4
+    },
+    {
+      "numreg": 79,
+      "desreg": "REGISTROS DE FACTURAS",
+      "nommen": "cxpcon",
+      "numfil": 1,
+      "tipreg": 4,
+      "modreg": 3,
+      "nompro": "cxpconregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 80,
+      "desreg": "PAGOS DE FACTURAS",
+      "nommen": "cxpcon",
+      "numfil": 2,
+      "tipreg": 4,
+      "modreg": 3,
+      "nompro": "cxpconpagos",
+      "ordreg": 2
+    },
+    {
+      "numreg": 81,
+      "desreg": "NOTAS DE DEBITOS/CREDITOS",
+      "nommen": "cxpcon",
+      "numfil": 3,
+      "tipreg": 4,
+      "modreg": 3,
+      "nompro": "cxpcondebcre",
+      "ordreg": 3
+    },
+    {
+      "numreg": 82,
+      "desreg": "RECIBOS DE EGRESOS",
+      "nommen": "cxpcon",
+      "numfil": 4,
+      "tipreg": 4,
+      "modreg": 3,
+      "nompro": "cxpcondebcre",
+      "ordreg": 4
+    },
+    {
+      "numreg": 68,
+      "desreg": "REGISTROS DE FACTURAS",
+      "nommen": "cxppro",
+      "numfil": 1,
+      "tipreg": 2,
+      "modreg": 3,
+      "nompro": "cxpproregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 69,
+      "desreg": "PAGOS DE FACTURAS",
+      "nommen": "cxppro",
+      "numfil": 2,
+      "tipreg": 2,
+      "modreg": 3,
+      "nompro": "cxppropagos",
+      "ordreg": 2
+    },
+    {
+      "numreg": 70,
+      "desreg": "NOTA DE DEBITO/CREDITO",
+      "nommen": "cxppro",
+      "numfil": 3,
+      "tipreg": 2,
+      "modreg": 3,
+      "nompro": "cxpprodebcre",
+      "ordreg": 3
+    },
+    {
+      "numreg": 71,
+      "desreg": "RECIBOS DE EGRESOS",
+      "nommen": "cxppro",
+      "numfil": 4,
+      "tipreg": 2,
+      "modreg": 3,
+      "nompro": "cxpproegresos",
+      "ordreg": 4
+    },
+    {
+      "numreg": 72,
+      "desreg": "GASTOS MENORES (CAJA CHICA)",
+      "nommen": "cxppro",
+      "numfil": 6,
+      "tipreg": 2,
+      "modreg": 3,
+      "nompro": "cxpproMENORES",
+      "ordreg": 5
+    },
+    {
+      "numreg": 119,
+      "desreg": "SUPLIDORES",
+      "nommen": "cxprep",
+      "numfil": 1,
+      "tipreg": 3,
+      "modreg": 3,
+      "nompro": "cxprepsuplidores",
+      "ordreg": 1
+    },
+    {
+      "numreg": 73,
+      "desreg": "REGISTROS DE FACTURAS",
+      "nommen": "cxprep",
+      "numfil": 2,
+      "tipreg": 3,
+      "modreg": 3,
+      "nompro": "cxprepregistros",
+      "ordreg": 2
+    },
+    {
+      "numreg": 74,
+      "desreg": "FACTURAS PENDIENTES",
+      "nommen": "cxprep",
+      "numfil": 3,
+      "tipreg": 3,
+      "modreg": 3,
+      "nompro": "cxprepctaspagar",
+      "ordreg": 3
+    },
+    {
+      "numreg": 75,
+      "desreg": "PAGOS DE FACTURAS",
+      "nommen": "cxprep",
+      "numfil": 4,
+      "tipreg": 3,
+      "modreg": 3,
+      "nompro": "cxpreppagos",
+      "ordreg": 4
+    },
+    {
+      "numreg": 76,
+      "desreg": "NOTAS DE DEBITO/CREDITO",
+      "nommen": "cxprep",
+      "numfil": 5,
+      "tipreg": 3,
+      "modreg": 3,
+      "nompro": "cxprepdebcre",
+      "ordreg": 5
+    },
+    {
+      "numreg": 400,
+      "desreg": "CUENTAS BANCARIAS",
+      "nommen": "banarc",
+      "numfil": 1,
+      "tipreg": 1,
+      "modreg": 4,
+      "nompro": "banmancuentas",
+      "ordreg": 1
+    },
+    {
+      "numreg": 401,
+      "desreg": "TIPOS DE MOVIMIENTOS",
+      "nommen": "banarc",
+      "numfil": 3,
+      "tipreg": 1,
+      "modreg": 4,
+      "nompro": "banmantipos",
+      "ordreg": 2
+    },
+    {
+      "numreg": 403,
+      "desreg": "TIPOS DE TARJETAS DE CREDITO",
+      "nommen": "banarc",
+      "numfil": 4,
+      "tipreg": 1,
+      "modreg": 4,
+      "nompro": "banmanbancos",
+      "ordreg": 3
+    },
+    {
+      "numreg": 402,
+      "desreg": "BANCOS",
+      "nommen": "banarc",
+      "numfil": 5,
+      "tipreg": 1,
+      "modreg": 4,
+      "nompro": "banmanbancos",
+      "ordreg": 4
+    },
+    {
+      "numreg": 475,
+      "desreg": "MOVIMIENTOS BANCARIOS",
+      "nommen": "bancon",
+      "numfil": 1,
+      "tipreg": 4,
+      "modreg": 4,
+      "nompro": "banconregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 476,
+      "desreg": "SOLICITUD DE CHEQUES",
+      "nommen": "bancon",
+      "numfil": 3,
+      "tipreg": 4,
+      "modreg": 4,
+      "nompro": "banconsolicitud",
+      "ordreg": 2
+    },
+    {
+      "numreg": 477,
+      "desreg": "CHEQUES",
+      "nommen": "bancon",
+      "numfil": 4,
+      "tipreg": 4,
+      "modreg": 4,
+      "nompro": "banconcheques",
+      "ordreg": 3
+    },
+    {
+      "numreg": 478,
+      "desreg": "CONCILIACION BANCARIA",
+      "nommen": "bancon",
+      "numfil": 6,
+      "tipreg": 4,
+      "modreg": 4,
+      "nompro": "banconconciliacion",
+      "ordreg": 4
+    },
+    {
+      "numreg": 425,
+      "desreg": "MOVIMIENTOS BANCARIOS",
+      "nommen": "banpro",
+      "numfil": 1,
+      "tipreg": 2,
+      "modreg": 4,
+      "nompro": "banproregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 426,
+      "desreg": "SOLICITUD DE CHEQUES",
+      "nommen": "banpro",
+      "numfil": 3,
+      "tipreg": 2,
+      "modreg": 4,
+      "nompro": "banprosolicitud",
+      "ordreg": 2
+    },
+    {
+      "numreg": 427,
+      "desreg": "CHEQUES",
+      "nommen": "banpro",
+      "numfil": 4,
+      "tipreg": 2,
+      "modreg": 4,
+      "nompro": "banprocheques",
+      "ordreg": 3
+    },
+    {
+      "numreg": 428,
+      "desreg": "CONCILIACION BANCARIA",
+      "nommen": "banpro",
+      "numfil": 6,
+      "tipreg": 2,
+      "modreg": 4,
+      "nompro": "banproconciliacion",
+      "ordreg": 4
+    },
+    {
+      "numreg": 429,
+      "desreg": "MOVIMIENTOS BANCARIOS",
+      "nommen": "banrep",
+      "numfil": 1,
+      "tipreg": 3,
+      "modreg": 4,
+      "nompro": "banrepregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 451,
+      "desreg": "SOLICITUD DE CHEQUES",
+      "nommen": "banrep",
+      "numfil": 2,
+      "tipreg": 3,
+      "modreg": 4,
+      "nompro": "banrepsolicitud",
+      "ordreg": 2
+    },
+    {
+      "numreg": 452,
+      "desreg": "CHEQUES",
+      "nommen": "banrep",
+      "numfil": 3,
+      "tipreg": 3,
+      "modreg": 4,
+      "nompro": "banrepcheques",
+      "ordreg": 3
+    },
+    {
+      "numreg": 500,
+      "desreg": "EMPLEADOS",
+      "nommen": "nomarc",
+      "numfil": 1,
+      "tipreg": 1,
+      "modreg": 5,
+      "nompro": "nommanempleados",
+      "ordreg": 1
+    },
+    {
+      "numreg": 501,
+      "desreg": "DEPARTAMENTOS",
+      "nommen": "nomarc",
+      "numfil": 3,
+      "tipreg": 1,
+      "modreg": 5,
+      "nompro": "nommandepartamentos",
+      "ordreg": 2
+    },
+    {
+      "numreg": 502,
+      "desreg": "HORARIOS",
+      "nommen": "nomarc",
+      "numfil": 4,
+      "tipreg": 1,
+      "modreg": 5,
+      "nompro": "nommanhorarios",
+      "ordreg": 3
+    },
+    {
+      "numreg": 503,
+      "desreg": "TIPOS DE PRESTAMOS",
+      "nommen": "nomarc",
+      "numfil": 6,
+      "tipreg": 1,
+      "modreg": 5,
+      "nompro": "",
+      "ordreg": 4
+    },
+    {
+      "numreg": 504,
+      "desreg": "TIPOS DE NOMINA",
+      "nommen": "nomarc",
+      "numfil": 7,
+      "tipreg": 1,
+      "modreg": 5,
+      "nompro": "nommantipos",
+      "ordreg": 5
+    },
+    {
+      "numreg": 505,
+      "desreg": "INGRESOS / DEDUCCIONES",
+      "nommen": "nomarc",
+      "numfil": 8,
+      "tipreg": 1,
+      "modreg": 5,
+      "nompro": "nommandebcre",
+      "ordreg": 6
+    },
+    {
+      "numreg": 575,
+      "desreg": "Ingresos / Egresos",
+      "nommen": "nomcon",
+      "numfil": 1,
+      "tipreg": 4,
+      "modreg": 5,
+      "nompro": "nomconregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 576,
+      "desreg": "PRESTAMOS ",
+      "nommen": "nomcon",
+      "numfil": 2,
+      "tipreg": 4,
+      "modreg": 5,
+      "nompro": "nomconPRESTAMOS",
+      "ordreg": 2
+    },
+    {
+      "numreg": 525,
+      "desreg": "CREAR NOMINA",
+      "nommen": "nompro",
+      "numfil": 1,
+      "tipreg": 2,
+      "modreg": 5,
+      "nompro": "nompronomina",
+      "ordreg": 1
+    },
+    {
+      "numreg": 526,
+      "desreg": "REGISTRO DE PRESTAMOS",
+      "nommen": "nompro",
+      "numfil": 3,
+      "tipreg": 2,
+      "modreg": 5,
+      "nompro": "nomprodebcre",
+      "ordreg": 2
+    },
+    {
+      "numreg": 527,
+      "desreg": "INGRESOS / DEDUCCIONES",
+      "nommen": "nompro",
+      "numfil": 4,
+      "tipreg": 2,
+      "modreg": 5,
+      "nompro": "nomprodebcre",
+      "ordreg": 3
+    },
+    {
+      "numreg": 528,
+      "desreg": "CIERE DE NOMINA",
+      "nommen": "nompro",
+      "numfil": 6,
+      "tipreg": 2,
+      "modreg": 5,
+      "nompro": "nomprocierre",
+      "ordreg": 4
+    },
+    {
+      "numreg": 529,
+      "desreg": "TABLA DE RETENCION",
+      "nommen": "nompro",
+      "numfil": 7,
+      "tipreg": 2,
+      "modreg": 5,
+      "nompro": "nomproISR",
+      "ordreg": 5
+    },
+    {
+      "numreg": 550,
+      "desreg": "EMPLEADOS",
+      "nommen": "nomrep",
+      "numfil": 1,
+      "tipreg": 3,
+      "modreg": 5,
+      "nompro": "nomrepempleados",
+      "ordreg": 1
+    },
+    {
+      "numreg": 551,
+      "desreg": "NOMINA",
+      "nommen": "nomrep",
+      "numfil": 2,
+      "tipreg": 3,
+      "modreg": 5,
+      "nompro": "nomrepnomina",
+      "ordreg": 2
+    },
+    {
+      "numreg": 600,
+      "desreg": "Catálogo de cuentas",
+      "nommen": "conarc",
+      "numfil": 1,
+      "tipreg": 1,
+      "modreg": 6,
+      "nompro": "conarccatalogo",
+      "ordreg": 1
+    },
+    {
+      "numreg": 601,
+      "desreg": "Tipos de Transacción",
+      "nommen": "conarc",
+      "numfil": 3,
+      "tipreg": 1,
+      "modreg": 6,
+      "nompro": "conarctipos",
+      "ordreg": 2
+    },
+    {
+      "numreg": 602,
+      "desreg": "Períodos contables",
+      "nommen": "conarc",
+      "numfil": 4,
+      "tipreg": 1,
+      "modreg": 6,
+      "nompro": "CONMANPERIODOS",
+      "ordreg": 3
+    },
+    {
+      "numreg": 676,
+      "desreg": "Entrada de Diario",
+      "nommen": "concon",
+      "numfil": 1,
+      "tipreg": 4,
+      "modreg": 6,
+      "nompro": "conconregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 626,
+      "desreg": "Entrada de Diario",
+      "nommen": "conpro",
+      "numfil": 1,
+      "tipreg": 2,
+      "modreg": 6,
+      "nompro": "conproregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 629,
+      "desreg": "Cierre de mes",
+      "nommen": "conpro",
+      "numfil": 3,
+      "tipreg": 2,
+      "modreg": 6,
+      "nompro": "conprocierremes",
+      "ordreg": 2
+    },
+    {
+      "numreg": 630,
+      "desreg": "Ascientos de Cierre",
+      "nommen": "conpro",
+      "numfil": 4,
+      "tipreg": 2,
+      "modreg": 6,
+      "nompro": "conprocierre",
+      "ordreg": 3
+    },
+    {
+      "numreg": 631,
+      "desreg": "Cierre Fin de ano",
+      "nommen": "conpro",
+      "numfil": 5,
+      "tipreg": 2,
+      "modreg": 6,
+      "nompro": "conprocierre",
+      "ordreg": 4
+    },
+    {
+      "numreg": 632,
+      "desreg": "Posteo Balance Inicial",
+      "nommen": "conpro",
+      "numfil": 7,
+      "tipreg": 2,
+      "modreg": 6,
+      "nompro": "conprocierre",
+      "ordreg": 5
+    },
+    {
+      "numreg": 633,
+      "desreg": "Pase a contobilidad",
+      "nommen": "conpro",
+      "numfil": 9,
+      "tipreg": 2,
+      "modreg": 6,
+      "nompro": "conpropase",
+      "ordreg": 6
+    },
+    {
+      "numreg": 651,
+      "desreg": "Catálogo de cuentas",
+      "nommen": "conrep",
+      "numfil": 1,
+      "tipreg": 3,
+      "modreg": 6,
+      "nompro": "conrepcatalogo",
+      "ordreg": 1
+    },
+    {
+      "numreg": 652,
+      "desreg": "Balanza de comprobación",
+      "nommen": "conrep",
+      "numfil": 3,
+      "tipreg": 3,
+      "modreg": 6,
+      "nompro": "conrepcatalogo",
+      "ordreg": 2
+    },
+    {
+      "numreg": 653,
+      "desreg": "Mayor General",
+      "nommen": "conrep",
+      "numfil": 4,
+      "tipreg": 3,
+      "modreg": 6,
+      "nompro": "conrepmayor",
+      "ordreg": 3
+    },
+    {
+      "numreg": 654,
+      "desreg": "Diario General",
+      "nommen": "conrep",
+      "numfil": 5,
+      "tipreg": 3,
+      "modreg": 6,
+      "nompro": "conrepdiario",
+      "ordreg": 4
+    },
+    {
+      "numreg": 655,
+      "desreg": "Actividad de cuentas",
+      "nommen": "conrep",
+      "numfil": 7,
+      "tipreg": 3,
+      "modreg": 6,
+      "nompro": "conrepactividad",
+      "ordreg": 5
+    },
+    {
+      "numreg": 700,
+      "desreg": "EMPRESA",
+      "nommen": "MenUti",
+      "numfil": 1,
+      "tipreg": 1,
+      "modreg": 7,
+      "nompro": "conconregistros",
+      "ordreg": 1
+    },
+    {
+      "numreg": 701,
+      "desreg": "CONFIGURAR IMPRESORAS",
+      "nommen": "MenUti",
+      "numfil": 3,
+      "tipreg": 1,
+      "modreg": 7,
+      "nompro": "conconregistros",
+      "ordreg": 2
+    },
+    {
+      "numreg": 702,
+      "desreg": "AGENDA TELEFONICA",
+      "nommen": "MenUti",
+      "numfil": 4,
+      "tipreg": 1,
+      "modreg": 7,
+      "nompro": "conconregistros",
+      "ordreg": 2
+    },
+    {
+      "numreg": 703,
+      "desreg": "BACKUP",
+      "nommen": "MenUti",
+      "numfil": 5,
+      "tipreg": 1,
+      "modreg": 7,
+      "nompro": "conconregistros",
+      "ordreg": 3
+    },
+    {
+      "numreg": 704,
+      "desreg": "CAMBIO DE PRECIO",
+      "nommen": "MenUti",
+      "numfil": 6,
+      "tipreg": 1,
+      "modreg": 7,
+      "nompro": "conconregistros",
+      "ordreg": 4
+    },
+    {
+      "numreg": 705,
+      "desreg": "FECHA Y TASA",
+      "nommen": "MenUti",
+      "numfil": 7,
+      "tipreg": 1,
+      "modreg": 7,
+      "nompro": "conconregistros",
+      "ordreg": 5
+    },
+    {
+      "numreg": 707,
+      "desreg": "REGISTRO DE TASA DE ITBIS",
+      "nommen": "MenUti",
+      "numfil": 11,
+      "tipreg": 1,
+      "modreg": 7,
+      "nompro": "invmanitbis",
+      "ordreg": 8
+    },
+    {
+      "numreg": 708,
+      "desreg": "ACERCA DE  ",
+      "nommen": "MenUti",
+      "numfil": 11,
+      "tipreg": 1,
+      "modreg": 7,
+      "nompro": "conconregistros",
+      "ordreg": 8
+    },
+    {
+      "numreg": 800,
+      "desreg": "SECUENCIA NCF ",
+      "nommen": "ncfarc",
+      "numfil": 1,
+      "tipreg": 1,
+      "modreg": 8,
+      "nompro": "INVMANNCF",
+      "ordreg": 1
+    },
+    {
+      "numreg": 875,
+      "desreg": "606 ",
+      "nommen": "ncfcon",
+      "numfil": 1,
+      "tipreg": 4,
+      "modreg": 8,
+      "nompro": "cxpconrnc",
+      "ordreg": 1
+    },
+    {
+      "numreg": 876,
+      "desreg": "607 ",
+      "nommen": "ncfcon",
+      "numfil": 2,
+      "tipreg": 4,
+      "modreg": 8,
+      "nompro": "NCFCON607",
+      "ordreg": 2
+    },
+    {
+      "numreg": 877,
+      "desreg": "608 ",
+      "nommen": "ncfcon",
+      "numfil": 3,
+      "tipreg": 4,
+      "modreg": 8,
+      "nompro": "ncfcon608",
+      "ordreg": 3
+    },
+    {
+      "numreg": 825,
+      "desreg": "606 ",
+      "nommen": "ncfpro",
+      "numfil": 1,
+      "tipreg": 2,
+      "modreg": 8,
+      "nompro": "NCFPRO606",
+      "ordreg": 1
+    },
+    {
+      "numreg": 826,
+      "desreg": "607 ",
+      "nommen": "ncfpro",
+      "numfil": 2,
+      "tipreg": 2,
+      "modreg": 8,
+      "nompro": "NCFPRO607",
+      "ordreg": 2
+    },
+    {
+      "numreg": 827,
+      "desreg": "608 ",
+      "nommen": "ncfpro",
+      "numfil": 3,
+      "tipreg": 2,
+      "modreg": 8,
+      "nompro": "NCFPRO608",
+      "ordreg": 3
+    },
+    {
+      "numreg": 850,
+      "desreg": "606 ",
+      "nommen": "ncfrep",
+      "numfil": 1,
+      "tipreg": 3,
+      "modreg": 8,
+      "nompro": "NCFrep606",
+      "ordreg": 1
+    },
+    {
+      "numreg": 851,
+      "desreg": "Notas de Créditos [04] ",
+      "nommen": "ncfrep",
+      "numfil": 2,
+      "tipreg": 3,
+      "modreg": 8,
+      "nompro": "NCFrepnotacreditos",
+      "ordreg": 2
+    },
+    {
+      "numreg": 852,
+      "desreg": "607",
+      "nommen": "ncfrep",
+      "numfil": 3,
+      "tipreg": 3,
+      "modreg": 8,
+      "nompro": "NCFPRO607",
+      "ordreg": 3
+    },
+    {
+      "numreg": 853,
+      "desreg": "608",
+      "nommen": "ncfrep",
+      "numfil": 4,
+      "tipreg": 3,
+      "modreg": 8,
+      "nompro": "ncfrep608",
+      "ordreg": 4
+    }
+  ]
+}

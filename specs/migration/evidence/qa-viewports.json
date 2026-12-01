@@ -1,0 +1,98 @@
+[
+  {
+    "viewport": "768x1024x1,touch",
+    "module": "pedido",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/pedido\",\"viewport\":[768,1024],\"touch\":1,\"documentWidth\":768,\"mainClient\":753,\"mainScroll\":753,\"fieldset\":688.7999877929688,\"heading\":\"Pedido\",\"form\":true,\"submit\":true,\"nav\":[\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\"],\"apiOrigins\":[\"http://127.0.0.1:5199\"]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "viewport": "768x1024x1,touch",
+    "module": "cotizacion",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/cotizacion\",\"viewport\":[768,1024],\"touch\":1,\"documentWidth\":768,\"mainClient\":753,\"mainScroll\":753,\"fieldset\":688.7999877929688,\"heading\":\"Cotización\",\"form\":true,\"submit\":true,\"nav\":[\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\"],\"apiOrigins\":[\"http://127.0.0.1:5199\"]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "viewport": "1024x768x1,touch",
+    "module": "pedido",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/pedido\",\"viewport\":[1024,768],\"touch\":1,\"documentWidth\":1024,\"mainClient\":756,\"mainScroll\":756,\"fieldset\":676,\"heading\":\"Pedido\",\"form\":true,\"submit\":true,\"nav\":[\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\"],\"apiOrigins\":[\"http://127.0.0.1:5199\"]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "viewport": "1024x768x1,touch",
+    "module": "cotizacion",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/cotizacion\",\"viewport\":[1024,768],\"touch\":1,\"documentWidth\":1024,\"mainClient\":756,\"mainScroll\":756,\"fieldset\":676,\"heading\":\"Cotización\",\"form\":true,\"submit\":true,\"nav\":[\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\"],\"apiOrigins\":[\"http://127.0.0.1:5199\"]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "viewport": "1280x800x1,touch",
+    "module": "pedido",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/pedido\",\"viewport\":[1280,800],\"touch\":1,\"documentWidth\":1280,\"mainClient\":1012,\"mainScroll\":1012,\"fieldset\":932,\"heading\":\"Pedido\",\"form\":true,\"submit\":true,\"nav\":[\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\"],\"apiOrigins\":[\"http://127.0.0.1:5199\"]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "viewport": "1280x800x1,touch",
+    "module": "cotizacion",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/cotizacion\",\"viewport\":[1280,800],\"touch\":1,\"documentWidth\":1280,\"mainClient\":1012,\"mainScroll\":1012,\"fieldset\":932,\"heading\":\"Cotización\",\"form\":true,\"submit\":true,\"nav\":[\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\"],\"apiOrigins\":[\"http://127.0.0.1:5199\"]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "viewport": "1440x900x1",
+    "module": "pedido",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/pedido\",\"viewport\":[1440,900],\"touch\":10,\"documentWidth\":1440,\"mainClient\":1349,\"mainScroll\":1349,\"fieldset\":1268.800048828125,\"heading\":\"Pedido\",\"form\":true,\"submit\":true,\"nav\":[\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\"],\"apiOrigins\":[\"http://127.0.0.1:5199\"]}\n```"
+        }
+      ]
+    }
+  },
+  {
+    "viewport": "1440x900x1",
+    "module": "cotizacion",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/cotizacion\",\"viewport\":[1440,900],\"touch\":10,\"documentWidth\":1440,\"mainClient\":1349,\"mainScroll\":1349,\"fieldset\":1268.800048828125,\"heading\":\"Cotización\",\"form\":true,\"submit\":true,\"nav\":[\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\",\"/inventario/cotizacion\",\"/inventario/pedido\"],\"apiOrigins\":[\"http://127.0.0.1:5199\"]}\n```"
+        }
+      ]
+    }
+  }
+]

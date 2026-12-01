@@ -1,0 +1,33 @@
+{
+  "tool": "PyMuPDF render/metadata/text; browser-generated synthetic PDFs",
+  "reports": [
+    {
+      "kind": "catalog",
+      "pdf": "specs\\migration\\evidence\\qa-accounting-read-catalog.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "width": 792.0,
+          "height": 612.0,
+          "png": "specs\\migration\\evidence\\qa-accounting-read-catalog-pdf-page-1.png",
+          "textCharacters": 258
+        }
+      ],
+      "navigationHidden": true
+    },
+    {
+      "kind": "journal",
+      "pdf": "specs\\migration\\evidence\\qa-accounting-read-journal.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "width": 612.0,
+          "height": 792.0,
+          "png": "specs\\migration\\evidence\\qa-accounting-read-journal-pdf-page-1.png",
+          "textCharacters": 1604
+        }
+      ],
+      "navigationHidden": true
+    }
+  ]
+}

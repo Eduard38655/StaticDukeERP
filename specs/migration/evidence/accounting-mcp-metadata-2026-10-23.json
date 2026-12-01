@@ -1,0 +1,1597 @@
+{
+  "source": "MCP aliases currently L; not equivalent to requested SERVER1 instance",
+  "checkedUtc": "2026-10-23T13:10:23.164Z",
+  "tables": {
+    "condbfcatalogo": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "codcue",
+          "tipo": "char",
+          "longitudMaximaBytes": 25,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "descue",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 140,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "tipcue",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "cuecon",
+          "tipo": "char",
+          "longitudMaximaBytes": 25,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "natcue",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 6,
+          "nombre": "grucue",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 7,
+          "nombre": "feccue",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 8,
+          "nombre": "nulo",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 9,
+          "nombre": "nivcue",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 10,
+          "nombre": "debini",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 11,
+          "nombre": "creini",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "condbftipos": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "codtip",
+          "tipo": "char",
+          "longitudMaximaBytes": 2,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "destip",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 140,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "nulo",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "ultsec",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 6,
+          "nombre": "ver",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 7,
+          "nombre": "numord",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "condbfperiodos": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "numper",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "Ordper",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "desper",
+          "tipo": "char",
+          "longitudMaximaBytes": 15,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "fecini",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "fecfin",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 6,
+          "nombre": "estper",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "condbfregistros": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "numreg",
+          "tipo": "char",
+          "longitudMaximaBytes": 10,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "fecreg",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "refreg",
+          "tipo": "char",
+          "longitudMaximaBytes": 15,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "codtip",
+          "tipo": "char",
+          "longitudMaximaBytes": 2,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "totdeb",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 6,
+          "nombre": "totcre",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 7,
+          "nombre": "conreg",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 140,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 8,
+          "nombre": "nulo",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 9,
+          "nombre": "feccan",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 10,
+          "nombre": "notcan",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 140,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 11,
+          "nombre": "usucan",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 12,
+          "nombre": "codusu",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 13,
+          "nombre": "estreg",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 14,
+          "nombre": "ncfreg",
+          "tipo": "char",
+          "longitudMaximaBytes": 19,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 15,
+          "nombre": "conreg2",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 200,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 16,
+          "nombre": "conreg3",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 200,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 17,
+          "nombre": "notpag",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 200,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 18,
+          "nombre": "fecha_registro",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "condbfdetregistros": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "numreg",
+          "tipo": "char",
+          "longitudMaximaBytes": 10,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "codcue",
+          "tipo": "char",
+          "longitudMaximaBytes": 25,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "mondeb",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "moncre",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "orden",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 6,
+          "nombre": "idregistro",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": true,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "condbfcierre_fiscal": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "Idcierre",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": true,
+          "esClavePrimaria": true
+        },
+        {
+          "orden": 2,
+          "nombre": "idperiodo",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "idusuario",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "codtra",
+          "tipo": "varchar",
+          "longitudMaximaBytes": 10,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "Fechainicio",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 6,
+          "nombre": "Fechafin",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 7,
+          "nombre": "Totaldebitos",
+          "tipo": "decimal",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 8,
+          "nombre": "Totalcreditos",
+          "tipo": "decimal",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 9,
+          "nombre": "Saldofinal",
+          "tipo": "decimal",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 10,
+          "nombre": "Cuenta_cierre",
+          "tipo": "varchar",
+          "longitudMaximaBytes": 50,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 11,
+          "nombre": "Fecha_registro",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 12,
+          "nombre": "Observaciones",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 1000,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 13,
+          "nombre": "nulo",
+          "tipo": "tinyint",
+          "longitudMaximaBytes": 1,
+          "precision": 3,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 14,
+          "nombre": "feccan",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 15,
+          "nombre": "usucan",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 16,
+          "nombre": "notcan",
+          "tipo": "varchar",
+          "longitudMaximaBytes": 200,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "condbfestados": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "numero",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "fecha",
+          "tipo": "datetime",
+          "longitudMaximaBytes": 8,
+          "precision": 23,
+          "escala": 3,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "titulo1",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 400,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "titulo2",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 400,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "titulo3",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 400,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "condbfdetestados": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "numero",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "orden",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "tipo",
+          "tipo": "nchar",
+          "longitudMaximaBytes": 40,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "codcue",
+          "tipo": "varchar",
+          "longitudMaximaBytes": 200,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "descue",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 400,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 6,
+          "nombre": "negrita",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 7,
+          "nombre": "subrayado",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 8,
+          "nombre": "imprimir",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 9,
+          "nombre": "valor",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 100,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "condbfresultados": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "codcue",
+          "tipo": "char",
+          "longitudMaximaBytes": 25,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "totdeb1",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "totcre1",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "totdeb2",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "totcre2",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 6,
+          "nombre": "totdeb3",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 7,
+          "nombre": "totcre3",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 8,
+          "nombre": "totdeb4",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 9,
+          "nombre": "totcre4",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 10,
+          "nombre": "totdeb5",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 11,
+          "nombre": "totcre5",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 12,
+          "nombre": "totdeb6",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 13,
+          "nombre": "totcre6",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 14,
+          "nombre": "totdeb7",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 15,
+          "nombre": "totcre7",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 16,
+          "nombre": "totdeb8",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 17,
+          "nombre": "totcre8",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 18,
+          "nombre": "totdeb9",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 19,
+          "nombre": "totcre9",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 20,
+          "nombre": "totdeb10",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 21,
+          "nombre": "totcre10",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 22,
+          "nombre": "totdeb11",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 23,
+          "nombre": "totcre11",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 24,
+          "nombre": "totdeb12",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 25,
+          "nombre": "totcre12",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 26,
+          "nombre": "totdeb13",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 27,
+          "nombre": "totcre13",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 28,
+          "nombre": "totdeb14",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 29,
+          "nombre": "totcre14",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 30,
+          "nombre": "totdeb15",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 31,
+          "nombre": "totcre15",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 32,
+          "nombre": "totdeb16",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 33,
+          "nombre": "totcre16",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 34,
+          "nombre": "totdeb17",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 35,
+          "nombre": "totcre17",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 36,
+          "nombre": "totdeb18",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 37,
+          "nombre": "totcre18",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 38,
+          "nombre": "totdeb19",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 39,
+          "nombre": "totcre19",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 40,
+          "nombre": "totdeb20",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 41,
+          "nombre": "totcre20",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 42,
+          "nombre": "totdeb21",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 43,
+          "nombre": "totcre21",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 44,
+          "nombre": "totdeb22",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 45,
+          "nombre": "totcre22",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 46,
+          "nombre": "totdeb23",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 47,
+          "nombre": "totcre23",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 48,
+          "nombre": "totdeb24",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 49,
+          "nombre": "totcre24",
+          "tipo": "numeric",
+          "longitudMaximaBytes": 9,
+          "precision": 18,
+          "escala": 2,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "invdbfcuentas": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "numero",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 2,
+          "nombre": "descri",
+          "tipo": "nvarchar",
+          "longitudMaximaBytes": 200,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "codcue",
+          "tipo": "char",
+          "longitudMaximaBytes": 25,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "sucursal",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "moneda",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": true,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    },
+    "invdbfconfiguracioncuentas": {
+      "result": [
+        {
+          "orden": 1,
+          "nombre": "codtip",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": true
+        },
+        {
+          "orden": 2,
+          "nombre": "destip",
+          "tipo": "varchar",
+          "longitudMaximaBytes": 150,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 3,
+          "nombre": "cueinv",
+          "tipo": "char",
+          "longitudMaximaBytes": 25,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 4,
+          "nombre": "cuecos",
+          "tipo": "char",
+          "longitudMaximaBytes": 25,
+          "precision": 0,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        },
+        {
+          "orden": 5,
+          "nombre": "nulo",
+          "tipo": "int",
+          "longitudMaximaBytes": 4,
+          "precision": 10,
+          "escala": 0,
+          "permiteNulos": false,
+          "esIdentidad": false,
+          "esClavePrimaria": false
+        }
+      ]
+    }
+  },
+  "views": {
+    "view_con_detalle_registros": {
+      "esquema": "dbo",
+      "nombre": "view_con_detalle_registros",
+      "tipo": "V ",
+      "descripcionTipo": "VIEW",
+      "estaCifrado": false,
+      "parametros": [],
+      "dependencias": [],
+      "motivoDefinicionNoDisponible": "No se pudo leer la definición: el login carece del permiso VIEW DEFINITION sobre el objeto. Conceda VIEW DEFINITION al login para ver la definición y sus dependencias."
+    },
+    "view_con_detalle_registros2": {
+      "esquema": "dbo",
+      "nombre": "view_con_detalle_registros2",
+      "tipo": "V ",
+      "descripcionTipo": "VIEW",
+      "estaCifrado": false,
+      "parametros": [],
+      "dependencias": [],
+      "motivoDefinicionNoDisponible": "No se pudo leer la definición: el login carece del permiso VIEW DEFINITION sobre el objeto. Conceda VIEW DEFINITION al login para ver la definición y sus dependencias."
+    },
+    "View_Con_Diario": {
+      "esquema": "dbo",
+      "nombre": "View_Con_Diario",
+      "tipo": "V ",
+      "descripcionTipo": "VIEW",
+      "estaCifrado": false,
+      "parametros": [],
+      "dependencias": [],
+      "motivoDefinicionNoDisponible": "No se pudo leer la definición: el login carece del permiso VIEW DEFINITION sobre el objeto. Conceda VIEW DEFINITION al login para ver la definición y sus dependencias."
+    },
+    "view_con_registros": {
+      "esquema": "dbo",
+      "nombre": "view_con_registros",
+      "tipo": "V ",
+      "descripcionTipo": "VIEW",
+      "estaCifrado": false,
+      "parametros": [],
+      "dependencias": [],
+      "motivoDefinicionNoDisponible": "No se pudo leer la definición: el login carece del permiso VIEW DEFINITION sobre el objeto. Conceda VIEW DEFINITION al login para ver la definición y sus dependencias."
+    }
+  },
+  "procedureProbe": {
+    "content": [
+      {
+        "type": "text",
+        "text": "An error occurred invoking 'describir_procedimiento'."
+      }
+    ],
+    "isError": true
+  }
+}

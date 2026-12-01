@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "url": "http://apiduke.com/scalar/v1",
+      "status": 200,
+      "contentType": "text/html",
+      "location": null
+    },
+    {
+      "url": "http://apiduke.com/openapi/v1.json",
+      "status": 200,
+      "contentType": "application/json;charset=utf-8",
+      "location": null,
+      "jsonKeys": [
+        "openapi",
+        "info",
+        "servers",
+        "paths",
+        "components",
+        "tags"
+      ],
+      "servers": [
+        {
+          "url": "http://apiduke.com/"
+        }
+      ],
+      "csrfPathPresent": true
+    },
+    {
+      "url": "http://apiduke.com/api/users/csrf",
+      "status": 500,
+      "contentType": "application/problem+json",
+      "location": null,
+      "jsonKeys": [
+        "type",
+        "title",
+        "status",
+        "traceId"
+      ],
+      "title": "An error occurred while processing your request.",
+      "traceId": "40000023-0003-fa00-b63f-84710c7967bb"
+    },
+    {
+      "url": "http://apiduke.com/api/users/session",
+      "status": 401,
+      "contentType": "application/problem+json",
+      "location": null,
+      "jsonKeys": [
+        "type",
+        "title",
+        "status",
+        "detail",
+        "code",
+        "traceId"
+      ],
+      "title": "SessionRequired",
+      "traceId": "40000070-0003-fe00-b63f-84710c7967bb",
+      "code": "SessionRequired"
+    },
+    {
+      "url": "https://apiduke.com/scalar/v1",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    {
+      "url": "https://apiduke.com/openapi/v1.json",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    {
+      "url": "https://apiduke.com/api/users/csrf",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    {
+      "url": "https://apiduke.com/api/users/session",
+      "error": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    }
+  ],
+  "liveBaseMatchesSource": true,
+  "liveSecurity": null,
+  "liveEnv": {
+    "ASPNETCORE_ENVIRONMENT": "Production",
+    "OpenApi__AllowAnonymous": "true"
+  },
+  "noDatabaseOperations": true,
+  "noLoginRequests": true,
+  "additionalAnonymousRouteChecks": [
+    {
+      "method": "GET",
+      "path": "/api/system/info",
+      "status": 401,
+      "contentType": "application/problem+json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/whereHouse",
+      "status": 401,
+      "contentType": "application/problem+json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventario/obtener-items",
+      "status": 401,
+      "contentType": "application/problem+json"
+    },
+    {
+      "method": "GET",
+      "path": "/health/live",
+      "status": 401,
+      "contentType": "application/problem+json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/users/token",
+      "status": 401,
+      "contentType": null
+    }
+  ]
+}

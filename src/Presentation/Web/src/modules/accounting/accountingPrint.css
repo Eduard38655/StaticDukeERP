@@ -1,0 +1,37 @@
+@media print {
+  html:has(.accounting-report-page),
+  body:has(.accounting-report-page),
+  body:has(.accounting-report-page) #root,
+  .app-shell:has(.accounting-report-page),
+  .app-content:has(.accounting-report-page),
+  main:has(.accounting-report-page) {
+    background: #fff !important;
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .app-shell:has(.accounting-report-page), .app-content:has(.accounting-report-page) { display: block; }
+  .accounting-report-page { max-width: none; color: #111; }
+  .accounting-print-document { border: 0; border-radius: 0; padding: 0; background: #fff; color: #111; font-size: 11px; line-height: 1.35; }
+  .accounting-print-document > header { margin-bottom: 10px; padding-bottom: 8px; }
+  .accounting-print-document > header h2 { margin-top: 3px; font-size: 18px; line-height: 1.25; }
+  .accounting-print-document > header p { margin-top: 3px; font-size: 10px; line-height: 1.3; }
+  .accounting-print-entry { margin-block: 0 10px !important; padding-bottom: 10px; }
+  .accounting-print-entry > header { font-size: 11px; line-height: 1.3; }
+  .accounting-print-entry > header > * { margin-block: 2px 0; }
+  .accounting-print-entry > ul { margin-block: 6px; padding: 6px 8px 6px 24px; font-size: 10px; line-height: 1.3; }
+  .accounting-print-entry > ul > li { margin-block: 0 2px; }
+  .accounting-print-entry > .overflow-x-auto { margin-top: 6px; }
+  .accounting-print-document .overflow-x-auto { overflow: visible; }
+  .accounting-print-document table { width: 100%; min-width: 0 !important; font-size: 10px; }
+  .accounting-print-document th, .accounting-print-document td { padding: 3px 5px; white-space: normal; overflow-wrap: anywhere; }
+  .accounting-print-document table p, .accounting-print-document table span { font-size: 10px; line-height: 1.25; }
+  .accounting-print-document thead { display: table-header-group; }
+  .accounting-print-document tr { break-inside: avoid; }
+  .accounting-print-document > footer { margin-top: 10px; padding-top: 8px; font-size: 11px; }
+  .accounting-print-document > footer > h3 { font-size: 11px; }
+  .accounting-print-document > footer > p { margin-top: 3px; font-size: 10px; line-height: 1.3; }
+  .accounting-print-document > footer > dl { margin-top: 6px; font-size: 12px; }
+  .accounting-print-document footer, .accounting-print-entry > header { break-inside: avoid; }
+  .accounting-print-entry > header { break-after: avoid; }
+}

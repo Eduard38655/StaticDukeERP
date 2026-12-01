@@ -1,0 +1,39 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Node / React
+node_modules/
+dist/
+.vite/
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!/src/Presentation/Web/.env.production
+appsettings.*.Local.json
+/src/Presentation/Api/DukeERP.Api/appsettings.Production.json
+secrets.json
+sql/usuarios/produccion/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini

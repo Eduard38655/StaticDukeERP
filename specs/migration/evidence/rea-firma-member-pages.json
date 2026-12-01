@@ -1,0 +1,1088 @@
+[
+  {
+    "evidence_id": "ev_2e506317a33f6a292a197ea9cc5862252ce05b0e6591a1eeeee02b32bac12805",
+    "subject": {
+      "name": "xFirmaRd.dll",
+      "digest": {
+        "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+      },
+      "local_path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+      "format": "pe",
+      "architecture": "x86"
+    },
+    "provider": {
+      "id": "rea-analysis-view",
+      "name": "REA analysis view projection",
+      "version": "1"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis-view",
+    "operation": "inspect_analysis_view",
+    "parameters": {
+      "parent_evidence_id": "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+      "view": {
+        "kind": "managed-members",
+        "collection": "types",
+        "offset": 0,
+        "limit": 10
+      }
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "kind": "managed-members",
+      "view": {
+        "kind": "managed-members",
+        "collection": "types",
+        "offset": 0,
+        "limit": 10
+      },
+      "page": {
+        "collection": "types",
+        "rows": [
+          {
+            "token": "0x02000001",
+            "row_offset": 1614,
+            "namespace": "",
+            "name": "<Module>",
+            "full_name": "<Module>",
+            "flags": 0,
+            "extends_token": null,
+            "field_list": {
+              "first_row": null,
+              "last_row": null,
+              "count": 0
+            },
+            "method_list": {
+              "first_row": null,
+              "last_row": null,
+              "count": 0
+            }
+          },
+          {
+            "token": "0x02000002",
+            "row_offset": 1628,
+            "namespace": "xFirmaRd",
+            "name": "XFirma",
+            "full_name": "xFirmaRd.XFirma",
+            "flags": 1048577,
+            "extends_token": "0x01000013",
+            "field_list": {
+              "first_row": null,
+              "last_row": null,
+              "count": 0
+            },
+            "method_list": {
+              "first_row": 1,
+              "last_row": 3,
+              "count": 3
+            }
+          }
+        ]
+      },
+      "parent_evidence_id": "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+      "parent_operation": "inspect_managed_members",
+      "parent_digest": "e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+      "view_digest": "c9e51a3d6eb6994ff8ca3978194e3508717fe60d1eb390b9f88d9596d4668937",
+      "artifact": {
+        "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+        "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+      },
+      "coverage": {
+        "status": "page",
+        "examined": 2,
+        "total": 2,
+        "next_offset": null,
+        "exhausted": true
+      },
+      "limitations": [
+        "CIL instruction anchors are decoded from file-backed method bodies only; no target assembly is loaded or executed.",
+        "Exported types are reported from ExportedType rows as declared; forwarded types are not resolved in their implementing assemblies.",
+        "Member signatures decode ECMA-335 primitive, class, valuetype, generic instantiation, generic variable, pointer, byref, single-dimension and general array, function pointer, custom modifier, and typed reference forms; class and valuetype operands keep their encoded TypeDefOrRefOrSpec values, and unsupported forms such as vararg sentinels retain raw signature hashes.",
+        "Metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+        "User strings are the #US literals loaded by ldstr in the inspected method bodies, with their own coverage; instruction anchors and normalized CIL digests keep their build-local tokens."
+      ],
+      "unknowns": [
+        "Collection counts and pages cover producer-returned rows; member completeness remains the original coverage, not an absence claim about unreturned rows.",
+        "Metadata tokens are build-local coordinates bound to the recorded artifact SHA-256 and module MVID; this view does not load or execute the assembly."
+      ],
+      "identity_scope": {
+        "token_identity": "build-local",
+        "requires_artifact_sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1",
+        "requires_mvid": "c59fb9f4-0a7f-4f3e-8847-9438784ce920"
+      },
+      "selection": null,
+      "source_metadata_status": "complete",
+      "source_coverage": {
+        "state": "complete",
+        "issues": []
+      }
+    },
+    "confidence": "derived",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "CIL instruction anchors are decoded from file-backed method bodies only; no target assembly is loaded or executed.",
+      "Exported types are reported from ExportedType rows as declared; forwarded types are not resolved in their implementing assemblies.",
+      "Member signatures decode ECMA-335 primitive, class, valuetype, generic instantiation, generic variable, pointer, byref, single-dimension and general array, function pointer, custom modifier, and typed reference forms; class and valuetype operands keep their encoded TypeDefOrRefOrSpec values, and unsupported forms such as vararg sentinels retain raw signature hashes.",
+      "Metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+      "User strings are the #US literals loaded by ldstr in the inspected method bodies, with their own coverage; instruction anchors and normalized CIL digests keep their build-local tokens."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "artifact-path",
+        "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll"
+      }
+    ],
+    "evidence_links": [
+      "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43"
+    ]
+  },
+  {
+    "evidence_id": "ev_4ff99f5bb10fbd1ab5299bc036faf2e0528ac9b921d50eb5bba35b2fa4b44a75",
+    "subject": {
+      "name": "xFirmaRd.dll",
+      "digest": {
+        "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+      },
+      "local_path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+      "format": "pe",
+      "architecture": "x86"
+    },
+    "provider": {
+      "id": "rea-analysis-view",
+      "name": "REA analysis view projection",
+      "version": "1"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis-view",
+    "operation": "inspect_analysis_view",
+    "parameters": {
+      "parent_evidence_id": "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+      "view": {
+        "kind": "managed-members",
+        "collection": "methods",
+        "offset": 0,
+        "limit": 10
+      }
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "kind": "managed-members",
+      "view": {
+        "kind": "managed-members",
+        "collection": "methods",
+        "offset": 0,
+        "limit": 10
+      },
+      "page": {
+        "collection": "methods",
+        "rows": [
+          {
+            "token": "0x06000001",
+            "row_offset": 1642,
+            "declaring_type_token": "0x02000002",
+            "declaring_type": "xFirmaRd.XFirma",
+            "name": "FirmarXml",
+            "rva": 8272,
+            "impl_flags": 0,
+            "flags": 134,
+            "signature": {
+              "raw_length": 7,
+              "raw_sha256": "6f34045d37412b7d4ad95661dd07df93b2c760d064d58c17619998f014848a7c",
+              "kind": "method",
+              "parse_status": "decoded",
+              "calling_convention": "default has-this",
+              "generic_parameter_count": null,
+              "parameter_count": 4,
+              "return_type": "string",
+              "parameter_types": [
+                "string",
+                "string",
+                "string",
+                "bool"
+              ],
+              "field_type": null,
+              "issue": null
+            },
+            "body": {
+              "status": "present",
+              "header_format": "fat",
+              "rva": 8272,
+              "file_offset": 592,
+              "max_stack": 5,
+              "init_locals": true,
+              "local_var_sig_token": "0x11000001",
+              "il_size": 305,
+              "il_sha256": "40e78c89571052feeb5e7bf538959ee7dbeb80d6484639c407b7bb4db7ddbfcc",
+              "normalized_il_sha256": "5adfd01046bb7df7f5718361268b0f8ebc48f474e485df0f9bcee6cf45704f13",
+              "instruction_count": 132,
+              "decoded_instruction_count": 132,
+              "truncated_instructions": 0,
+              "opcode_counts": {
+                "ldarg.1": 5,
+                "call": 10,
+                "brtrue.s": 2,
+                "ldstr": 9,
+                "stloc.0": 4,
+                "ldloc.0": 3,
+                "stloc.s": 6,
+                "leave": 2,
+                "ldarg.2": 2,
+                "newobj": 1,
+                "stloc.2": 1,
+                "ldloc.2": 5,
+                "callvirt": 11,
+                "ldarg.s": 2,
+                "brfalse.s": 2,
+                "ldloc.s": 5,
+                "ldloca.s": 1,
+                "pop": 2,
+                "ldarg.0": 1,
+                "ldarg.3": 1,
+                "ldc.i4.1": 7,
+                "newarr": 4,
+                "dup": 5,
+                "ldc.i4.0": 6,
+                "ldc.i4.s": 4,
+                "stelem.i2": 4,
+                "stloc.3": 1,
+                "ldloc.3": 4,
+                "ldlen": 3,
+                "conv.i4": 3,
+                "sub": 3,
+                "ldelem.ref": 5,
+                "stloc.1": 2,
+                "br.s": 1,
+                "ldloc.1": 1,
+                "leave.s": 2,
+                "ret": 2
+              },
+              "anchors": [
+                {
+                  "il_offset": 1,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a000011"
+                },
+                {
+                  "il_offset": 6,
+                  "opcode": "brtrue.s",
+                  "operand_kind": "branch",
+                  "operand": "22"
+                },
+                {
+                  "il_offset": 8,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x70000001"
+                },
+                {
+                  "il_offset": 15,
+                  "opcode": "stloc.s",
+                  "operand_kind": "variable",
+                  "operand": "5"
+                },
+                {
+                  "il_offset": 17,
+                  "opcode": "leave",
+                  "operand_kind": "branch",
+                  "operand": "302"
+                },
+                {
+                  "il_offset": 23,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a000011"
+                },
+                {
+                  "il_offset": 28,
+                  "opcode": "brtrue.s",
+                  "operand_kind": "branch",
+                  "operand": "44"
+                },
+                {
+                  "il_offset": 30,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x70000035"
+                },
+                {
+                  "il_offset": 37,
+                  "opcode": "stloc.s",
+                  "operand_kind": "variable",
+                  "operand": "5"
+                },
+                {
+                  "il_offset": 39,
+                  "opcode": "leave",
+                  "operand_kind": "branch",
+                  "operand": "302"
+                },
+                {
+                  "il_offset": 44,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a000012"
+                },
+                {
+                  "il_offset": 52,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000013"
+                },
+                {
+                  "il_offset": 57,
+                  "opcode": "ldarg.s",
+                  "operand_kind": "variable",
+                  "operand": "4"
+                },
+                {
+                  "il_offset": 59,
+                  "opcode": "brfalse.s",
+                  "operand_kind": "branch",
+                  "operand": "114"
+                },
+                {
+                  "il_offset": 62,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x7000007f"
+                },
+                {
+                  "il_offset": 67,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000014"
+                },
+                {
+                  "il_offset": 72,
+                  "opcode": "stloc.s",
+                  "operand_kind": "variable",
+                  "operand": "6"
+                },
+                {
+                  "il_offset": 74,
+                  "opcode": "ldloc.s",
+                  "operand_kind": "variable",
+                  "operand": "6"
+                },
+                {
+                  "il_offset": 76,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a000015"
+                },
+                {
+                  "il_offset": 81,
+                  "opcode": "stloc.s",
+                  "operand_kind": "variable",
+                  "operand": "7"
+                },
+                {
+                  "il_offset": 83,
+                  "opcode": "ldloca.s",
+                  "operand_kind": "variable",
+                  "operand": "7"
+                },
+                {
+                  "il_offset": 85,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x7000009d"
+                },
+                {
+                  "il_offset": 90,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a000016"
+                },
+                {
+                  "il_offset": 95,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000017"
+                },
+                {
+                  "il_offset": 101,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000018"
+                },
+                {
+                  "il_offset": 106,
+                  "opcode": "ldloc.s",
+                  "operand_kind": "variable",
+                  "operand": "6"
+                },
+                {
+                  "il_offset": 108,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000019"
+                },
+                {
+                  "il_offset": 118,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x06000002"
+                },
+                {
+                  "il_offset": 125,
+                  "opcode": "newarr",
+                  "operand_kind": "type",
+                  "operand": "0x0100001e"
+                },
+                {
+                  "il_offset": 132,
+                  "opcode": "ldc.i4.s",
+                  "operand_kind": "constant",
+                  "operand": "92"
+                },
+                {
+                  "il_offset": 135,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001a"
+                },
+                {
+                  "il_offset": 141,
+                  "opcode": "ldarg.s",
+                  "operand_kind": "variable",
+                  "operand": "4"
+                },
+                {
+                  "il_offset": 143,
+                  "opcode": "brfalse.s",
+                  "operand_kind": "branch",
+                  "operand": "183"
+                },
+                {
+                  "il_offset": 153,
+                  "opcode": "newarr",
+                  "operand_kind": "type",
+                  "operand": "0x0100001e"
+                },
+                {
+                  "il_offset": 160,
+                  "opcode": "ldc.i4.s",
+                  "operand_kind": "constant",
+                  "operand": "46"
+                },
+                {
+                  "il_offset": 163,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001a"
+                },
+                {
+                  "il_offset": 170,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x700000c5"
+                },
+                {
+                  "il_offset": 175,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001b"
+                },
+                {
+                  "il_offset": 181,
+                  "opcode": "br.s",
+                  "operand_kind": "branch",
+                  "operand": "219"
+                },
+                {
+                  "il_offset": 191,
+                  "opcode": "newarr",
+                  "operand_kind": "type",
+                  "operand": "0x0100001e"
+                },
+                {
+                  "il_offset": 198,
+                  "opcode": "ldc.i4.s",
+                  "operand_kind": "constant",
+                  "operand": "46"
+                },
+                {
+                  "il_offset": 201,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001a"
+                },
+                {
+                  "il_offset": 208,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x700000c5"
+                },
+                {
+                  "il_offset": 213,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001b"
+                },
+                {
+                  "il_offset": 220,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001c"
+                },
+                {
+                  "il_offset": 225,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x700000cf"
+                },
+                {
+                  "il_offset": 231,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001d"
+                },
+                {
+                  "il_offset": 236,
+                  "opcode": "stloc.s",
+                  "operand_kind": "variable",
+                  "operand": "4"
+                },
+                {
+                  "il_offset": 239,
+                  "opcode": "ldloc.s",
+                  "operand_kind": "variable",
+                  "operand": "4"
+                },
+                {
+                  "il_offset": 241,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001e"
+                },
+                {
+                  "il_offset": 246,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x700000d3"
+                },
+                {
+                  "il_offset": 252,
+                  "opcode": "leave.s",
+                  "operand_kind": "branch",
+                  "operand": "300"
+                },
+                {
+                  "il_offset": 254,
+                  "opcode": "stloc.s",
+                  "operand_kind": "variable",
+                  "operand": "8"
+                },
+                {
+                  "il_offset": 258,
+                  "opcode": "newarr",
+                  "operand_kind": "type",
+                  "operand": "0x0100001e"
+                },
+                {
+                  "il_offset": 265,
+                  "opcode": "ldc.i4.s",
+                  "operand_kind": "constant",
+                  "operand": "92"
+                },
+                {
+                  "il_offset": 268,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001a"
+                },
+                {
+                  "il_offset": 280,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x700000d9"
+                },
+                {
+                  "il_offset": 285,
+                  "opcode": "ldloc.s",
+                  "operand_kind": "variable",
+                  "operand": "8"
+                },
+                {
+                  "il_offset": 287,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001f"
+                },
+                {
+                  "il_offset": 292,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a00001b"
+                },
+                {
+                  "il_offset": 298,
+                  "opcode": "leave.s",
+                  "operand_kind": "branch",
+                  "operand": "300"
+                },
+                {
+                  "il_offset": 302,
+                  "opcode": "ldloc.s",
+                  "operand_kind": "variable",
+                  "operand": "5"
+                }
+              ],
+              "exception_regions": [
+                {
+                  "flags": 0,
+                  "try_offset": 0,
+                  "try_length": 254,
+                  "handler_offset": 254,
+                  "handler_length": 46,
+                  "class_token": "0x01000017",
+                  "filter_offset": null
+                }
+              ],
+              "issue": null
+            }
+          },
+          {
+            "token": "0x06000002",
+            "row_offset": 1656,
+            "declaring_type_token": "0x02000002",
+            "declaring_type": "xFirmaRd.XFirma",
+            "name": "Firma",
+            "rva": 8608,
+            "impl_flags": 0,
+            "flags": 129,
+            "signature": {
+              "raw_length": 7,
+              "raw_sha256": "05db9b37a5928e1533cd1d2f8598e58624ffe3bd1bd1b924c956f5caea152cc9",
+              "kind": "method",
+              "parse_status": "decoded",
+              "calling_convention": "default has-this",
+              "generic_parameter_count": null,
+              "parameter_count": 3,
+              "return_type": "void",
+              "parameter_types": [
+                "class:81",
+                "string",
+                "string"
+              ],
+              "field_type": null,
+              "issue": null
+            },
+            "body": {
+              "status": "present",
+              "header_format": "fat",
+              "rva": 8608,
+              "file_offset": 928,
+              "max_stack": 4,
+              "init_locals": true,
+              "local_var_sig_token": "0x11000002",
+              "il_size": 209,
+              "il_sha256": "1e34bbdb48e009846b88061ffe6c0e9efe8d2953574825188f0f05ee9e60782b",
+              "normalized_il_sha256": "8ee9e61b95bc831bf3578ba5aef34eeca7fdf096c572aee72aadde9a57173549",
+              "instruction_count": 73,
+              "decoded_instruction_count": 73,
+              "truncated_instructions": 0,
+              "opcode_counts": {
+                "ldarg.2": 2,
+                "call": 1,
+                "brtrue.s": 1,
+                "ldstr": 4,
+                "newobj": 9,
+                "throw": 2,
+                "ldarg.3": 1,
+                "ldc.i4.4": 1,
+                "stloc.0": 1,
+                "ldloc.0": 2,
+                "callvirt": 18,
+                "ldc.i4.1": 2,
+                "stloc.1": 1,
+                "ldc.i4.s": 1,
+                "dup": 6,
+                "ldc.i4.0": 1,
+                "stloc.2": 1,
+                "ldloc.2": 2,
+                "ldloc.1": 1,
+                "ldarg.1": 3,
+                "stloc.3": 1,
+                "ldloc.3": 4,
+                "stloc.s": 2,
+                "ldloc.s": 3,
+                "pop": 1,
+                "leave.s": 1,
+                "ret": 1
+              },
+              "anchors": [
+                {
+                  "il_offset": 1,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a000011"
+                },
+                {
+                  "il_offset": 6,
+                  "opcode": "brtrue.s",
+                  "operand_kind": "branch",
+                  "operand": "19"
+                },
+                {
+                  "il_offset": 8,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x70000133"
+                },
+                {
+                  "il_offset": 13,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a000020"
+                },
+                {
+                  "il_offset": 22,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a000021"
+                },
+                {
+                  "il_offset": 29,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000022"
+                },
+                {
+                  "il_offset": 35,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000023"
+                },
+                {
+                  "il_offset": 41,
+                  "opcode": "ldc.i4.s",
+                  "operand_kind": "constant",
+                  "operand": "24"
+                },
+                {
+                  "il_offset": 43,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a000024"
+                },
+                {
+                  "il_offset": 48,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a000025"
+                },
+                {
+                  "il_offset": 55,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000026"
+                },
+                {
+                  "il_offset": 63,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000027"
+                },
+                {
+                  "il_offset": 69,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a000028"
+                },
+                {
+                  "il_offset": 76,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000029"
+                },
+                {
+                  "il_offset": 82,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00002a"
+                },
+                {
+                  "il_offset": 87,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x7000017b"
+                },
+                {
+                  "il_offset": 92,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00002b"
+                },
+                {
+                  "il_offset": 97,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a00002c"
+                },
+                {
+                  "il_offset": 104,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a00002d"
+                },
+                {
+                  "il_offset": 109,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00002e"
+                },
+                {
+                  "il_offset": 115,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x700001df"
+                },
+                {
+                  "il_offset": 120,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a00002f"
+                },
+                {
+                  "il_offset": 126,
+                  "opcode": "ldstr",
+                  "operand_kind": "string",
+                  "operand": "0x7000022f"
+                },
+                {
+                  "il_offset": 131,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000030"
+                },
+                {
+                  "il_offset": 138,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000031"
+                },
+                {
+                  "il_offset": 143,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a000032"
+                },
+                {
+                  "il_offset": 148,
+                  "opcode": "stloc.s",
+                  "operand_kind": "variable",
+                  "operand": "4"
+                },
+                {
+                  "il_offset": 150,
+                  "opcode": "ldloc.s",
+                  "operand_kind": "variable",
+                  "operand": "4"
+                },
+                {
+                  "il_offset": 153,
+                  "opcode": "newobj",
+                  "operand_kind": "method",
+                  "operand": "0x0a000033"
+                },
+                {
+                  "il_offset": 158,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000034"
+                },
+                {
+                  "il_offset": 164,
+                  "opcode": "ldloc.s",
+                  "operand_kind": "variable",
+                  "operand": "4"
+                },
+                {
+                  "il_offset": 166,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000035"
+                },
+                {
+                  "il_offset": 172,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000036"
+                },
+                {
+                  "il_offset": 177,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000037"
+                },
+                {
+                  "il_offset": 182,
+                  "opcode": "stloc.s",
+                  "operand_kind": "variable",
+                  "operand": "5"
+                },
+                {
+                  "il_offset": 185,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000018"
+                },
+                {
+                  "il_offset": 191,
+                  "opcode": "ldloc.s",
+                  "operand_kind": "variable",
+                  "operand": "5"
+                },
+                {
+                  "il_offset": 194,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000038"
+                },
+                {
+                  "il_offset": 199,
+                  "opcode": "callvirt",
+                  "operand_kind": "method",
+                  "operand": "0x0a000019"
+                },
+                {
+                  "il_offset": 205,
+                  "opcode": "leave.s",
+                  "operand_kind": "branch",
+                  "operand": "208"
+                }
+              ],
+              "exception_regions": [
+                {
+                  "flags": 0,
+                  "try_offset": 0,
+                  "try_length": 207,
+                  "handler_offset": 207,
+                  "handler_length": 1,
+                  "class_token": "0x01000017",
+                  "filter_offset": null
+                }
+              ],
+              "issue": null
+            }
+          },
+          {
+            "token": "0x06000003",
+            "row_offset": 1670,
+            "declaring_type_token": "0x02000002",
+            "declaring_type": "xFirmaRd.XFirma",
+            "name": ".ctor",
+            "rva": 8848,
+            "impl_flags": 0,
+            "flags": 6278,
+            "signature": {
+              "raw_length": 3,
+              "raw_sha256": "0c9373898d2dd1c85902837a9e979cb88484e2548a008ad2b2176cc7119d09df",
+              "kind": "method",
+              "parse_status": "decoded",
+              "calling_convention": "default has-this",
+              "generic_parameter_count": null,
+              "parameter_count": 0,
+              "return_type": "void",
+              "parameter_types": [],
+              "field_type": null,
+              "issue": null
+            },
+            "body": {
+              "status": "present",
+              "header_format": "tiny",
+              "rva": 8848,
+              "file_offset": 1168,
+              "max_stack": 8,
+              "init_locals": false,
+              "local_var_sig_token": null,
+              "il_size": 7,
+              "il_sha256": "2f013754485a4093ece6ca0e8ffefba3bba8108706c24c9ad22b73bab60a7f2e",
+              "normalized_il_sha256": "ca1ff4d5356c0c216d9c0bf11db416f5e8637d3bce5d6afa465ce335e0525aba",
+              "instruction_count": 3,
+              "decoded_instruction_count": 3,
+              "truncated_instructions": 0,
+              "opcode_counts": {
+                "ldarg.0": 1,
+                "call": 1,
+                "ret": 1
+              },
+              "anchors": [
+                {
+                  "il_offset": 1,
+                  "opcode": "call",
+                  "operand_kind": "method",
+                  "operand": "0x0a000039"
+                }
+              ],
+              "exception_regions": [],
+              "issue": null
+            }
+          }
+        ]
+      },
+      "parent_evidence_id": "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+      "parent_operation": "inspect_managed_members",
+      "parent_digest": "e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+      "view_digest": "45c8cee18c90c3b498a5d1a3e1507458fc620cff9be5a331e9be598ee6d8e49b",
+      "artifact": {
+        "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+        "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+      },
+      "coverage": {
+        "status": "page",
+        "examined": 3,
+        "total": 3,
+        "next_offset": null,
+        "exhausted": true
+      },
+      "limitations": [
+        "CIL instruction anchors are decoded from file-backed method bodies only; no target assembly is loaded or executed.",
+        "Exported types are reported from ExportedType rows as declared; forwarded types are not resolved in their implementing assemblies.",
+        "Member signatures decode ECMA-335 primitive, class, valuetype, generic instantiation, generic variable, pointer, byref, single-dimension and general array, function pointer, custom modifier, and typed reference forms; class and valuetype operands keep their encoded TypeDefOrRefOrSpec values, and unsupported forms such as vararg sentinels retain raw signature hashes.",
+        "Metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+        "User strings are the #US literals loaded by ldstr in the inspected method bodies, with their own coverage; instruction anchors and normalized CIL digests keep their build-local tokens."
+      ],
+      "unknowns": [
+        "Collection counts and pages cover producer-returned rows; member completeness remains the original coverage, not an absence claim about unreturned rows.",
+        "Metadata tokens are build-local coordinates bound to the recorded artifact SHA-256 and module MVID; this view does not load or execute the assembly."
+      ],
+      "identity_scope": {
+        "token_identity": "build-local",
+        "requires_artifact_sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1",
+        "requires_mvid": "c59fb9f4-0a7f-4f3e-8847-9438784ce920"
+      },
+      "selection": null,
+      "source_metadata_status": "complete",
+      "source_coverage": {
+        "state": "complete",
+        "issues": []
+      }
+    },
+    "confidence": "derived",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "CIL instruction anchors are decoded from file-backed method bodies only; no target assembly is loaded or executed.",
+      "Exported types are reported from ExportedType rows as declared; forwarded types are not resolved in their implementing assemblies.",
+      "Member signatures decode ECMA-335 primitive, class, valuetype, generic instantiation, generic variable, pointer, byref, single-dimension and general array, function pointer, custom modifier, and typed reference forms; class and valuetype operands keep their encoded TypeDefOrRefOrSpec values, and unsupported forms such as vararg sentinels retain raw signature hashes.",
+      "Metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+      "User strings are the #US literals loaded by ldstr in the inspected method bodies, with their own coverage; instruction anchors and normalized CIL digests keep their build-local tokens."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "artifact-path",
+        "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll"
+      }
+    ],
+    "evidence_links": [
+      "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43"
+    ]
+  }
+]

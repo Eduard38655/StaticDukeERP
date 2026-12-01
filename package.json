@@ -1,0 +1,26 @@
+{
+  "name": "duke-erp",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Scripts de desarrollo y validación de DukeERP",
+  "scripts": {
+    "restore": "npm run restore:dotnet && npm run restore:web",
+    "restore:dotnet": "dotnet restore DukeERP.slnx",
+    "restore:web": "npm --prefix src/Presentation/Web ci",
+    "build": "npm run build:dotnet && npm run build:web",
+    "build:dotnet": "dotnet build DukeERP.slnx --no-restore",
+    "test:dotnet": "dotnet test DukeERP.slnx --no-restore",
+    "build:web": "npm --prefix src/Presentation/Web run build",
+    "api:run": "dotnet run --project src/Presentation/Api/DukeERP.Api/DukeERP.Api.csproj --urls http://0.0.0.0:5030",
+    "web:run": "npm --prefix src/Presentation/Web run dev -- --host 0.0.0.0 --port 5173",
+    "test:web": "npm --prefix src/Presentation/Web run test",
+    "test": "npm run test:dotnet && npm run test:web",
+    "lint:web": "npm --prefix src/Presentation/Web run lint",
+    "dev": "npm --prefix src/Presentation/Mobile install && npm --prefix src/Presentation/Mobile start",
+    "mobile:start": "npm --prefix src/Presentation/Mobile start",
+    "mobile:typecheck": "npm --prefix src/Presentation/Mobile run typecheck"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^4.9.0"
+  }
+}

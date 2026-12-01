@@ -1,0 +1,22 @@
+# Incidencia API en intranet HTTP, 2026-10-17
+
+Objetivo: corregir el error 500 del token CSRF tras publicación y localizar por separado los 404 reportados. El propietario confirmó que el despliegue actual es una intranet HTTP. Aplica AGENTS: ninguna escritura SQL, login real, cancelación ni acción de negocio mutante. Las pruebas de sesión se realizan sólo con repositorios/fábricas en memoria. No hay cambios comerciales ni SQL; se reutiliza la investigación vigente y no corresponde ejecutar el legacy/REA o consultas MCP para cambiar una variable de transporte.
+
+## Evidencia y cobertura
+
+Confirmado mediante lecturas del código y solicitudes GET sin cookies: apiduke.com resuelve 127.0.0.1 en este equipo; IIS publicado en C:/inetpub/wwwroot/apiduke tiene configuración base idéntica al proyecto y entorno Production. `http://apiduke.com/scalar/v1` 200, `/openapi/v1.json` 200 con server http://apiduke.com/ y path `/api/users/csrf`; `/api/users/csrf` 500 con título genérico; `/api/users/session` 401 SessionRequired. HTTPS 443 rechaza conexión. [Evidencia saneada](evidence/production-routing-readonly-2026-10-17.json), sin tokens, cookies ni datos comerciales.
+
+Confirmado estático: RequireHttps predetermina true fuera de Development; esto establece CookieSecurePolicy.Always para sesión/antiforgery. GetCsrf llama GetAndStoreTokens, que requiere esquema HTTPS con esa política. Si no existe puerto HTTPS para redirección, una solicitud HTTP puede llegar al antiforgery y fallar con InvalidOperationException. El resultado observado coincide; la configuración de transporte es incoherente con la intranet HTTP confirmada. Sesión sin cookie responde 401, demostrando que esa ruta sí existe. La causa concreta de todos los 404 NO está confirmada: se solicitó URL/método/status/traceId sin secretos. No existe endpoint /token ni autenticación JWT en este contrato.
+
+Fuentes de implementación: [comprobación SSL de antiforgery](https://source.dot.net/Microsoft.AspNetCore.Antiforgery/Internal/DefaultAntiforgery.cs.html) y [resolución del puerto HTTPS](https://learn.microsoft.com/en-us/aspnet/core/security/enforcing-ssl?view=aspnetcore-10.0). No se expondrán detalles de excepción o credenciales en respuestas públicas para diagnosticar esta incidencia.
+
+## Especificación y traspaso
+
+- Backend: añadir únicamente `Security__RequireHttps=false` al web.config del API para este despliegue HTTP. No cambiar Program, cookies, antiforgery, permisos, rutas, errores ni SQL. Se conserva el valor predeterminado seguro en código para otros despliegues; HTTPS sigue marcando cookies Secure por SameAsRequest. En una instalación HTTPS, retirar el override o cambiarlo a true.
+- Frontend: no requiere cambios; conserva GET /api/users/csrf, cookie y header X-Duke-CSRF antes del login. No añadir /api al destino del proxy, que ya conserva el prefijo completo. Scalar no ejecuta los interceptores Axios de React.
+- QA: repetir las pruebas existentes ProductionSessionSupportsConfiguredTransportAndStillRequiresAntiforgery y ProductionHttpsRequirementRedirectsHttpRequests mediante suite completa con dobles. Verificar nuevo web.config en paquete publicado localmente, hash Development intacto, conexiones base sin cambios, exclusiones de JSON por entorno y test/build/lint. Registrar que login/persistencia real no se comprueban.
+- Coordinación: verificar producción mediante GET sin cookies tras actualizar exclusivamente la variable en el web.config del sitio local, después de validar el paquete; no copiar DLL/credenciales, cambiar IIS global ni iniciar sesión. La autorización de corregir el despliegue y confirmación HTTP permite este ajuste puntual reversible. Si los permisos impiden la modificación, entregar el paquete corregido e indicar claramente que el sitio aún no cambió.
+
+Aceptación: CSRF HTTP 200 con token no vacío y cookie, sin divulgar sus valores; session y endpoints protegidos 401 sin sesión; Scalar/OpenAPI 200; HTTPS/configuracióntrue conserva pruebas vigentes. El token no requiere SQL. No declarar corregidos los 404 sin su URL o reproducción. Si son rutas incorrectas, indicar contrato correcto; no añadir alias por inferencia.
+
+Resultado: [validación final](qa/production-http17.md). Source, paquete e IIS local tienen el override de intranet HTTP. Tras reciclar IIS, CSRF devuelve 200; endpoints protegidos 401 sin cookies y documentación200. Test/build/lint y publicación aprobados. Los404 continúan pendientes de método/URL. No hubo login real ni operaciones SQL.

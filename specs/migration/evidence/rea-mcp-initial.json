@@ -1,0 +1,4671 @@
+{
+  "date": "2026-10-16",
+  "scope": "Static REA and SQL metadata only; no database writes; MCP empty catalogs not proof of absence.",
+  "results": {
+    "rea-duke": {
+      "evidence_id": "ev_02339142578756d2c98b1565c3947d88f4bb90c0af1ec4bfbbe3f11a838bf7c0",
+      "subject": {
+        "name": "duke4.exe",
+        "digest": {
+          "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763"
+        },
+        "local_path": "C:\\Sistema_SPS\\duke4.exe",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "provider": {
+        "id": "rea-analysis-view",
+        "name": "REA analysis view projection",
+        "version": "1"
+      },
+      "analysis_profile": null,
+      "predicate_type": "rea.analysis-view",
+      "operation": "inspect_analysis_view",
+      "parameters": {
+        "parent_evidence_id": "ev_f6b2bbdc988cba911d34baf2faeb806365eae20b5ea53b656c49b12e2ef416df",
+        "view": {
+          "kind": "summary"
+        }
+      },
+      "raw_result": null,
+      "normalized_result": {
+        "kind": "summary",
+        "view": {
+          "kind": "summary"
+        },
+        "parent_evidence_id": "ev_f6b2bbdc988cba911d34baf2faeb806365eae20b5ea53b656c49b12e2ef416df",
+        "parent_operation": "inspect_managed_artifact",
+        "parent_digest": "f6b2bbdc988cba911d34baf2faeb806365eae20b5ea53b656c49b12e2ef416df",
+        "view_digest": "2b233688cbdd325de605e49d87fb08224a217a9215f6e5b2a0db3676f881f7d1",
+        "artifact": {
+          "path": "C:\\Sistema_SPS\\duke4.exe",
+          "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763"
+        },
+        "coverage": {
+          "status": "complete-within-view",
+          "examined": 0,
+          "total": 0,
+          "next_offset": null,
+          "exhausted": true
+        },
+        "limitations": [
+          "The PE has no CLI data directory; managed metadata and CIL are unavailable."
+        ],
+        "unknowns": [
+          "Collection counts and pages cover producer-returned rows; metadata completeness remains the original metadata status and coverage, not an absence claim about unreturned rows.",
+          "Metadata tokens are build-local coordinates bound to the recorded artifact SHA-256 and module MVID; this view does not load or execute the assembly.",
+          "The module MVID is unknown; tokens cannot establish a cross-observation module match."
+        ],
+        "summary": {
+          "artifact": {
+            "path": "C:\\Sistema_SPS\\duke4.exe",
+            "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763",
+            "byte_length": 42164068,
+            "format": "pe"
+          },
+          "pe": {
+            "machine": 332,
+            "machine_hex": "0x014c",
+            "architecture": "x86",
+            "optional_header": "pe32",
+            "section_count": 4,
+            "characteristics": 271,
+            "cli": null
+          },
+          "classification": {
+            "status": "not-managed",
+            "container": "pe",
+            "runtime_family": "unknown",
+            "implementation": "not-managed",
+            "managed_architecture": "unknown",
+            "evidence": [
+              {
+                "code": "cli-directory-absent",
+                "detail": "The PE has no CLI data directory; managed metadata and CIL are unavailable.",
+                "file_offset": null
+              }
+            ]
+          },
+          "metadata": {
+            "status": "absent",
+            "version": null,
+            "stream_names": [],
+            "table_row_counts": {}
+          },
+          "module": null,
+          "assembly": null,
+          "target_frameworks": [],
+          "coverage": {
+            "state": "unavailable",
+            "issues": []
+          },
+          "limitations": [
+            "The PE has no CLI data directory; managed metadata and CIL are unavailable."
+          ],
+          "reported_counts": {
+            "references": 0,
+            "resources": 0,
+            "attributes": 0
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763",
+            "requires_mvid": null
+          }
+        }
+      },
+      "confidence": "derived",
+      "authority": "shipped-artifact",
+      "environment": null,
+      "limitations": [
+        "The PE has no CLI data directory; managed metadata and CIL are unavailable."
+      ],
+      "relationship_coverage": null,
+      "locations": [
+        {
+          "kind": "artifact-path",
+          "path": "C:\\Sistema_SPS\\duke4.exe"
+        }
+      ],
+      "evidence_links": [
+        "ev_f6b2bbdc988cba911d34baf2faeb806365eae20b5ea53b656c49b12e2ef416df"
+      ]
+    },
+    "rea-firma": {
+      "evidence_id": "ev_4f470d69cb2fcacb418a48a1058bc5c676fbddefdbf080bb9102fde90a437a71",
+      "subject": {
+        "name": "xFirmaRd.dll",
+        "digest": {
+          "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+        },
+        "local_path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "provider": {
+        "id": "rea-analysis-view",
+        "name": "REA analysis view projection",
+        "version": "1"
+      },
+      "analysis_profile": null,
+      "predicate_type": "rea.analysis-view",
+      "operation": "inspect_analysis_view",
+      "parameters": {
+        "parent_evidence_id": "ev_f7c49a8397010d6fb3ba857c016dbb4fdd91ee176cffa63c7165083cc96021e1",
+        "view": {
+          "kind": "summary"
+        }
+      },
+      "raw_result": null,
+      "normalized_result": {
+        "kind": "summary",
+        "view": {
+          "kind": "summary"
+        },
+        "parent_evidence_id": "ev_f7c49a8397010d6fb3ba857c016dbb4fdd91ee176cffa63c7165083cc96021e1",
+        "parent_operation": "inspect_managed_artifact",
+        "parent_digest": "f7c49a8397010d6fb3ba857c016dbb4fdd91ee176cffa63c7165083cc96021e1",
+        "view_digest": "f755a2f1b16286752b8821fd3b5c27e7ed9709b0a300a7c3fe4c141ce1bc5947",
+        "artifact": {
+          "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+          "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+        },
+        "coverage": {
+          "status": "complete-within-view",
+          "examined": 20,
+          "total": 20,
+          "next_offset": null,
+          "exhausted": true
+        },
+        "limitations": [
+          "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+        ],
+        "unknowns": [
+          "Collection counts and pages cover producer-returned rows; metadata completeness remains the original metadata status and coverage, not an absence claim about unreturned rows.",
+          "Metadata tokens are build-local coordinates bound to the recorded artifact SHA-256 and module MVID; this view does not load or execute the assembly."
+        ],
+        "summary": {
+          "artifact": {
+            "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+            "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1",
+            "byte_length": 7680,
+            "format": "pe"
+          },
+          "pe": {
+            "machine": 332,
+            "machine_hex": "0x014c",
+            "architecture": "x86",
+            "optional_header": "pe32",
+            "section_count": 3,
+            "characteristics": 8226,
+            "cli": {
+              "header_offset": 520,
+              "header_size": 72,
+              "runtime_version": "2.5",
+              "flags": 9,
+              "flag_names": [
+                "il-only",
+                "strong-name-signed"
+              ],
+              "entry_point": {
+                "kind": "none",
+                "value": null
+              },
+              "metadata_rva": 8856,
+              "metadata_size": 3920,
+              "resources_rva": 0,
+              "resources_size": 0,
+              "strong_name_rva": 12776,
+              "strong_name_size": 128,
+              "managed_native_header_rva": 0,
+              "managed_native_header_size": 0,
+              "ready_to_run_signature": false
+            }
+          },
+          "classification": {
+            "status": "managed",
+            "container": "pe",
+            "runtime_family": "dotnet-framework",
+            "implementation": "cil",
+            "managed_architecture": "anycpu",
+            "evidence": [
+              {
+                "code": "cli-header-observed",
+                "detail": "A file-backed PE CLI header and metadata root were admitted.",
+                "file_offset": 520
+              },
+              {
+                "code": "target-framework-observed",
+                "detail": "An assembly-level TargetFrameworkAttribute names .NET Framework.",
+                "file_offset": 2074
+              },
+              {
+                "code": "managed-architecture-derived",
+                "detail": "Managed architecture anycpu is derived from PE machine and CLI flags.",
+                "file_offset": 536
+              }
+            ]
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v4.0.30319",
+            "stream_names": [
+              "#Blob",
+              "#GUID",
+              "#Strings",
+              "#US",
+              "#~"
+            ],
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 42,
+              "TypeDef": 2,
+              "MethodDef": 3,
+              "Param": 7,
+              "MemberRef": 57,
+              "Constant": 1,
+              "CustomAttribute": 16,
+              "StandAloneSig": 2,
+              "Assembly": 1,
+              "AssemblyRef": 4
+            }
+          },
+          "module": {
+            "name": "xFirmaRd.dll",
+            "generation": 0,
+            "mvid": "c59fb9f4-0a7f-4f3e-8847-9438784ce920",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 1352
+          },
+          "assembly": {
+            "name": "xFirmaRd",
+            "version": "1.0.0.0",
+            "culture": null,
+            "flags": 1,
+            "hash_algorithm": 32772,
+            "public_key": {
+              "kind": "public-key",
+              "byte_length": 160,
+              "sha256": "e2811ce097b5adbea0aec064522932ec12552a1f36025284a12bc05e562392ee",
+              "token": "a4aafb2bff34c449"
+            },
+            "token": "0x20000001",
+            "row_offset": 2174
+          },
+          "target_frameworks": [
+            ".NETFramework,Version=v4.7.2"
+          ],
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+          ],
+          "reported_counts": {
+            "references": 4,
+            "resources": 0,
+            "attributes": 16
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1",
+            "requires_mvid": "c59fb9f4-0a7f-4f3e-8847-9438784ce920"
+          }
+        }
+      },
+      "confidence": "derived",
+      "authority": "shipped-artifact",
+      "environment": null,
+      "limitations": [
+        "Static inspection did not load the assembly, resolve dependencies through a CLR, decompile C#, or execute target code."
+      ],
+      "relationship_coverage": null,
+      "locations": [
+        {
+          "kind": "artifact-path",
+          "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll"
+        }
+      ],
+      "evidence_links": [
+        "ev_f7c49a8397010d6fb3ba857c016dbb4fdd91ee176cffa63c7165083cc96021e1"
+      ]
+    },
+    "Duke-tables-initial": {
+      "result": [
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfbancos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfchequesConceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfcodificar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfconciliacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfcuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetcodificar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetconciliacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetsolicitud"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfsolicitud"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbftarjetas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfdetreposicion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfgastos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfreposicion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfcatalogo"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfcierre_fiscal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfdetestados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfdetregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfestados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfperiodos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfresultados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "correo_mensajeria"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfbeneficiarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfchequesfuturos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfciudades"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfclientes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobros_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobrosadelantos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcondiciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfconfiguracion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdepositos_cobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetchequesfuturos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetdepositos_cobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetpagosadelantado"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetproforma"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetregistrosfacturas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfingresos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfingresos_tipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfproforma"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfrutas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetmenores"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetpagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetpagos_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfegresos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfgastos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfmenores"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfpagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfpagos_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfsuplidor"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "dtproperties"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfAlerta_terminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfauditoria_cancelacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfauditorias"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfbitacora"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_error"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_log"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_respuesta"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_token"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfformatos_Reporte"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfmensajeria"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfncf"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfncf_saltos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbftasa_dolar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfajustes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcomponentes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfconduces"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfconfiguracion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfconfiguracioncuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcotizaciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuadrecaja"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuadrecaja_detalle"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdepartamentos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetajustes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetconduces"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetcotizaciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetdevcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetdevventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfdetinventarioInicial"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetordenes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetpedidos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetprefactura"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvDbfDetTransferencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetventas2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdevcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdevventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfinventarioInicial"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfinventarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfitbis"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfmarcas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfmonedas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfncf"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfordenes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfpedidos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfprefactura"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfProductos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfprogramas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfreportes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "Invdbfsecuencias"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfsucursal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfterminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbftipopagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvDbfTransferencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfunidades"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfventas_copia_2025_07_31"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfventas2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfvoucher"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfvoucher_creditos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf606"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf607"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf608"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfbot_Envio"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet606"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet607"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet608"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfencf_secuencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfencf_tipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbflog_alerta"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbftiposretencion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfautenticacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfautenticacion_auditoria"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfautenticacion_backup_202609181451"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdebcrefijos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdepartamentos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetingresosdeducciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetnomina"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetnomina2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfempleados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfhorarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfingresosdeducciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfisr"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfnomina"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfpermisos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfpermisos2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfprestamos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbftipodebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "NomdbfTiposPrestamos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfaceites"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfcambios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfcolor"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfmarcas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfmodelos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfvehiculos"
+        }
+      ]
+    },
+    "Duke-procedures": {
+      "result": []
+    },
+    "Duke-views": {
+      "result": [
+        {
+          "esquema": "dbo",
+          "nombre": "View_Ban_cheques",
+          "fechaCreacion": "2013-09-02T11:36:46.323",
+          "fechaModificacion": "2018-01-09T14:49:58.3",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Ban_Conciliacion",
+          "fechaCreacion": "2009-11-07T11:16:43.797",
+          "fechaModificacion": "2018-01-09T14:49:58.34",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_cuentas_Bancarias",
+          "fechaCreacion": "2018-04-27T20:12:02.717",
+          "fechaModificacion": "2018-04-27T20:12:02.717",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_detalle_Codificar",
+          "fechaCreacion": "2026-03-14T08:06:51.18",
+          "fechaModificacion": "2026-03-17T10:23:48.48",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Ban_detalle_Conciliacion",
+          "fechaCreacion": "2009-11-07T11:16:43.873",
+          "fechaModificacion": "2018-01-09T14:49:58.34",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_Detalle_solicitud",
+          "fechaCreacion": "2013-09-02T11:42:47.743",
+          "fechaModificacion": "2018-01-09T14:49:58.33",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_registros",
+          "fechaCreacion": "2018-04-27T20:12:02.72",
+          "fechaModificacion": "2018-04-27T20:12:02.72",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_solicitud",
+          "fechaCreacion": "2013-09-02T11:42:47.73",
+          "fechaModificacion": "2018-01-09T14:49:58.33",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_caj_detalle_debcre",
+          "fechaCreacion": "2018-04-27T20:12:02.743",
+          "fechaModificacion": "2018-04-27T20:12:02.743",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_caj_reposicion",
+          "fechaCreacion": "2026-03-14T08:06:51.24",
+          "fechaModificacion": "2026-03-17T10:23:48.63",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cajdbfgastos",
+          "fechaCreacion": "2026-03-14T08:06:51.24",
+          "fechaModificacion": "2026-03-17T10:23:48.63",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cajdbfregistros",
+          "fechaCreacion": "2018-04-27T20:12:02.74",
+          "fechaModificacion": "2018-04-27T20:12:02.74",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_con_detalle_registros",
+          "fechaCreacion": "2013-09-02T11:42:47.743",
+          "fechaModificacion": "2018-01-09T14:49:58.33",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_con_detalle_registros2",
+          "fechaCreacion": "2009-11-07T11:16:44.733",
+          "fechaModificacion": "2018-01-09T14:49:58.347",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_Con_Diario",
+          "fechaCreacion": "2026-03-14T08:06:51.24",
+          "fechaModificacion": "2026-03-17T10:23:48.687",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_con_registros",
+          "fechaCreacion": "2009-11-07T11:16:44.81",
+          "fechaModificacion": "2018-01-09T14:49:58.347",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_balance_Cliente",
+          "fechaCreacion": "2018-04-27T20:12:02.727",
+          "fechaModificacion": "2018-04-27T20:12:02.727",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_balance_Fecha",
+          "fechaCreacion": "2023-02-22T16:36:12.32",
+          "fechaModificacion": "2023-02-22T16:36:12.32",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_cheques_Devueltos",
+          "fechaCreacion": "2009-11-07T11:16:45.123",
+          "fechaModificacion": "2022-11-22T13:18:47.98",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_chequesFuturos",
+          "fechaCreacion": "2009-11-07T11:16:45.047",
+          "fechaModificacion": "2018-01-09T14:49:58.347",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_clientes",
+          "fechaCreacion": "2009-11-07T11:16:45.2",
+          "fechaModificacion": "2018-01-09T14:49:58.347",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_CXC_COBROS",
+          "fechaCreacion": "2009-11-07T11:16:43.153",
+          "fechaModificacion": "2026-03-17T10:23:48.753",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_cobros_det",
+          "fechaCreacion": "2018-04-27T20:12:02.723",
+          "fechaModificacion": "2018-04-27T20:12:02.723",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_CXC_CUENTAS_COBRAR",
+          "fechaCreacion": "2009-11-07T11:16:43.233",
+          "fechaModificacion": "2026-03-17T10:23:47.15",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_cuentas_Cobrar2",
+          "fechaCreacion": "2009-11-07T11:16:45.357",
+          "fechaModificacion": "2018-01-09T14:49:58.347",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_cuentas_Cobrar3",
+          "fechaCreacion": "2009-11-07T11:16:45.437",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_debcre",
+          "fechaCreacion": "2013-09-02T11:36:46.337",
+          "fechaModificacion": "2026-03-17T10:23:47.207",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_detalle_chequesFuturos",
+          "fechaCreacion": "2009-11-07T11:16:45.593",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_detalle_DebCre",
+          "fechaCreacion": "2015-03-13T12:55:00.2",
+          "fechaModificacion": "2018-01-09T14:49:58.33",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_ingresos",
+          "fechaCreacion": "2021-08-12T14:27:41.713",
+          "fechaModificacion": "2026-03-18T15:00:58.32",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_ingresos_otros",
+          "fechaCreacion": "2026-03-16T09:04:30.63",
+          "fechaModificacion": "2026-03-17T10:23:48.853",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_OtrosIngresos",
+          "fechaCreacion": "2009-11-07T11:16:44.89",
+          "fechaModificacion": "2018-01-09T14:49:58.347",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_registros_facturas",
+          "fechaCreacion": "2009-11-07T11:16:45.75",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_Cxc_Reporte_Clientes",
+          "fechaCreacion": "2009-11-07T11:16:43.39",
+          "fechaModificacion": "2018-01-09T14:49:58.33",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfciudades",
+          "fechaCreacion": "2009-11-07T11:16:45.827",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfclientes",
+          "fechaCreacion": "2009-11-07T11:16:45.903",
+          "fechaModificacion": "2026-03-17T10:23:45.137",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfcondiciones",
+          "fechaCreacion": "2009-11-07T11:16:45.983",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cxcdbfmunicipios",
+          "fechaCreacion": "2026-03-14T08:05:56.26",
+          "fechaModificacion": "2026-03-14T08:06:05.733",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfpais",
+          "fechaCreacion": "2026-03-14T08:05:56.26",
+          "fechaModificacion": "2026-03-14T08:06:05.73",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cxcdbfprovincias",
+          "fechaCreacion": "2026-03-14T08:05:56.26",
+          "fechaModificacion": "2026-03-14T08:06:05.733",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cxcdbfregiones",
+          "fechaCreacion": "2026-03-14T08:05:56.26",
+          "fechaModificacion": "2026-03-14T08:06:05.73",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfrutas",
+          "fechaCreacion": "2009-11-07T11:16:46.06",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_CxcdbfSectores",
+          "fechaCreacion": "2026-03-14T08:05:56.26",
+          "fechaModificacion": "2026-03-14T08:06:05.733",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_CxcdbfTasa_Itbis",
+          "fechaCreacion": "2026-03-14T08:06:51.243",
+          "fechaModificacion": "2026-03-17T10:23:48.69",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbftipos",
+          "fechaCreacion": "2009-11-07T11:16:46.14",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_cxp_cuentas_Pagar",
+          "fechaCreacion": "2013-09-02T11:36:46.26",
+          "fechaModificacion": "2026-03-17T10:23:48.037",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_cxp",
+          "fechaCreacion": "2018-04-27T20:12:02.71",
+          "fechaModificacion": "2018-04-27T20:12:02.71",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_debcre",
+          "fechaCreacion": "2013-09-02T11:36:46.277",
+          "fechaModificacion": "2026-03-17T10:23:48.43",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_detalle_DebCre",
+          "fechaCreacion": "2018-04-27T20:12:02.743",
+          "fechaModificacion": "2026-03-17T10:23:48.413",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_Detalle_menores",
+          "fechaCreacion": "2009-11-07T11:16:49.31",
+          "fechaModificacion": "2018-01-09T14:49:58.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_detalle_Pagos",
+          "fechaCreacion": "2018-04-27T20:12:02.713",
+          "fechaModificacion": "2026-03-17T10:23:48.36",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_egresos",
+          "fechaCreacion": "2009-11-07T11:16:46.53",
+          "fechaModificacion": "2026-03-17T10:23:48.09",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_menores",
+          "fechaCreacion": "2009-11-07T11:16:46.607",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_pagos",
+          "fechaCreacion": "2013-09-02T11:36:46.29",
+          "fechaModificacion": "2026-03-17T10:23:48.237",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_CXP_REGISTROS_FACTURAS",
+          "fechaCreacion": "2018-04-27T20:12:02.707",
+          "fechaModificacion": "2018-04-27T20:12:02.707",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_cxp_suplidores",
+          "fechaCreacion": "2009-11-07T11:16:43.717",
+          "fechaModificacion": "2018-01-09T14:49:58.34",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cxpdbfretenciones",
+          "fechaCreacion": "2018-04-27T20:12:02.71",
+          "fechaModificacion": "2018-04-27T20:12:02.71",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_ajustes",
+          "fechaCreacion": "2009-11-07T11:16:46.843",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_compras",
+          "fechaCreacion": "2018-04-27T20:12:02.747",
+          "fechaModificacion": "2026-03-17T10:23:47.967",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_inv_conduces",
+          "fechaCreacion": "2019-04-13T17:40:21.96",
+          "fechaModificacion": "2019-04-13T17:40:21.96",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_cotizaciones",
+          "fechaCreacion": "2009-11-07T11:16:47",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_det_Terminales",
+          "fechaCreacion": "2009-11-07T11:16:47.077",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_ajustes",
+          "fechaCreacion": "2009-11-07T11:16:47.153",
+          "fechaModificacion": "2018-01-09T14:49:58.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_compras",
+          "fechaCreacion": "2009-11-07T11:16:47.233",
+          "fechaModificacion": "2026-05-22T09:23:09.387",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_cotizaciones",
+          "fechaCreacion": "2009-11-07T11:16:47.31",
+          "fechaModificacion": "2018-01-09T14:49:58.353",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_dev_compras",
+          "fechaCreacion": "2022-10-31T13:59:35.963",
+          "fechaModificacion": "2022-10-31T13:59:35.963",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_dev_ventas",
+          "fechaCreacion": "2009-11-07T11:16:47.39",
+          "fechaModificacion": "2018-01-09T14:49:58.353",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_ordenes",
+          "fechaCreacion": "2009-11-07T11:16:47.467",
+          "fechaModificacion": "2018-01-09T14:49:58.023",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_pedidos",
+          "fechaCreacion": "2009-11-07T11:16:47.547",
+          "fechaModificacion": "2018-01-09T14:49:58.04",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Inv_detalle_Ventas",
+          "fechaCreacion": "2009-11-07T11:16:44.03",
+          "fechaModificacion": "2018-01-09T14:49:58.343",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_Inv_detalle_ventas_temporal",
+          "fechaCreacion": "2010-03-26T12:28:41.843",
+          "fechaModificacion": "2018-01-09T14:49:58.263",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Inv_detalle_ventas2",
+          "fechaCreacion": "2009-11-07T11:16:44.107",
+          "fechaModificacion": "2024-05-01T15:12:47.23",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Inv_detalle_ventas3",
+          "fechaCreacion": "2009-11-07T11:16:44.187",
+          "fechaModificacion": "2018-01-09T14:49:58.343",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_dev_Compras",
+          "fechaCreacion": "2018-04-27T20:12:02.72",
+          "fechaModificacion": "2018-04-27T20:12:02.72",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_dev_ventas",
+          "fechaCreacion": "2013-09-02T11:36:46.337",
+          "fechaModificacion": "2026-03-17T10:23:47.75",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_inventario_fecha",
+          "fechaCreacion": "2022-07-19T10:21:02.387",
+          "fechaModificacion": "2022-07-19T10:21:02.387",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_Inventarios",
+          "fechaCreacion": "2011-04-17T14:08:41.373",
+          "fechaModificacion": "2018-01-09T14:49:58.263",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_movimiento_compras",
+          "fechaCreacion": "2009-11-07T11:16:47.7",
+          "fechaModificacion": "2018-01-09T14:49:58.083",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_movimiento_ventas",
+          "fechaCreacion": "2009-11-07T11:16:47.78",
+          "fechaModificacion": "2018-01-09T14:49:58.227",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_inv_movimientos2",
+          "fechaCreacion": "2011-05-20T10:11:32.713",
+          "fechaModificacion": "2022-10-31T14:09:49.997",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_ordenes",
+          "fechaCreacion": "2009-11-07T11:16:47.857",
+          "fechaModificacion": "2018-01-09T14:49:58.227",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_pedidos",
+          "fechaCreacion": "2009-11-07T11:16:47.937",
+          "fechaModificacion": "2018-01-09T14:49:58.227",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Inv_Permisos",
+          "fechaCreacion": "2009-11-07T11:16:43.95",
+          "fechaModificacion": "2018-01-09T14:49:58.34",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_INV_PRODUCTOS",
+          "fechaCreacion": "2009-11-07T11:16:43.483",
+          "fechaModificacion": "2018-01-09T14:49:58.33",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_inv_productos_almacen",
+          "fechaCreacion": "2026-03-14T08:06:50.917",
+          "fechaModificacion": "2026-03-17T10:23:45.48",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_productos_Unidades",
+          "fechaCreacion": "2026-03-14T08:06:50.913",
+          "fechaModificacion": "2026-03-17T10:23:45.417",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Inv_terminales",
+          "fechaCreacion": "2009-11-07T11:16:44.263",
+          "fechaModificacion": "2018-01-09T14:49:58.343",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_ventas",
+          "fechaCreacion": "2009-11-07T11:16:48.013",
+          "fechaModificacion": "2026-03-17T10:23:47.983",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_voucher",
+          "fechaCreacion": "2009-11-07T11:16:48.093",
+          "fechaModificacion": "2018-01-09T14:49:58.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_invdbfalmacenes",
+          "fechaCreacion": "2026-03-14T08:06:50.91",
+          "fechaModificacion": "2026-03-17T10:23:45.143",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_invdbfanulacion",
+          "fechaCreacion": "2015-03-27T15:58:08.32",
+          "fechaModificacion": "2018-01-09T14:49:58.343",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfdepartamentos",
+          "fechaCreacion": "2009-11-07T11:16:48.17",
+          "fechaModificacion": "2026-03-17T10:23:47.79",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfempresas",
+          "fechaCreacion": "2009-11-07T11:16:48.25",
+          "fechaModificacion": "2018-01-09T14:49:58.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_invdbflocalizacion",
+          "fechaCreacion": "2026-03-14T08:07:12.713",
+          "fechaModificacion": "2026-03-17T10:23:45.56",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfmarcas",
+          "fechaCreacion": "2009-11-07T11:16:48.327",
+          "fechaModificacion": "2018-01-09T14:49:58.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfmonedas",
+          "fechaCreacion": "2026-03-14T08:06:50.92",
+          "fechaModificacion": "2026-03-17T10:23:45.637",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfproductos",
+          "fechaCreacion": "2009-11-07T11:16:48.403",
+          "fechaModificacion": "2026-03-17T10:23:45.31",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfproductosUnidad",
+          "fechaCreacion": "2026-03-14T08:06:50.913",
+          "fechaModificacion": "2026-03-17T10:23:45.373",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfrncdgii",
+          "fechaCreacion": "2018-01-18T14:47:04.26",
+          "fechaModificacion": "2018-01-18T14:47:04.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfsql",
+          "fechaCreacion": "2009-11-07T11:16:48.483",
+          "fechaModificacion": "2018-01-09T14:49:58.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfsucursal",
+          "fechaCreacion": "2018-04-27T20:12:02.703",
+          "fechaModificacion": "2018-04-27T20:12:02.703",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfunidades",
+          "fechaCreacion": "2009-11-07T11:16:48.56",
+          "fechaModificacion": "2018-01-09T14:49:58.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ncf_606",
+          "fechaCreacion": "2018-04-27T20:12:02.71",
+          "fechaModificacion": "2018-04-27T20:12:02.71",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_ncf_Creditos",
+          "fechaCreacion": "2026-03-14T08:06:51.237",
+          "fechaModificacion": "2026-03-17T10:23:48.627",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_ncf_detalle_606",
+          "fechaCreacion": "2026-03-14T08:06:51.2",
+          "fechaModificacion": "2026-03-17T10:23:48.61",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_ncf_detalle_607",
+          "fechaCreacion": "2026-03-14T08:06:51.233",
+          "fechaModificacion": "2026-03-17T10:23:48.623",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_ncf_detalle_608",
+          "fechaCreacion": "2015-03-27T15:58:08.333",
+          "fechaModificacion": "2026-03-17T10:23:48.58",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_ncf608",
+          "fechaCreacion": "2015-03-27T15:58:08.367",
+          "fechaModificacion": "2018-01-09T14:49:58.343",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_ncfdbf607",
+          "fechaCreacion": "2026-03-14T08:06:51.233",
+          "fechaModificacion": "2026-03-17T10:23:48.623",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_debcre_Variables",
+          "fechaCreacion": "2009-11-07T11:16:48.717",
+          "fechaModificacion": "2018-01-09T14:49:58.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_debcrefijos",
+          "fechaCreacion": "2009-11-07T11:16:48.797",
+          "fechaModificacion": "2018-01-09T14:49:58.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_det_permisos",
+          "fechaCreacion": "2009-11-07T11:16:48.873",
+          "fechaModificacion": "2018-01-09T14:49:58.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_detalle_registros",
+          "fechaCreacion": "2009-11-07T11:16:48.95",
+          "fechaModificacion": "2018-01-09T14:49:58.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_empleados",
+          "fechaCreacion": "2009-11-07T11:16:49.03",
+          "fechaModificacion": "2018-01-09T14:49:58.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Nom_nomdbfPrestamos",
+          "fechaCreacion": "2009-11-07T11:16:44.343",
+          "fechaModificacion": "2018-01-09T14:49:58.343",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_nomina",
+          "fechaCreacion": "2009-11-07T11:16:49.107",
+          "fechaModificacion": "2026-03-17T10:23:48.513",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_Nom_nomina_mes",
+          "fechaCreacion": "2026-03-14T08:06:51.193",
+          "fechaModificacion": "2026-03-17T10:23:48.51",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_regalia",
+          "fechaCreacion": "2026-03-14T08:06:51.18",
+          "fechaModificacion": "2026-03-17T10:23:48.5",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_registros",
+          "fechaCreacion": "2009-11-07T11:16:49.187",
+          "fechaModificacion": "2018-01-09T14:49:58.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_Nomdbfnomina2",
+          "fechaCreacion": "2026-03-14T08:06:51.18",
+          "fechaModificacion": "2026-03-17T10:23:48.483",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_NotaDebCre",
+          "fechaCreacion": "2009-11-07T11:16:43.56",
+          "fechaModificacion": "2018-01-09T14:49:58.33",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_veh_historial_Uso",
+          "fechaCreacion": "2016-12-29T10:45:19.39",
+          "fechaModificacion": "2018-01-09T14:49:58.347",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_vehdbfaceites",
+          "fechaCreacion": "2009-11-20T12:29:25.78",
+          "fechaModificacion": "2018-01-09T14:49:58.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_vehdbfvehiculos",
+          "fechaCreacion": "2010-01-08T17:56:03.39",
+          "fechaModificacion": "2018-01-09T14:49:58.26",
+          "estaCifrada": false
+        }
+      ]
+    },
+    "Duke-tables": {
+      "result": [
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfbancos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfchequesConceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfcodificar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfconciliacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfcuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetcodificar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetconciliacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetsolicitud"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfsolicitud"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbftarjetas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfdetreposicion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfgastos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfreposicion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfcatalogo"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfcierre_fiscal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfdetestados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfdetregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfestados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfperiodos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfresultados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "correo_mensajeria"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfbeneficiarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfchequesfuturos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfciudades"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfclientes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobros_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobrosadelantos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcondiciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfconfiguracion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdepositos_cobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetchequesfuturos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetdepositos_cobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetpagosadelantado"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetproforma"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetregistrosfacturas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfingresos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfingresos_tipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfproforma"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfrutas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetmenores"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetpagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetpagos_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfegresos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfgastos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfmenores"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfpagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfpagos_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfsuplidor"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "dtproperties"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfAlerta_terminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfauditoria_cancelacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfauditorias"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfbitacora"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_error"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_log"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_respuesta"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_token"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfformatos_Reporte"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfmensajeria"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfncf"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfncf_saltos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbftasa_dolar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfajustes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcomponentes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfconduces"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfconfiguracion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfconfiguracioncuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcotizaciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuadrecaja"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuadrecaja_detalle"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdepartamentos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetajustes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetconduces"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetcotizaciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetdevcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetdevventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfdetinventarioInicial"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetordenes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetpedidos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetprefactura"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvDbfDetTransferencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetventas2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdevcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdevventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfinventarioInicial"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfinventarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfitbis"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfmarcas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfmonedas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfncf"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfordenes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfpedidos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfprefactura"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfProductos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfprogramas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfreportes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "Invdbfsecuencias"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfsucursal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfterminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbftipopagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvDbfTransferencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfunidades"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfventas_copia_2025_07_31"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfventas2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfvoucher"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfvoucher_creditos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf606"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf607"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf608"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfbot_Envio"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet606"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet607"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet608"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfencf_secuencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfencf_tipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbflog_alerta"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbftiposretencion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfautenticacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfautenticacion_auditoria"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfautenticacion_backup_202609181451"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdebcrefijos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdepartamentos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetingresosdeducciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetnomina"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetnomina2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfempleados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfhorarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfingresosdeducciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfisr"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfnomina"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfpermisos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfpermisos2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfprestamos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbftipodebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "NomdbfTiposPrestamos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfaceites"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfcambios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfcolor"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfmarcas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfmodelos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "vehdbfvehiculos"
+        }
+      ]
+    },
+    "Duke-relations": {
+      "result": []
+    },
+    "Duke-functions": {
+      "result": []
+    },
+    "Duke-triggers": {
+      "result": []
+    },
+    "Duke2-tables": {
+      "result": [
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfbancos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfchequesConceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfcodificar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfconciliacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfcuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetcodificar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetconciliacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfdetsolicitud"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbfsolicitud"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbftarjetas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "bandbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfdetreposicion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfgastos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cajdbfreposicion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfcatalogo"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfcierre_fiscal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfdetestados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfdetregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfestados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfperiodos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbfresultados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "condbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "correo_mensajeria"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfbeneficiarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfchequesfuturos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfciudades"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfclientes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobros_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcobrosadelantos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcondiciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfconfiguracion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdepositos_cobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetchequesfuturos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetdepositos_cobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetpagosadelantado"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetproforma"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfdetregistrosfacturas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfingresos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfingresos_tipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfproforma"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfrutas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetmenores"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetpagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfdetpagos_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfegresos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfgastos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfmenores"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfpagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfpagos_depositos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfsuplidor"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "dtproperties"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfAlerta_terminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfauditoria_cancelacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfauditorias"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfbitacora"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_error"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_log"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_respuesta"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfencf_token"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfformatos_Reporte"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfmensajeria"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfncf"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfncf_saltos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbftasa_dolar"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfajustes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcomponentes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfconfiguracion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfconfiguracioncuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcotizaciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuadrecaja"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuadrecaja_detalle"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfcuentas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdepartamentos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetajustes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetcotizaciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetdevcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetdevventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfdetinventarioInicial"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetordenes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetpedidos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetprefactura"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetterminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvDbfDetTransferencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetventas2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdevcompras"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdevventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfinventarioInicial"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfinventarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfitbis"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfmarcas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfmonedas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfncf"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfordenes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfpedidos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfprefactura"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfProductos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfprogramas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfreportes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "Invdbfsecuencias"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfsucursal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfterminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbftipopagos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvDbfTransferencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfunidades"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfventas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfventas2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfvoucher"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfvoucher_creditos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf606"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf607"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbf608"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet606"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet607"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfdet608"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfencf_secuencia"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbfencf_tipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "ncfdbftiposretencion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdebcrefijos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdepartamentos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetcobros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetdebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetingresosdeducciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetnomina"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetnomina2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfdetregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfempleados"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfhorarios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfingresosdeducciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfisr"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfnomina"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfpermisos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfpermisos2"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfprestamos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbfregostros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbftipodebcre"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "nomdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "NomdbfTiposPrestamos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "sysdiagrams"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_registros_facturas2"
+        }
+      ]
+    },
+    "Duke2-relations": {
+      "result": []
+    },
+    "Duke2-functions": {
+      "result": [
+        {
+          "esquema": "dbo",
+          "nombre": "fn_diagramobjects",
+          "tipo": "FN",
+          "descripcionTipo": "SQL_SCALAR_FUNCTION",
+          "fechaCreacion": "2025-08-13T19:01:21.123",
+          "fechaModificacion": "2026-08-31T09:30:08.677",
+          "estaCifrada": false
+        }
+      ]
+    },
+    "Duke2-triggers": {
+      "result": []
+    },
+    "Duke_comun-tables": {
+      "result": [
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfciudades"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcliente_descuento_departamento"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfclientes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfclientes_correos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfconceptos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfcondiciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfmunicipios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfnotas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfpais"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfprovincias"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfregiones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfrncclientes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbfrutas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "CxcdbfSectores"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbftasa_itbis"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxcdbftipos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "cxpdbfretenciones"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "dtproperties"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "gendbfFormulariosPorUsuario"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfalmacenes"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfanulacion"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "Invdbfclases"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdepartamentos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "Invdbfdetinventariofinal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "Invdbfdetinventarioinicial"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetlistaprecios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetlistasproductos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfdetterminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfempresas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbffichas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "Invdbfinventariofinal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "Invdbfinventarioinicial"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbflistaprecios"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbflistasproductos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfmarcas"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfMotivos "
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "InvdbfProductos"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfproductos_20121104"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfproductosunidad"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfregistros"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfsql"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfsucursal"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbftasa_itbis"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfterminales"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "invdbfunidades"
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "localizaciones"
+        }
+      ]
+    },
+    "Duke_comun-relations": {
+      "result": []
+    },
+    "Duke_comun-functions": {
+      "result": []
+    },
+    "Duke_comun-triggers": {
+      "result": []
+    },
+    "resources": {
+      "evidence_id": "ev_69de3ea29649132a6122ceed741977a7ce56e232aa052ba26e74c608f3ff707c",
+      "subject": {
+        "name": "duke4.exe",
+        "digest": {
+          "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763"
+        },
+        "local_path": "C:\\Sistema_SPS\\duke4.exe",
+        "format": "pe",
+        "architecture": null
+      },
+      "provider": {
+        "id": "rea-pe-resources",
+        "name": "REA PE resource parser",
+        "version": "1"
+      },
+      "analysis_profile": null,
+      "predicate_type": "rea.analysis",
+      "operation": "inspect_pe_resources",
+      "parameters": {
+        "path": "C:\\Sistema_SPS\\duke4.exe",
+        "max_file_bytes": 67108864,
+        "max_entries": 16384
+      },
+      "raw_result": null,
+      "normalized_result": {
+        "artifact": {
+          "path": "C:\\Sistema_SPS\\duke4.exe",
+          "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763",
+          "bytes": 42164068
+        },
+        "format": "pe32",
+        "machine": 332,
+        "directory": {
+          "rva": 16384,
+          "location": {
+            "offset": 6144,
+            "bytes": 3788
+          },
+          "data_directory_location": {
+            "offset": 376,
+            "bytes": 8
+          }
+        },
+        "directories": [
+          {
+            "location": {
+              "offset": 6144,
+              "bytes": 48
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 4
+          },
+          {
+            "location": {
+              "offset": 6192,
+              "bytes": 24
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 1
+          },
+          {
+            "location": {
+              "offset": 6288,
+              "bytes": 24
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 1
+          },
+          {
+            "location": {
+              "offset": 6216,
+              "bytes": 24
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 1
+          },
+          {
+            "location": {
+              "offset": 6312,
+              "bytes": 24
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 1
+          },
+          {
+            "location": {
+              "offset": 6240,
+              "bytes": 24
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 1
+          },
+          {
+            "location": {
+              "offset": 6336,
+              "bytes": 24
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 1
+          },
+          {
+            "location": {
+              "offset": 6264,
+              "bytes": 24
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 1
+          },
+          {
+            "location": {
+              "offset": 6360,
+              "bytes": 24
+            },
+            "characteristics": 0,
+            "timestamp": 0,
+            "major_version": 4,
+            "minor_version": 0,
+            "named_entries": 0,
+            "id_entries": 1
+          }
+        ],
+        "resources": [
+          {
+            "index": 0,
+            "type": {
+              "kind": "id",
+              "id": 3
+            },
+            "name": {
+              "kind": "id",
+              "id": 1
+            },
+            "language": {
+              "kind": "id",
+              "id": 1033
+            },
+            "entry_locations": [
+              {
+                "offset": 6160,
+                "bytes": 8
+              },
+              {
+                "offset": 6208,
+                "bytes": 8
+              },
+              {
+                "offset": 6304,
+                "bytes": 8
+              }
+            ],
+            "data_entry_location": {
+              "offset": 6384,
+              "bytes": 16
+            },
+            "code_page": 1252,
+            "reserved": 0,
+            "payload": {
+              "rva": 16688,
+              "location": {
+                "offset": 6448,
+                "bytes": 2216
+              },
+              "sha256": "f7556135c4d3e10e876cec36b627a9c37a4cdee5221e36de9b26765058abff02"
+            }
+          },
+          {
+            "index": 1,
+            "type": {
+              "kind": "id",
+              "id": 6
+            },
+            "name": {
+              "kind": "id",
+              "id": 1
+            },
+            "language": {
+              "kind": "id",
+              "id": 1033
+            },
+            "entry_locations": [
+              {
+                "offset": 6168,
+                "bytes": 8
+              },
+              {
+                "offset": 6232,
+                "bytes": 8
+              },
+              {
+                "offset": 6328,
+                "bytes": 8
+              }
+            ],
+            "data_entry_location": {
+              "offset": 6400,
+              "bytes": 16
+            },
+            "code_page": 1252,
+            "reserved": 0,
+            "payload": {
+              "rva": 18904,
+              "location": {
+                "offset": 8664,
+                "bytes": 396
+              },
+              "sha256": "bcdae1ceb34a6111a0cd9275552139235ce7dcdda29466bfc0f86e26cc7d83d9"
+            }
+          },
+          {
+            "index": 2,
+            "type": {
+              "kind": "id",
+              "id": 14
+            },
+            "name": {
+              "kind": "id",
+              "id": 15000
+            },
+            "language": {
+              "kind": "id",
+              "id": 1033
+            },
+            "entry_locations": [
+              {
+                "offset": 6176,
+                "bytes": 8
+              },
+              {
+                "offset": 6256,
+                "bytes": 8
+              },
+              {
+                "offset": 6352,
+                "bytes": 8
+              }
+            ],
+            "data_entry_location": {
+              "offset": 6416,
+              "bytes": 16
+            },
+            "code_page": 1252,
+            "reserved": 0,
+            "payload": {
+              "rva": 19300,
+              "location": {
+                "offset": 9060,
+                "bytes": 20
+              },
+              "sha256": "494e4fd717fa1ee0c5c7bb3b4e28fdab4b7f6e95b4f9865f5ab86f03f62ae62c"
+            }
+          },
+          {
+            "index": 3,
+            "type": {
+              "kind": "id",
+              "id": 24
+            },
+            "name": {
+              "kind": "id",
+              "id": 1
+            },
+            "language": {
+              "kind": "id",
+              "id": 1033
+            },
+            "entry_locations": [
+              {
+                "offset": 6184,
+                "bytes": 8
+              },
+              {
+                "offset": 6280,
+                "bytes": 8
+              },
+              {
+                "offset": 6376,
+                "bytes": 8
+              }
+            ],
+            "data_entry_location": {
+              "offset": 6432,
+              "bytes": 16
+            },
+            "code_page": 1252,
+            "reserved": 0,
+            "payload": {
+              "rva": 19320,
+              "location": {
+                "offset": 9080,
+                "bytes": 852
+              },
+              "sha256": "e630f54e94f763dbed54418cc3b0bc61de86f7fae39c679ca9c37490fef76d4d"
+            }
+          }
+        ],
+        "icon_groups": [
+          {
+            "resource_index": 2,
+            "images": [
+              {
+                "location": {
+                  "offset": 9066,
+                  "bytes": 14
+                },
+                "width": 32,
+                "height": 32,
+                "color_count": 0,
+                "reserved": 0,
+                "planes": 1,
+                "bit_count": 8,
+                "declared_bytes": 2216,
+                "resource_id": 1,
+                "candidate_resource_indices": [
+                  0
+                ],
+                "same_language_resource_index": 0,
+                "size_matches": true
+              }
+            ]
+          }
+        ],
+        "coverage": {
+          "status": "complete",
+          "examined_entries": 12,
+          "resources": 4
+        },
+        "limitations": [
+          "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+          "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+          "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+        ]
+      },
+      "confidence": "observed",
+      "authority": "shipped-artifact",
+      "environment": null,
+      "limitations": [
+        "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+        "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+        "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+      ],
+      "relationship_coverage": null,
+      "locations": [
+        {
+          "kind": "artifact-path",
+          "path": "C:\\Sistema_SPS\\duke4.exe"
+        }
+      ],
+      "evidence_links": []
+    },
+    "firma-members": {
+      "evidence_id": "ev_812a99931332b8825ab6c0fe97e5e708b6641184be58323c2e060adf4e641f26",
+      "subject": {
+        "name": "xFirmaRd.dll",
+        "digest": {
+          "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+        },
+        "local_path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+        "format": "pe",
+        "architecture": "x86"
+      },
+      "provider": {
+        "id": "rea-analysis-view",
+        "name": "REA analysis view projection",
+        "version": "1"
+      },
+      "analysis_profile": null,
+      "predicate_type": "rea.analysis-view",
+      "operation": "inspect_analysis_view",
+      "parameters": {
+        "parent_evidence_id": "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+        "view": {
+          "kind": "summary"
+        }
+      },
+      "raw_result": null,
+      "normalized_result": {
+        "kind": "summary",
+        "view": {
+          "kind": "summary"
+        },
+        "parent_evidence_id": "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+        "parent_operation": "inspect_managed_members",
+        "parent_digest": "e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43",
+        "view_digest": "3ab2ae4914383cf2c538f016dda32bea9f92a4980618f8116edb0593c11ca6d2",
+        "artifact": {
+          "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+          "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1"
+        },
+        "coverage": {
+          "status": "complete-within-view",
+          "examined": 125,
+          "total": 125,
+          "next_offset": null,
+          "exhausted": true
+        },
+        "limitations": [
+          "CIL instruction anchors are decoded from file-backed method bodies only; no target assembly is loaded or executed.",
+          "Exported types are reported from ExportedType rows as declared; forwarded types are not resolved in their implementing assemblies.",
+          "Member signatures decode ECMA-335 primitive, class, valuetype, generic instantiation, generic variable, pointer, byref, single-dimension and general array, function pointer, custom modifier, and typed reference forms; class and valuetype operands keep their encoded TypeDefOrRefOrSpec values, and unsupported forms such as vararg sentinels retain raw signature hashes.",
+          "Metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+          "User strings are the #US literals loaded by ldstr in the inspected method bodies, with their own coverage; instruction anchors and normalized CIL digests keep their build-local tokens."
+        ],
+        "unknowns": [
+          "Collection counts and pages cover producer-returned rows; member completeness remains the original coverage, not an absence claim about unreturned rows.",
+          "Metadata tokens are build-local coordinates bound to the recorded artifact SHA-256 and module MVID; this view does not load or execute the assembly."
+        ],
+        "summary": {
+          "artifact": {
+            "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll",
+            "sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1",
+            "byte_length": 7680,
+            "format": "pe"
+          },
+          "module": {
+            "name": "xFirmaRd.dll",
+            "generation": 0,
+            "mvid": "c59fb9f4-0a7f-4f3e-8847-9438784ce920",
+            "enc_id": null,
+            "enc_base_id": null,
+            "token": "0x00000001",
+            "row_offset": 1352
+          },
+          "metadata": {
+            "status": "complete",
+            "version": "v4.0.30319",
+            "table_row_counts": {
+              "Module": 1,
+              "TypeRef": 42,
+              "TypeDef": 2,
+              "MethodDef": 3,
+              "Param": 7,
+              "MemberRef": 57,
+              "Constant": 1,
+              "CustomAttribute": 16,
+              "StandAloneSig": 2,
+              "Assembly": 1,
+              "AssemblyRef": 4
+            }
+          },
+          "identity_scope": {
+            "token_identity": "build-local",
+            "requires_artifact_sha256": "7b721fb9cd68583640977d8083aafb440824b9a0ecd4179b40d1d21f2124ffb1",
+            "requires_mvid": "c59fb9f4-0a7f-4f3e-8847-9438784ce920"
+          },
+          "selection": null,
+          "coverage": {
+            "state": "complete",
+            "issues": []
+          },
+          "user_strings": {
+            "state": "complete",
+            "issues": []
+          },
+          "limitations": [
+            "Metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+            "CIL instruction anchors are decoded from file-backed method bodies only; no target assembly is loaded or executed.",
+            "Exported types are reported from ExportedType rows as declared; forwarded types are not resolved in their implementing assemblies.",
+            "User strings are the #US literals loaded by ldstr in the inspected method bodies, with their own coverage; instruction anchors and normalized CIL digests keep their build-local tokens.",
+            "Member signatures decode ECMA-335 primitive, class, valuetype, generic instantiation, generic variable, pointer, byref, single-dimension and general array, function pointer, custom modifier, and typed reference forms; class and valuetype operands keep their encoded TypeDefOrRefOrSpec values, and unsupported forms such as vararg sentinels retain raw signature hashes."
+          ],
+          "reported_counts": {
+            "types": 2,
+            "exported_types": 0,
+            "fields": 0,
+            "methods": 3,
+            "member_refs": 57,
+            "call_edges": 51,
+            "field_accesses": 0,
+            "user_strings": 12
+          }
+        }
+      },
+      "confidence": "derived",
+      "authority": "shipped-artifact",
+      "environment": null,
+      "limitations": [
+        "CIL instruction anchors are decoded from file-backed method bodies only; no target assembly is loaded or executed.",
+        "Exported types are reported from ExportedType rows as declared; forwarded types are not resolved in their implementing assemblies.",
+        "Member signatures decode ECMA-335 primitive, class, valuetype, generic instantiation, generic variable, pointer, byref, single-dimension and general array, function pointer, custom modifier, and typed reference forms; class and valuetype operands keep their encoded TypeDefOrRefOrSpec values, and unsupported forms such as vararg sentinels retain raw signature hashes.",
+        "Metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+        "User strings are the #US literals loaded by ldstr in the inspected method bodies, with their own coverage; instruction anchors and normalized CIL digests keep their build-local tokens."
+      ],
+      "relationship_coverage": null,
+      "locations": [
+        {
+          "kind": "artifact-path",
+          "path": "C:\\Sistema_SPS\\Librerias\\xFirmaRd.dll"
+        }
+      ],
+      "evidence_links": [
+        "ev_e212fbff7b1d1434dab437cbd11de3f7b7acc59683b8bdf00ac2e2a2ff488a43"
+      ]
+    },
+    "Duke_comun-procedures": {
+      "result": []
+    },
+    "Duke_comun-views": {
+      "result": []
+    },
+    "Duke2-procedures": {
+      "result": [
+        {
+          "esquema": "dbo",
+          "nombre": "sp_alterdiagram",
+          "fechaCreacion": "2025-08-13T19:01:21.12",
+          "fechaModificacion": "2025-08-13T19:01:21.12",
+          "estaCifrado": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "sp_creatediagram",
+          "fechaCreacion": "2025-08-13T19:01:21.09",
+          "fechaModificacion": "2025-08-13T19:01:21.09",
+          "estaCifrado": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "sp_dropdiagram",
+          "fechaCreacion": "2025-08-13T19:01:21.123",
+          "fechaModificacion": "2025-08-13T19:01:21.123",
+          "estaCifrado": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "sp_helpdiagramdefinition",
+          "fechaCreacion": "2025-08-13T19:01:21.077",
+          "fechaModificacion": "2025-08-13T19:01:21.077",
+          "estaCifrado": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "sp_helpdiagrams",
+          "fechaCreacion": "2025-08-13T19:01:21.073",
+          "fechaModificacion": "2025-08-13T19:01:21.073",
+          "estaCifrado": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "sp_renamediagram",
+          "fechaCreacion": "2025-08-13T19:01:21.1",
+          "fechaModificacion": "2025-08-13T19:01:21.1",
+          "estaCifrado": false
+        }
+      ]
+    },
+    "Duke2-views": {
+      "result": [
+        {
+          "esquema": "dbo",
+          "nombre": "View_Ban_cheques",
+          "fechaCreacion": "2013-09-02T11:36:55.167",
+          "fechaModificacion": "2018-01-09T14:52:16.257",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Ban_Conciliacion",
+          "fechaCreacion": "2009-10-21T13:05:53.247",
+          "fechaModificacion": "2018-01-09T14:52:16.263",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_cuentas_Bancarias",
+          "fechaCreacion": "2018-04-27T20:12:06.777",
+          "fechaModificacion": "2018-04-27T20:12:06.777",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Ban_detalle_Conciliacion",
+          "fechaCreacion": "2009-10-21T13:05:53.327",
+          "fechaModificacion": "2018-01-09T14:52:16.263",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_Detalle_solicitud",
+          "fechaCreacion": "2013-09-02T11:42:51.85",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_registros",
+          "fechaCreacion": "2018-04-27T20:12:06.777",
+          "fechaModificacion": "2018-04-27T20:12:06.777",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ban_solicitud",
+          "fechaCreacion": "2013-09-02T11:42:51.833",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_caj_detalle_debcre",
+          "fechaCreacion": "2018-04-27T20:12:06.81",
+          "fechaModificacion": "2018-04-27T20:12:06.81",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cajdbfregistros",
+          "fechaCreacion": "2018-04-27T20:12:06.803",
+          "fechaModificacion": "2018-04-27T20:12:06.803",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_con_detalle_registros",
+          "fechaCreacion": "2013-09-02T11:42:51.85",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_con_detalle_registros2",
+          "fechaCreacion": "2009-10-21T13:05:54.403",
+          "fechaModificacion": "2018-01-09T14:52:16.213",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_con_registros",
+          "fechaCreacion": "2009-10-21T13:05:54.48",
+          "fechaModificacion": "2018-01-09T14:52:16.213",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_balance_Cliente",
+          "fechaCreacion": "2018-04-27T20:12:06.8",
+          "fechaModificacion": "2018-04-27T20:12:06.8",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_chequesFuturos",
+          "fechaCreacion": "2009-10-21T13:05:54.78",
+          "fechaModificacion": "2018-01-09T14:52:16.213",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_clientes",
+          "fechaCreacion": "2009-10-21T13:05:55.013",
+          "fechaModificacion": "2018-01-09T14:52:16.213",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_CXC_COBROS",
+          "fechaCreacion": "2009-10-21T13:05:52.39",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_CXC_CUENTAS_COBRAR",
+          "fechaCreacion": "2009-10-21T13:05:52.48",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_cuentas_Cobrar2",
+          "fechaCreacion": "2009-10-21T13:05:55.17",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_cuentas_Cobrar3",
+          "fechaCreacion": "2009-10-21T13:05:55.247",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_debcre",
+          "fechaCreacion": "2013-09-02T11:36:55.183",
+          "fechaModificacion": "2018-01-09T14:52:16.257",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_detalle_chequesFuturos",
+          "fechaCreacion": "2009-10-21T13:05:55.513",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_OtrosIngresos",
+          "fechaCreacion": "2009-10-21T13:05:54.56",
+          "fechaModificacion": "2018-01-09T14:52:16.213",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxc_registros_facturas",
+          "fechaCreacion": "2009-10-21T13:05:55.747",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_Cxc_Reporte_Clientes",
+          "fechaCreacion": "2009-10-21T13:05:52.747",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfciudades",
+          "fechaCreacion": "2009-10-21T13:05:55.903",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfclientes",
+          "fechaCreacion": "2009-10-21T13:05:55.98",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfcondiciones",
+          "fechaCreacion": "2009-10-21T13:05:56.123",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cxcdbfmunicipios",
+          "fechaCreacion": "2026-03-14T08:05:59.097",
+          "fechaModificacion": "2026-03-14T08:06:08.853",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfpais",
+          "fechaCreacion": "2026-03-14T08:05:59.093",
+          "fechaModificacion": "2026-03-14T08:06:08.85",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cxcdbfprovincias",
+          "fechaCreacion": "2026-03-14T08:05:59.097",
+          "fechaModificacion": "2026-03-14T08:06:08.853",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cxcdbfregiones",
+          "fechaCreacion": "2026-03-14T08:05:59.093",
+          "fechaModificacion": "2026-03-14T08:06:08.853",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbfrutas",
+          "fechaCreacion": "2009-10-21T13:05:56.2",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_CxcdbfSectores",
+          "fechaCreacion": "2026-03-14T08:05:59.097",
+          "fechaModificacion": "2026-03-14T08:06:08.853",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxcdbftipos",
+          "fechaCreacion": "2009-10-21T13:05:56.327",
+          "fechaModificacion": "2018-01-09T14:52:16.217",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_cxp_cuentas_Pagar",
+          "fechaCreacion": "2013-09-02T11:36:55.133",
+          "fechaModificacion": "2018-01-09T14:52:16.253",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_cxp",
+          "fechaCreacion": "2018-04-27T20:12:06.77",
+          "fechaModificacion": "2018-04-27T20:12:06.77",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_debcre",
+          "fechaCreacion": "2013-09-02T11:36:55.15",
+          "fechaModificacion": "2018-01-09T14:52:16.257",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_detalle_DebCre",
+          "fechaCreacion": "2018-04-27T20:12:06.807",
+          "fechaModificacion": "2018-04-27T20:12:06.807",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_detalle_Pagos",
+          "fechaCreacion": "2018-04-27T20:12:06.773",
+          "fechaModificacion": "2018-04-27T20:12:06.773",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_egresos",
+          "fechaCreacion": "2009-10-21T13:05:56.73",
+          "fechaModificacion": "2018-01-09T14:52:16.24",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_cxp_pagos",
+          "fechaCreacion": "2013-09-02T11:36:55.167",
+          "fechaModificacion": "2018-01-09T14:52:16.257",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_CXP_REGISTROS_FACTURAS",
+          "fechaCreacion": "2018-04-27T20:12:06.767",
+          "fechaModificacion": "2018-04-27T20:12:06.767",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_cxp_suplidores",
+          "fechaCreacion": "2009-10-21T13:05:53.17",
+          "fechaModificacion": "2018-01-09T14:52:16.263",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_cxpdbfretenciones",
+          "fechaCreacion": "2018-04-27T20:12:06.77",
+          "fechaModificacion": "2018-04-27T20:12:06.77",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_ajustes",
+          "fechaCreacion": "2009-10-21T13:05:57.123",
+          "fechaModificacion": "2018-01-09T14:52:16.24",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_cotizaciones",
+          "fechaCreacion": "2009-10-21T13:05:57.28",
+          "fechaModificacion": "2018-01-09T14:52:16.243",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_det_Terminales",
+          "fechaCreacion": "2009-10-21T13:05:57.403",
+          "fechaModificacion": "2018-01-09T14:52:16.243",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_ajustes",
+          "fechaCreacion": "2009-10-21T13:05:57.48",
+          "fechaModificacion": "2018-01-09T14:52:16.243",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_compras",
+          "fechaCreacion": "2009-10-21T13:05:57.623",
+          "fechaModificacion": "2018-01-09T14:52:16.243",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_cotizaciones",
+          "fechaCreacion": "2009-10-21T13:05:57.7",
+          "fechaModificacion": "2018-01-09T14:52:16.243",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_dev_ventas",
+          "fechaCreacion": "2009-10-21T13:05:57.89",
+          "fechaModificacion": "2018-01-09T14:52:16.243",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_ordenes",
+          "fechaCreacion": "2009-10-21T13:05:57.967",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_detalle_pedidos",
+          "fechaCreacion": "2009-10-21T13:05:58.077",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Inv_detalle_Ventas",
+          "fechaCreacion": "2009-10-21T13:05:53.56",
+          "fechaModificacion": "2018-01-09T14:52:16.21",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_dev_Compras",
+          "fechaCreacion": "2018-04-27T20:12:06.78",
+          "fechaModificacion": "2018-04-27T20:12:06.78",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_dev_ventas",
+          "fechaCreacion": "2013-09-02T11:36:55.197",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_inventario_fecha",
+          "fechaCreacion": "2022-07-19T10:21:05.513",
+          "fechaModificacion": "2022-07-19T10:21:05.513",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_Inventarios",
+          "fechaCreacion": "2011-04-17T14:08:46.18",
+          "fechaModificacion": "2018-01-09T14:52:16.253",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_movimiento_compras",
+          "fechaCreacion": "2009-10-21T13:05:58.263",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_movimiento_ventas",
+          "fechaCreacion": "2009-10-21T13:05:58.34",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_inv_movimientos2",
+          "fechaCreacion": "2011-05-20T10:11:27.67",
+          "fechaModificacion": "2022-10-31T14:09:57.35",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_ordenes",
+          "fechaCreacion": "2009-10-21T13:05:58.42",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_pedidos",
+          "fechaCreacion": "2009-10-21T13:05:58.497",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Inv_Permisos",
+          "fechaCreacion": "2009-10-21T13:05:53.403",
+          "fechaModificacion": "2018-01-09T14:52:16.263",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_INV_PRODUCTOS",
+          "fechaCreacion": "2009-10-21T13:05:52.827",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Inv_terminales",
+          "fechaCreacion": "2009-10-21T13:05:53.937",
+          "fechaModificacion": "2018-01-09T14:52:16.21",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_inv_voucher",
+          "fechaCreacion": "2009-10-21T13:05:58.7",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_invdbfanulacion",
+          "fechaCreacion": "2015-03-27T15:57:46.76",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfdepartamentos",
+          "fechaCreacion": "2009-10-21T13:05:58.81",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfempresas",
+          "fechaCreacion": "2009-10-21T13:05:58.89",
+          "fechaModificacion": "2018-01-09T14:52:16.247",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfmarcas",
+          "fechaCreacion": "2009-10-21T13:05:58.997",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfproductos",
+          "fechaCreacion": "2009-10-21T13:05:59.077",
+          "fechaModificacion": "2024-07-09T08:25:38.59",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfrncdgii",
+          "fechaCreacion": "2018-01-18T14:47:08.907",
+          "fechaModificacion": "2018-01-18T14:47:08.907",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfsql",
+          "fechaCreacion": "2009-10-21T13:05:59.187",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfsucursal",
+          "fechaCreacion": "2018-04-27T20:12:06.763",
+          "fechaModificacion": "2018-04-27T20:12:06.763",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_invdbfunidades",
+          "fechaCreacion": "2009-10-21T13:05:59.263",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_ncf_606",
+          "fechaCreacion": "2018-04-27T20:12:06.77",
+          "fechaModificacion": "2018-04-27T20:12:06.77",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_ncf_detalle_608",
+          "fechaCreacion": "2015-03-27T15:57:46.79",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "View_ncf608",
+          "fechaCreacion": "2015-03-27T15:57:46.807",
+          "fechaModificacion": "2018-01-09T14:52:16.26",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_debcre_Variables",
+          "fechaCreacion": "2009-10-21T13:05:59.42",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_debcrefijos",
+          "fechaCreacion": "2009-10-21T13:05:59.497",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_det_permisos",
+          "fechaCreacion": "2009-10-21T13:05:59.577",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_detalle_registros",
+          "fechaCreacion": "2009-10-21T13:05:59.653",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_empleados",
+          "fechaCreacion": "2009-10-21T13:05:59.73",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_Nom_nomdbfPrestamos",
+          "fechaCreacion": "2009-10-21T13:05:54.013",
+          "fechaModificacion": "2018-01-09T14:52:16.21",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_nomina",
+          "fechaCreacion": "2009-10-21T13:05:59.81",
+          "fechaModificacion": "2018-01-09T14:52:16.25",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "view_nom_registros",
+          "fechaCreacion": "2009-10-21T13:05:59.89",
+          "fechaModificacion": "2018-01-09T14:52:16.253",
+          "estaCifrada": false
+        },
+        {
+          "esquema": "dbo",
+          "nombre": "VIEW_NotaDebCre",
+          "fechaCreacion": "2009-10-21T13:05:52.92",
+          "fechaModificacion": "2018-01-09T14:52:16.263",
+          "estaCifrada": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+@DukeERP.Api_HostAddress = http://localhost:5030
+
+GET {{DukeERP.Api_HostAddress}}/employees/users
+Accept: application/json
+
+###

@@ -1,0 +1,12 @@
+{
+  "source": "LocalDB error.log, only numeric authentication diagnostics; raw log/login identities excluded",
+  "latest": [
+    {
+      "timestamp": "2026-10-17 17:18:40.88",
+      "error": 18456,
+      "severity": 14,
+      "state": 5
+    }
+  ],
+  "reasonCategory": "login_name_not_found"
+}

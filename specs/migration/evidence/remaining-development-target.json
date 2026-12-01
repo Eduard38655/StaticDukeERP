@@ -1,0 +1,26 @@
+﻿{
+    "checkedUtc":  "2026-10-17T21:18:35.0317452Z",
+    "source":  "Development Duke connection, catalog SELECTs only; no business procedures or application authentication",
+    "settingsPath":  "src/Presentation/Api/DukeERP.Api/appsettings.Development.json",
+    "server":  "(localdb)\\MSSQLLocalDB",
+    "database":  "duke",
+    "available":  false,
+    "columns":  [
+
+                ],
+    "modules":  [
+
+                ],
+    "parameters":  [
+
+                   ],
+    "dependencies":  [
+
+                     ],
+    "errorType":  "System.Management.Automation.MethodInvocationException",
+    "innerErrorType":  "System.Data.SqlClient.SqlException",
+    "sqlErrorNumbers":  [
+                            18456
+                        ],
+    "limitation":  "Configured target metadata could not be verified; no connection settings changed."
+}

@@ -1,0 +1,292 @@
+{
+  "scenarios": [
+    {
+      "case": "pagination",
+      "visible": 3,
+      "numbers": [
+        "Ver detalle OCQA0021",
+        "Ver detalle OCQA0022",
+        "Ver detalle OCQA0023"
+      ]
+    },
+    {
+      "case": "searchResetsPage",
+      "query": {
+        "method": "GET",
+        "path": "/api/purchasing/orders",
+        "search": "?search=OCQA0023&page=1&pageSize=20",
+        "synthetic": true
+      },
+      "value": "OCQA0023"
+    },
+    {
+      "case": "filterRetainedAfterDetail",
+      "value": "OCQA0023",
+      "count": 1
+    },
+    {
+      "case": "list503",
+      "alert": "No se pudo cargar la consulta. Reintenta.\n\nReintentar consulta"
+    },
+    {
+      "case": "listRetry",
+      "count": 20
+    },
+    {
+      "case": "empty",
+      "text": "No hay documentos para estos filtros."
+    },
+    {
+      "case": "detail404",
+      "alert": "No se encontró el documento.\n\nReintentar detalle"
+    },
+    {
+      "case": "detailRetry404",
+      "loaded": true
+    },
+    {
+      "case": "detail409",
+      "alert": "El número identifica varios documentos. No se puede mostrar un detalle inequívoco.\n\nReintentar detalle"
+    },
+    {
+      "case": "detailRetry409",
+      "loaded": true
+    },
+    {
+      "case": "loading",
+      "status": "Cargando documentos…",
+      "refreshDisabled": true
+    },
+    {
+      "case": "invalidDateRange",
+      "alert": "La fecha desde debe ser anterior o igual a la fecha hasta.",
+      "commercialRequestsAdded": 0
+    },
+    {
+      "case": "methods",
+      "commercialNonGets": []
+    }
+  ],
+  "permissions": [
+    {
+      "code": 12,
+      "route": "/inventario/ordenes-compra",
+      "heading": "Órdenes de compra",
+      "links": [
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/ordenes-compra",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/ordenes-compra",
+          "text": "Órdenes de compra"
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/ordenes-compra",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/ordenes-compra",
+          "text": "Órdenes de compra"
+        }
+      ],
+      "body": "QS\nQA SIN SQL\n\nINVENTARIO · CONSULTAS\n\nÓrdenes de compra\n\nConsulta las órdenes guardadas, sus suplidores y el detalle de",
+      "viewport": [
+        1200,
+        509
+      ]
+    },
+    {
+      "code": 13,
+      "route": "/inventario/compras",
+      "heading": "Compras",
+      "links": [
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/compras",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/compras",
+          "text": "Compras"
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/compras",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/compras",
+          "text": "Compras"
+        }
+      ],
+      "body": "QS\nQA SIN SQL\n\nINVENTARIO · CONSULTAS\n\nCompras\n\nBusca compras registradas y revisa sus documentos, productos e importes.",
+      "viewport": [
+        1200,
+        509
+      ]
+    },
+    {
+      "code": 14,
+      "route": "/inventario/devoluciones-compra",
+      "heading": "Devoluciones de compras",
+      "links": [
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/devoluciones-compra",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/devoluciones-compra",
+          "text": "Devoluciones de compras"
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/devoluciones-compra",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/devoluciones-compra",
+          "text": "Devoluciones de compras"
+        }
+      ],
+      "body": "QS\nQA SIN SQL\n\nINVENTARIO · CONSULTAS\n\nDevoluciones de compras\n\nConsulta las devoluciones registradas y sus compras de o",
+      "viewport": [
+        1200,
+        509
+      ]
+    },
+    {
+      "code": 15,
+      "route": "/inventario/inventario-inicial",
+      "heading": "Inventario inicial",
+      "links": [
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/inventario-inicial",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/inventario-inicial",
+          "text": "Inventario inicial"
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/inventario-inicial",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/inventario-inicial",
+          "text": "Inventario inicial"
+        }
+      ],
+      "body": "QS\nQA SIN SQL\n\nINVENTARIO · CONSULTAS\n\nInventario inicial\n\nRevisa los documentos de apertura, sus almacenes y cantidades",
+      "viewport": [
+        1200,
+        509
+      ]
+    },
+    {
+      "code": 101,
+      "route": "/inventario/cuadre-caja",
+      "heading": "Cuadre de caja",
+      "links": [
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/cuadre-caja",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/cuadre-caja",
+          "text": "Cuadre de caja"
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": ""
+        },
+        {
+          "href": "/inventario/cuadre-caja",
+          "text": ""
+        },
+        {
+          "href": "/inventario/prefactura",
+          "text": "Prefactura"
+        },
+        {
+          "href": "/inventario/cuadre-caja",
+          "text": "Cuadre de caja"
+        }
+      ],
+      "body": "QS\nQA SIN SQL\n\nCAJA\n\nCuadre de caja\n\nConsulta los cuadres guardados, sus importes y documentos asociados.\n\nActualizar\n\nC",
+      "viewport": [
+        1200,
+        509
+      ]
+    }
+  ]
+}

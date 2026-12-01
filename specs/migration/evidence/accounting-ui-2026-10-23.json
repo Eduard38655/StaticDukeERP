@@ -1,0 +1,597 @@
+{
+  "checkedUtc": "2026-10-23T13:24:06.230Z",
+  "syntheticOnly": true,
+  "sql": false,
+  "browser": "Microsoft Edge headless; CDP via Node WebSocket",
+  "checks": [
+    {
+      "label": "loaded-390x844",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Catálogo de cuentas",
+        "Tipos de asiento",
+        "Períodos contables",
+        "Diario general"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 156,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 156,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nCatálogo de cuentas\n\n2 cuentas activas\n\nCÓDIGO\tDESCRIPCIÓN\tNIVEL\n110101000001\tEFECTIVO SINTÉTICO QA\t4\n410101000001\tINGRESOS SINTÉTICOS QA\t4\nTipos de asiento\n\n1 tipos configurados\n\nCÓDIGO\tDESCRIPCIÓN\nDG\tDIARIO GENERAL QA\nPeríodos contables\n\n2 períodos registrados\n\nAÑO\tMES\tDESDE\tHASTA\tESTADO\n2026\tSEPTIEMBRE QA\t1 sept 2026\t30 sept 2026\tCerrado\n2026\tOCTUBRE QA\t1 oct 2026\t31 oct 2026\tActivo\nDiario general\n\n1 asientos en el rango seleccionado\n\nDESDE\nHASTA\nJQA0000001\n1 oct 2026\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\nASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\nRegistrado\nCUENTA\tDÉBITO\tCRÉDITO\n110101000001\t1,234,567.89\t0.00\n410101000001\t0.00\t1,234,567.89\nTotal\t1,234,567.89\t1,234,567.89",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-types",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-types",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "loaded-768x1024",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Catálogo de cuentas",
+        "Tipos de asiento",
+        "Períodos contables",
+        "Diario general"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nCatálogo de cuentas\n\n2 cuentas activas\n\nCÓDIGO\tDESCRIPCIÓN\tNIVEL\n110101000001\tEFECTIVO SINTÉTICO QA\t4\n410101000001\tINGRESOS SINTÉTICOS QA\t4\nTipos de asiento\n\n1 tipos configurados\n\nCÓDIGO\tDESCRIPCIÓN\nDG\tDIARIO GENERAL QA\nPeríodos contables\n\n2 períodos registrados\n\nAÑO\tMES\tDESDE\tHASTA\tESTADO\n2026\tSEPTIEMBRE QA\t1 sept 2026\t30 sept 2026\tCerrado\n2026\tOCTUBRE QA\t1 oct 2026\t31 oct 2026\tActivo\nDiario general\n\n1 asientos en el rango seleccionado\n\nDESDE\nHASTA\nJQA0000001\n1 oct 2026\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\nASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\nRegistrado\nCUENTA\tDÉBITO\tCRÉDITO\n110101000001\t1,234,567.89\t0.00\n410101000001\t0.00\t1,234,567.89\nTotal\t1,234,567.89\t1,234,567.89",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-types",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-types",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "loaded-1440x900",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Catálogo de cuentas",
+        "Tipos de asiento",
+        "Períodos contables",
+        "Diario general"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nCatálogo de cuentas\n\n2 cuentas activas\n\nCÓDIGO\tDESCRIPCIÓN\tNIVEL\n110101000001\tEFECTIVO SINTÉTICO QA\t4\n410101000001\tINGRESOS SINTÉTICOS QA\t4\nTipos de asiento\n\n1 tipos configurados\n\nCÓDIGO\tDESCRIPCIÓN\nDG\tDIARIO GENERAL QA\nPeríodos contables\n\n2 períodos registrados\n\nAÑO\tMES\tDESDE\tHASTA\tESTADO\n2026\tSEPTIEMBRE QA\t1 sept 2026\t30 sept 2026\tCerrado\n2026\tOCTUBRE QA\t1 oct 2026\t31 oct 2026\tActivo\nDiario general\n\n1 asientos en el rango seleccionado\n\nDESDE\nHASTA\nJQA0000001\n1 oct 2026\nREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\nASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\nRegistrado\nCUENTA\tDÉBITO\tCRÉDITO\n110101000001\t1,234,567.89\t0.00\n410101000001\t0.00\t1,234,567.89\nTotal\t1,234,567.89\t1,234,567.89",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-types",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/entry-types",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/periods",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "catalog-permission-only",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Catálogo de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nCatálogo de cuentas\n\n2 cuentas activas\n\nCÓDIGO\tDESCRIPCIÓN\tNIVEL\n110101000001\tEFECTIVO SINTÉTICO QA\t4\n410101000001\tINGRESOS SINTÉTICOS QA\t4",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "journal-empty",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Diario general"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nDiario general\n\n0 asientos en el rango seleccionado\n\nDESDE\nHASTA\n\nNo hay asientos registrados en el rango seleccionado.",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "journal-error",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Diario general"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [
+        "No se pudo cargar el diario general."
+      ],
+      "dateControls": [
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nDiario general\n\n0 asientos en el rango seleccionado\n\nDESDE\nHASTA\n\nNo se pudo cargar el diario general.",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "catalog-invalid-response",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Catálogo de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nCatálogo de cuentas\n\n0 cuentas activas\n\nCÓDIGO\tDESCRIPCIÓN\tNIVEL\nNo se pudo cargar el catálogo de cuentas.",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/accounts",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "journal-loading",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Diario general"
+      ],
+      "dates": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "alerts": [],
+      "dateControls": [
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        },
+        {
+          "width": 145,
+          "height": 44,
+          "invalid": "false"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nDiario general\n\nCargando…\n\nDESDE\nHASTA",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "journal-invalid-range",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bodyOverflow": false,
+      "title": "Contabilidad general",
+      "sections": [
+        "Diario general"
+      ],
+      "dates": [
+        "2026-12-31",
+        "2026-10-31"
+      ],
+      "alerts": [
+        "La fecha Desde no puede ser mayor que Hasta."
+      ],
+      "dateControls": [
+        {
+          "width": 156,
+          "height": 44,
+          "invalid": "true"
+        },
+        {
+          "width": 156,
+          "height": 44,
+          "invalid": "true"
+        }
+      ],
+      "bodyText": "FINANCIERO\n\nContabilidad general\n\nConsulta cuentas, períodos contables y el diario general de DukeERP.\n\nActualizar\nDiario general\n\nRevisa el rango de fechas.\n\nDESDE\nHASTA\n\nLa fecha Desde no puede ser mayor que Hasta.",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/journal-entries",
+          "search": "?desde=2026-10-01&hasta=2026-10-31",
+          "synthetic": true
+        }
+      ]
+    }
+  ],
+  "status": "completed"
+}

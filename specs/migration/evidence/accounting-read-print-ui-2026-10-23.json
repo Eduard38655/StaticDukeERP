@@ -1,0 +1,77 @@
+{
+  "checkedUtc": "2026-10-23T18:04:07.193Z",
+  "syntheticOnly": true,
+  "sql": false,
+  "browser": "Microsoft Edge headless; CDP via Node WebSocket",
+  "checks": [
+    {
+      "label": "print-catalog",
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "sections": [
+        "Catálogo de cuentas"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\nVolver a contabilidad\nImprimir / Guardar PDF\nCatálogo de cuentas · Impresión\n\nDUKEERP · CONTABILIDAD\n\nCatálogo de cuentas\n\nIncluye cuentas inactivas · 2 cuentas\n\nCUENTA\tDESCRIPCIÓN\tCONTROL\tNIVEL\tGRUPO\tTIPO\tNATURALEZA\tESTADO\n110101000001\tEFECTIVO SINTÉTICO QA\t1101\t4\t1\tA\tDEB\tActiva\n410101000001\tINGRESOS SINTÉTICOS QA\t4101\t4\t4\tA\tCRE\tActiva",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/reports/catalog",
+          "search": "?search=&includeInactive=true",
+          "synthetic": true
+        }
+      ]
+    },
+    {
+      "label": "print-journal",
+      "width": 1440,
+      "height": 1000,
+      "scrollWidth": 1440,
+      "bodyOverflow": false,
+      "sections": [
+        "Diario general"
+      ],
+      "dates": [],
+      "alerts": [],
+      "dateControls": [],
+      "bodyText": "QS\nQA SIN SQL\nVolver a contabilidad\nImprimir / Guardar PDF\nDiario general · Impresión\n\nMáximo 50 entradas. Si supera el límite o los datos cambian durante la consulta, vuelve a contabilidad y ajusta los filtros antes de intentarlo de nuevo.\n\nDUKEERP · CONTABILIDAD\n\nDiario general\n\nDesde 1 oct 2026 hasta 31 oct 2026 · 2 entradas\n\nEstado: todos\n\nGenerado: 23/10/2026, 2:04:10 p. m.\n\nDG · JQA0000001 · 1 oct 2026\n\nReferencia: REFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQAREFERENCIASINTETICAQA\n\nASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICAASIENTOSINSQLEVIDENCIASINTETICA\n\nConcepto adicional sintético\n\nLos totales guardados no coinciden con la suma de las líneas. Se muestran ambos valores sin modificarlos.\nAlgunas cuentas están ausentes o repetidas en el catálogo; se conservan sus líneas.\nCUENTA / DESCRIPCIÓN\tDÉBITO\tCRÉDITO\n110101000001\n\nDescripción no disponible\n\n\t1,234,566.89\t0.00\n410101000001\n\nINGRESOS SINTÉTICOS QA\n\n\t0.00\t1,234,567.89\nTotales de renglones\t1,234,566.89\t1,234,567.89\nTotales guardados de cabecera\t1,234,567.89\t1,234,567.89\nDG · JQA0000002 · 2 oct 2026\n\nReferencia: QA\n\nEntrada sintética QA\n\nConcepto adicional sintético\n\nENTRADA ANULADA\n\nLos totales guardados no coinciden con la suma de las líneas. Se muestran ambos valores sin modificarlos.\nAlgunas cuentas están ausentes o repetidas en el catálogo; se conservan sus líneas.\nCUENTA / DESCRIPCIÓN\tDÉBITO\tCRÉDITO\n110101000001\n\nDescripción no disponible\n\n\t1,234,566.89\t0.00\n410101000001\n\nINGRESOS SINTÉTICOS QA\n\n\t0.00\t1,234,567.89\nTotales de renglones\t1,234,566.89\t1,234,567.89\nTotales guardados de cabecera\t1,234,567.89\t1,234,567.89\nTotales generales · Entradas activas\n\nSuma de los renglones de las entradas activas del reporte. Las anuladas se presentan sin contribuir a estos totales.\n\nDébitos\n1,234,566.89\nCréditos\n1,234,567.89",
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/users/session",
+          "search": "",
+          "synthetic": true
+        },
+        {
+          "method": "GET",
+          "path": "/api/accounting/reports/journal",
+          "search": "?from=2026-10-01&to=2026-10-31&status=all",
+          "synthetic": true
+        }
+      ]
+    }
+  ],
+  "status": "completed"
+}

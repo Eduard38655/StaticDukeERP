@@ -1,0 +1,895 @@
+{
+  "collected_utc": "2026-10-17T18:50:04.050211+00:00",
+  "source": "Catalog SELECTs via sqlcmd integrated authentication after current MCP discovery; no procedure executed",
+  "connection_alias": "Duke",
+  "database": "duke",
+  "server": "L",
+  "definitions": [
+    {
+      "schema_name": "dbo",
+      "name": "pa_Inv_compras",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\n-- =============================================\r\n-- Author:\t\tSPS\r\n-- Creado date: 9 oct 2023\r\n-- Description:\tcrear y modificar las facturas \r\n\r\n-- Falta\r\n\t--- actualizar costo de los productos\r\n\t--- si se compra y el producto esta nulo activarlo\r\n\r\n\r\n-- Actualizaciones\t\t\tdescripción\t\t\t\t\t\t\t\t\t\t\r\n-- 30-04-2025\t\t\t\tProcedimiento de compras actualizado para incluir validación y registro de eNCF según normativa DGII.\r\n-- 01-05-2025\t\t\t    Secuencia para los ncf Electronicos\r\n--\t\t\t\t\t\t\tconfiguracion 95300 (no afecta cxp)\r\n-- =============================================\r\nCREATE            PROCEDURE [dbo].[pa_Inv_compras]\r\n\r\n\t\t@cDetalle_xml\t\t\tXML\t\t\t\t,\r\n\t\t@Contabilidad_xml\t\tXML\t\t\t\t,\r\n\t\t@OrdenCompra_xml\t\tXML\t\t\t\t\r\n\r\n\r\n----WITH ENCRYPTION\r\n\r\nAS\r\n\r\nSET NOCOUNT ON\t;\r\n\r\nDECLARE\t\t@cNumfac\t\t\t\tnvarchar(10)\t\t\t\t\t\t\t,\r\n\t\t\t@cProceso\t\t\t\tnvarchar(15)\t\t\t\t\t\t\t,\r\n\t\t\t@Numero_entrada\t\t\tvarchar(10)\t\t= ''\t\t\t\t\t,\r\n\t\t\t@Codtra\t\t\t\t\tvarchar(10)\t\t\t\t\t\t\t\t,\r\n\t\t\t@Orden_compra\t\t\tvarchar(10)\t\t= ''\t\t\t\t\t,\t\t\r\n\t\t\t@csecuencia_ncf\t\t\tvarchar(19)\t\t= ''\t\t\t\t\t,\t\t\r\n\r\n\t\t\t@Tipo_entrada\t\t\tvarchar(2)\t\t\t\t\t\t\t\t,\r\n\t\t\t@Tipo_ncf\t\t\t\tvarchar(2)\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Fecfac\t\t\t\t\tdate\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Vencimiento_ncf\t\tdate\t\t\t= '' \t\t\t\t\t,\r\n\t\t\t\r\n\t\t\t@cHora\t\t\t\t\tnvarchar(10)\t= CONVERT(nvarchar, GETDATE(), 108) \t,\r\n\t\t\t@Nomsup\t\t\t\t\tnvarchar(100)\t\t\t\t\t\t\t,\r\n\t\t\t@cProceso_contabiliad\tvarchar(20)\t\t= 'INSERTAR'\t\t\t,\t--'INSERTAR' , 'MODIFICAR'\r\n\t\t\t@Ncffac\t\t\t\t\tvarchar(19)\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Codsup\t\t\t\t\tint\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Credito\t\t\t\ttinyint\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Sucursal\t\t\t\ttinyint\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Tipo_Itbis\t\t\t\ttinyint\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Codusu\t\t\t\t\tsmallint\t\t\t\t\t\t\t\t,\r\n\t\t\t@Moneda\t\t\t\t\ttinyint\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Almacen\t\t\t\ttinyint\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@NoAfectaInventario\t\ttinyint\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Generarncf_informal\ttinyint\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@nAfecta_cxp\t\t\tint\t\t\t\t\t\t \t\t\t\t,\r\n\t\t\t@nTotal\t\t\t\t\tnumeric(18,2)\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@nNulo\t\t\t\t\tbit = 0\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@lError\t\t\t\t\tbit\t\t\t\t\t= 'false' \t\t\t,\r\n\t\t\t@cMensajesError\t\t\tnvarchar(MAX)\t\t= '' \t\t\t\t,\r\n\t\t\t@cfecha_registro\t\tdatetime\t\t\t= GETDATE()\t\t\t;\r\n\r\n\r\n\r\n\r\n\r\n-------- Extraer el número del xml\r\nSELECT\t  @cNumfac\t\t\t\t\t= T.Item.query('Numfac').value('.','nvarchar(10)')  \r\n\t\t, @cProceso\t\t\t\t\t= T.Item.query('Proceso').value('.','varchar(15)')  \r\n\t\t, @Tipo_ncf\t\t\t\t\t= T.Item.query('Tipo_ncf').value('.','varchar(2)')  \r\n\t\t, @Nomsup\t\t\t\t\t= T.Item.query('Nomsup').value('.','varchar(100)')  \r\n\t\t, @Codtra\t\t\t\t\t= T.Item.query('Codtra').value('.','nvarchar(10)') \r\n\t\t, @csecuencia_ncf\t\t\t= T.Item.query('Ncffac').value('.','nvarchar(19)') \r\n\t\t, @Orden_compra\t\t\t\t= T.Item.query('Ordfac').value('.','nvarchar(15)') \r\n\r\n\t\t, @Fecfac\t\t\t\t\t= T.Item.query('Fecfac').value('.','date')  \r\n\r\n\t\t, @Codsup\t\t\t\t\t= T.Item.query('Codsup').value('.','int')  \r\n\t\t, @Codusu\t\t\t\t\t= T.Item.query('Codusu').value('.','smallint')\r\n\t\t, @Tipo_Itbis\t\t\t\t= T.Item.query('Tipitb').value('.','tinyint')\r\n\t\t, @Credito\t\t\t\t\t= T.Item.query('Tipfac').value('.','tinyint')\r\n\t\t, @Sucursal\t\t\t\t\t= T.Item.query('Sucursal').value('.','tinyint')\r\n\t\t, @Moneda\t\t\t\t\t= T.Item.query('Moneda').value('.','tinyint')\r\n\t\t, @Almacen\t\t\t\t\t= T.Item.query('Codalm').value('.','tinyint')\r\n\t\t, @NoAfectaInventario\t\t= T.Item.query('NoAfectaInventario').value('.','tinyint')\r\n\t\t, @Generarncf_informal\t\t= T.Item.query('Generarncf_informal').value('.','tinyint')\r\n\t\t, @nTotal\t\t\t\t\t= T.Item.query('Totfac').value('.','numeric(18,2)')  \r\n\r\nFROM\t@cDetalle_xml.nodes('Encabezado') AS T(Item)\t;\r\n---------------------------------------------------------------------------\r\n\r\n\r\n---- Si estoy modificando y la compra tiene una Entrada de Diario\r\n---- el proceso para contabilidad es MODIFICAR de lo contraro \r\n---- el proceso para contabilidad debe ser INSERTAR\r\nIF @cProceso = 'MODIFICAR' \r\nBEGIN\r\n\tSELECT @Codtra = codtra FROM invdbfcompras where numfac = @cNumfac\r\n\tIF @Codtra <> '' \r\n\t\tSET @cProceso_contabiliad = 'MODIFICAR'\r\n\tELSE\r\n\t\tSET @cProceso_contabiliad = 'INSERTAR'\r\nEND \r\n---------------------------------------------------------------------------\r\n\r\n\r\n\r\n-------- Identifica si tiene ordenes para marcarla como procesada \r\nSELECT  TOP 1  \r\n\t\t@Orden_compra = T.Item.query('Numord').value('.','Varchar(10)')\r\n\r\nFROM\t@OrdenCompra_xml.nodes('Encabezado/Detalle') as T(Item) \r\n---------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n-------- Extraer datos del xml de contabilidad\r\nSELECT\t \r\n\t\t @Numero_entrada\t= T.Item.query('Numreg').value('.','varchar(10)') \r\n\t\t, @Tipo_entrada\t\t= T.Item.query('Codtip').value('.','varchar(2)') \r\nFROM\t@Contabilidad_xml.nodes('Encabezado') AS T(Item)\t;\r\n---------------------------------------------------------------------------\r\n\r\n\r\n\r\n----------------- Validaciones\r\nIF ( @cNumfac = '' or @cNumfac is null ) and ( @cProceso = 'MODIFICAR' ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El número de compra a modificar no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF (@cProceso is null ) or ( @cProceso = '' ) OR (@cProceso <> 'INSERTAR' AND @cProceso <> 'MODIFICAR' ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El proceso a ejecutar (INSERTAR, MODIFICAR) no puede estar en blanco o no es válido.' ;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Fecfac = '' ) or ( @Fecfac IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La fecha de la compra no es válida.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codsup <= 0 ) or ( @Codsup IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del suplidor no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Nomsup = '' ) or ( @Nomsup IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El nombre del suplidor no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codusu = '' ) or ( @Codusu IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del usuario no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\nIF ( @Sucursal = '' ) or ( @Sucursal IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La código de la sucursal no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\nIF ( @Moneda = '' ) or ( @Moneda IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La código de la moneda no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT '' as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n--------- Fin de Validaciones --------------------------------------------\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\r\n\r\n\t\tIF @cProceso = 'INSERTAR' \r\n\t\t\tBEGIN \r\n\t\t\t\t---------------------------------------------------------------------\r\n\t\t\t\t---------- Genero Secuencia \t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t---------------------------------------------------------------------\r\n\t\t\t\tEXECUTE\t[dbo].[pa_gen_genera_secuencia]\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t\t@nidsecuencia\t= 6 \t\t,\t\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t\t@nIdsucursal\t= 1\t\t\t,\t\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t\t@csecuencia\t\t= @cNumfac OUTPUT\t\r\n\r\n\r\n\r\n\t\t\t---------------------------------------------------------------------\r\n\t\t\t---------- Genero Secuencia NCF \t\t\t\t\t\t\t\t\t\t \r\n\t\t\t---------------------------------------------------------------------\r\n\t\t\tIF @Generarncf_informal = 1 \r\n\t\t\t\texec pa_gen_genera_secuencia_ncf\r\n\t\t\t\t\t  @Tipo_ncf\t\t\t\t= @Tipo_ncf\t\r\n\t\t\t\t\t, @Fecha\t\t\t\t= @Fecfac\r\n\t\t\t\t\t, @csecuencia\t\t\t= @csecuencia_ncf\t\tOUTPUT \r\n\t\t\t\t\t, @Vencimiento_ncf\t\t= @Vencimiento_ncf\t\tOUTPUT ;\r\n\t\t\t---------------------------------------------------------------------\r\n\r\n\t\tEND \r\n\r\n\r\n\r\n\r\n\t\tIF @cProceso = 'MODIFICAR' \r\n\t\t\tSET @Numero_entrada = @Codtra \r\n\r\n\r\n\t\t\t--------------- Inserta entrada en contabilidad \r\n\t\t\t------( @Idcatalogo IS NOT NULL ) AND ( @codificacar_registros = 1 )  AND ( @cFecha >= @fecha_inicio_codificacion ) AND @Idcontabilidad=0\r\n\t\t\tIF ( @Tipo_entrada <> '' ) and ( @Tipo_entrada is not null )\r\n\t\t\tBEGIN \r\n\r\n\t\t\t\tEXECUTE pa_con_registros\r\n\t\t\t\t\t@cDetalle_xml\t\t= @Contabilidad_xml\r\n\t\t\t\t\t, @cproceso\t\t\t= @cProceso_contabiliad\t\t\t -- 'INSERTAR', 'MODIFICAR'\t (en mayuscula)\t  \r\n\t\t\t\t\t, @Numero_entrada\t= @Numero_entrada\t\t\tOUTPUT\t\t\t\r\n\t\t\t\t\t, @Fecha\t\t\t= @Fecfac\r\n\t\t\t\t\t, @Referencia\t\t= @cNumfac\r\n\t\t\t\t\t, @Tipo_entrada\t\t= @Tipo_entrada\r\n\t\t\t\t\t, @Concepto\t\t\t= @Nomsup\r\n\t\t\t\t\t, @numero_ncf\t\t= @Ncffac\r\n\t\t\t\t\t, @Concepto2\t\t= @Nomsup\r\n\t\t\t\t\t, @Concepto3\t\t= ''\r\n\r\n\r\n\t\t\tIF ( @Numero_entrada = '' )\r\n\t\t\t\tBEGIN\r\n\t\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\t\tRAISERROR ('No pudo salvar la información en contabilidad.', 16, 1); \r\n\t\t\t\tEND\r\n\t\tEND \r\n\t\t---------------------------------------------------------------------\r\n\r\n\r\n\t\tIF @cProceso = 'INSERTAR' \r\n\t\tBEGIN \r\n\r\n\t\t\t----------Salvando Encabezado -------------------------------------\r\n\t\t\tINSERT INTO Invdbfcompras\r\n\t\t\t\t\t(\r\n\t\t\t\t\t\t\tNumfac, Fecfac, Reffac, Totfac, Totdes, Codsup, Codcon, Tipfac\r\n\t\t\t\t\t\t, Horfac, Venfac, Totitb, Totfle, Codusu, Totcos, Ncffac, Comfac\r\n\t\t\t\t\t\t, Subtot, Nulo, Codtra, Feccan, Notcan, Usucan, Tipitb, Totdev\r\n\t\t\t\t\t\t, Ordfac, Codalm, Sucursal, Totcxp, Codgas, Tasa, Moneda, Cierre\r\n\t\t\t\t\t\t, Sumfle, Confac, Refreg, Fec_Ven_Ncf, totgra, totgraesp, totexe\r\n\t\t\t\t\t\t, fecha_registro, Totalrecargo, Totalisrretenido, Totalitbisretenido\r\n\t\t\t\t\t\t, encf_trackid, encf_estatus, encf_codigo_seguridad, Conduce, Fecrec   \r\n\t\t\t\t\t)\r\n\r\n\t\t\tSELECT \t\t\t  Numfac\t\t\t\t= @cNumfac\r\n\t\t\t\t\t\t\t, Fecfac\t\t\t\t= T.Item.query('Fecfac').value('.','Datetime')\r\n\t\t\t\t\t\t\t, Reffac\t\t\t\t= T.Item.query('Reffac').value('.','nvarchar(15)') \r\n\t\t\t\t\t\t\t, Totfac\t\t\t\t= T.Item.query('Totfac').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Totdes\t\t\t\t= T.Item.query('Totdes').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Codsup\t\t\t\t= T.Item.query('Codsup').value('.','Int')\r\n\t\t\t\t\t\t\t, Codcon\t\t\t\t= T.Item.query('Codcon').value('.','Int')\r\n\t\t\t\t\t\t\t, Tipfac\t\t\t\t= T.Item.query('Tipfac').value('.','Int')\r\n\r\n\t\t\t\t\t\t\t, Horfac\t\t\t\t= @cHora\r\n\t\t\t\t\t\t\t, Venfac\t\t\t\t= T.Item.query('Venfac').value('.','Datetime')\r\n\t\t\t\t\t\t\t, Totitb\t\t\t\t= T.Item.query('Totitb').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Totfle\t\t\t\t= T.Item.query('Totfle').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Codusu\t\t\t\t= T.Item.query('Codusu').value('.','Int')\r\n\t\t\t\t\t\t\t, Totcos\t\t\t\t= T.Item.query('Totcos').value('.','Numeric(18,6)') \r\n\t\t\t\t\t\t\t, Ncffac\t\t\t\t= @csecuencia_ncf\r\n\t\t\t\t\t\t\t, Comfac\t\t\t\t= T.Item.query('Comfac').value('.','nvarchar(200)') \r\n\r\n\t\t\t\t\t\t\t, Subtot\t\t\t\t= T.Item.query('Subtot').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Nulo\t\t\t\t\t= @nNulo\r\n\t\t\t\t\t\t\t, Codtra\t\t\t\t= @Numero_entrada\r\n\t\t\t\t\t\t\t, Feccan\t\t\t\t= T.Item.query('Feccan').value('.','Datetime')\r\n\t\t\t\t\t\t\t, Notcan\t\t\t\t= T.Item.query('Notcan').value('.','nvarchar(100)') \r\n\t\t\t\t\t\t\t, Usucan\t\t\t\t= T.Item.query('Usucan').value('.','Int')\r\n\t\t\t\t\t\t\t, Tipitb\t\t\t\t= T.Item.query('Tipitb').value('.','Int')\r\n\t\t\t\t\t\t\t, Totdev\t\t\t\t= T.Item.query('Totdev').value('.','Numeric(18,2)') \r\n\r\n\t\t\t\t\t\t\t, Ordfac\t\t\t\t= T.Item.query('Ordfac').value('.','nvarchar(15)') \r\n\t\t\t\t\t\t\t, Codalm\t\t\t\t= T.Item.query('Codalm').value('.','Int')\r\n\t\t\t\t\t\t\t, Sucursal\t\t\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t\t\t\t\t\t, Totcxp\t\t\t\t= T.Item.query('Totcxp').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Codgas\t\t\t\t= T.Item.query('Codgas').value('.','Int')\r\n\t\t\t\t\t\t\t, Tasa\t\t\t\t\t= T.Item.query('Tasa').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Moneda\t\t\t\t= T.Item.query('Moneda').value('.','Int')\r\n\t\t\t\t\t\t\t, Cierre\t\t\t\t= T.Item.query('Cierre').value('.','Int')\r\n\r\n\t\t\t\t\t\t\t, Sumfle\t\t\t\t= T.Item.query('Sumfle').value('.','Int')\r\n\t\t\t\t\t\t\t, Confac\t\t\t\t= T.Item.query('Confac').value('.','nvarchar(50)') \r\n\t\t\t\t\t\t\t, Refreg\t\t\t\t= T.Item.query('Refreg').value('.','nvarchar(15)') \r\n\t\t\t\t\t\t\t, Fec_Ven_Ncf\t\t\t= @Vencimiento_ncf\r\n\r\n\t\t\t\t\t\t\t, Totgra\t\t\t\t= T.Item.query('Totgra').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Totgraesp\t\t\t\t= T.Item.query('Totgraesp').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Totexe\t\t\t\t= T.Item.query('Totexe').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, fecha_registro\t\t= getdate()\r\n\t\t\t\t\t\t\t, Totalrecargo\t\t\t= T.Item.query('Totalrecargo').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Totalisrretenido\t\t= T.Item.query('Totalisrretenido').value('.','Numeric(18,2)') \r\n\t\t\t\t\t\t\t, Totalitbisretenido\t= T.Item.query('Totalitbisretenido').value('.','Numeric(18,2)') \r\n\r\n\t\t\t\t\t\t\t, encf_trackid\t\t\t= ''\r\n\t\t\t\t\t\t\t, encf_estatus\t\t\t= ''\r\n\t\t\t\t\t\t\t, encf_codigo_seguridad = ''\r\n\t\t\t\t\t\t\t, Conduce\t\t\t\t= ''\r\n\t\t\t\t\t\t\t, Fecrec\t\t\t\t= T.Item.query('Fecfac').value('.','Datetime')\r\n\r\n\r\n\r\n\t\t\tFROM @cDetalle_xml.nodes('Encabezado') as T(Item)\t;\r\n\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo salvar los datos en el encabezado de compras.', 16, 1);  \r\n\t\t\tEND\r\n\t\tEND\r\n\t\t---------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t----- Reversar compra si esta modificando\r\n\t\tIF @cproceso = 'MODIFICAR'\t\t\r\n\t\tBEGIN \r\n\t\t\t\r\n\t\t\tDECLARE @var_xml xml =\r\n\t\t\t(\r\n\r\n\t\t\t\tSELECT codpro as Codpro, coduni as Coduni, contenido as Cantidad, moncos as Precio\r\n\t\t\t\t\t\t,isnull(tasa_itbis, 0) as Tasa_itbis, Contenido \r\n\t\t\t\tFROM invdbfdetcompras as det \r\n\t\t\t\twhere numfac = @cNumfac\r\n\t\t\t\tFOR XML PATH('Detalle'), ROOT('Encabezado')\r\n\t\t\t)\r\n\r\n\r\n\t\t\t--------------- Reversar Inventario\r\n\t\t\tEXECUTE\tpa_inv_registros\r\n\t\t\t\t\t  @cDetalle_xml\t\t\t= @var_xml\r\n\t\t\t\t\t, @cnumero_documento\t= @cNumfac\r\n\t\t\t\t\t, @cfecha\t\t\t\t= @Fecfac\r\n\t\t\t\t\t, @cDescripcion\t\t\t= @Nomsup\r\n\t\t\t\t\t, @nAlmacen\t\t\t\t= @Almacen\r\n\t\t\t\t\t, @nSucursal\t\t\t= @Sucursal\r\n\t\t\t\t\t, @cTipoDocumento\t\t= 'MODIF. COMPRA'\r\n\t\t\t\t\t, @Entrada_salida\t\t= 2\t\t---- 1 Entrada, 2 = Salida\r\n\t\t\t---------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t\r\n\t\t\t--------- Borra detalle y cxp\r\n\t\t\tDELETE FROM cxpdbfregistros where numreg = @cNumfac\r\n\r\n\t\t\tDELETE FROM Invdbfdetcompras where numfac = @cNumfac\r\n\r\n\r\n\t\t\tUPDATE dbo.Invdbfcompras SET\r\n\t\t\t\t\t  Numfac\t\t\t\t= T.Item.query('Numfac').value('.','nvarchar(10)') \r\n\t\t\t\t\t, Fecfac\t\t\t\t= T.Item.query('Fecfac').value('.','Datetime')\r\n\t\t\t\t\t, Reffac\t\t\t\t= T.Item.query('Reffac').value('.','nvarchar(15)') \r\n\t\t\t\t\t, Totfac\t\t\t\t= T.Item.query('Totfac').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totdes\t\t\t\t= T.Item.query('Totdes').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Codsup\t\t\t\t= T.Item.query('Codsup').value('.','Int')\r\n\t\t\t\t\t, Codcon\t\t\t\t= T.Item.query('Codcon').value('.','Int')\r\n\t\t\t\t\t, Tipfac\t\t\t\t= T.Item.query('Tipfac').value('.','Int')\r\n\t\t\t\t\t, Horfac\t\t\t\t= @cHora\r\n\t\t\t\t\t, Venfac\t\t\t\t= T.Item.query('Venfac').value('.','Datetime')\r\n\t\t\t\t\t, Totitb\t\t\t\t= T.Item.query('Totitb').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totfle\t\t\t\t= T.Item.query('Totfle').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Codusu\t\t\t\t= T.Item.query('Codusu').value('.','Int')\r\n\t\t\t\t\t, Totcos\t\t\t\t= T.Item.query('Totcos').value('.','Numeric(18,6)') \r\n\t\t\t\t\t, Ncffac\t\t\t\t= @csecuencia_ncf\r\n\t\t\t\t\t, Comfac\t\t\t\t= T.Item.query('Comfac').value('.','nvarchar(200)') \r\n\t\t\t\t\t, Subtot\t\t\t\t= T.Item.query('Subtot').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Codtra\t\t\t\t= T.Item.query('Codtra').value('.','nvarchar(10)') \r\n\t\t\t\t\t, Feccan\t\t\t\t= T.Item.query('Feccan').value('.','Datetime')\r\n\t\t\t\t\t, Notcan\t\t\t\t= T.Item.query('Notcan').value('.','nvarchar(100)') \r\n\t\t\t\t\t, Usucan\t\t\t\t= T.Item.query('Usucan').value('.','Int')\r\n\t\t\t\t\t, Tipitb\t\t\t\t= T.Item.query('Tipitb').value('.','Int')\r\n\t\t\t\t\t, Totdev\t\t\t\t= T.Item.query('Totdev').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Ordfac\t\t\t\t= T.Item.query('Ordfac').value('.','nvarchar(15)') \r\n\t\t\t\t\t, Codalm\t\t\t\t= T.Item.query('Codalm').value('.','Int')\r\n\t\t\t\t\t, Sucursal\t\t\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t\t\t\t, Totcxp\t\t\t\t= T.Item.query('Totcxp').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Codgas\t\t\t\t= T.Item.query('Codgas').value('.','Int')\r\n\t\t\t\t\t, Tasa\t\t\t\t\t= T.Item.query('Tasa').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Moneda\t\t\t\t= T.Item.query('Moneda').value('.','Int')\r\n\t\t\t\t\t, Cierre\t\t\t\t= T.Item.query('Cierre').value('.','Int')\r\n\t\t\t\t\t, Sumfle\t\t\t\t= T.Item.query('Sumfle').value('.','Int')\r\n\t\t\t\t\t, Confac\t\t\t\t= T.Item.query('Confac').value('.','nvarchar(50)') \r\n\t\t\t\t\t, Refreg\t\t\t\t= T.Item.query('Refreg').value('.','nvarchar(15)') \r\n\t\t\t\t\t, Totgra\t\t\t\t= T.Item.query('Totgra').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totgraesp\t\t\t\t= T.Item.query('Totgraesp').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totexe\t\t\t\t= T.Item.query('Totexe').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, fecha_registro\t\t= getdate()\r\n\t\t\t\t\t, Totalrecargo\t\t\t= T.Item.query('Totalrecargo').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totalisrretenido\t\t= T.Item.query('Totalisrretenido').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totalitbisretenido\t= T.Item.query('Totalitbisretenido').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Fecrec\t\t\t\t= T.Item.query('Fecfac').value('.','Datetime')\r\n\r\n\t\t\tFROM\t@cDetalle_xml.nodes('Encabezado') AS T(Item)\r\n\r\n\t\t\tWHERE Numfac = @cNumfac\t;\r\n\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo modificar los datos en compras.', 16, 1);  \r\n\t\t\tEND\r\n\t\tEND\r\n\t\t---------------------------------------------------------------------------\r\n\r\n\t\t\r\n\r\n\r\n\r\n\r\n\t\t------------Salvando Detalle -------------------------------------\r\n\t\tINSERT INTO Invdbfdetcompras\r\n\t\t\t( Numfac, Codpro, Cancom, Precom, Mondes, Coduni, Monitb, Moncos\r\n\t\t\t\t, Monimp, Numord, Pordes, Tasa_itbis\r\n\t\t\t\t, Candev, Canent, Contenido, Conuni, Cosdev, Montoitbisretenido, Montoisrretenido\r\n\t\t\t\t, Recargomonto, Recargoporcentaje\r\n\t\t\t)\r\n\t\tSELECT \t  Numfac\t\t= @cNumfac\r\n\t\t\t\t, Codpro\t\t= T.Item.query('Codpro').value('.','Int')\r\n\t\t\t\t, Cancom\t\t= T.Item.query('Cancom').value('.','Numeric(18,2)') \r\n\t\t\t\t, Precom\t\t= T.Item.query('Precom').value('.','Numeric(18,5)') \r\n\t\t\t\t, Mondes\t\t= T.Item.query('Mondes').value('.','Numeric(18,2)') \r\n\t\t\t\t, Coduni\t\t= T.Item.query('Coduni').value('.','Int')\r\n\t\t\t\t, Monitb\t\t= T.Item.query('Monitb').value('.','Numeric(18,2)') \r\n\t\t\t\t, Moncos\t\t= T.Item.query('Moncos').value('.','Numeric(18,6)') \r\n\r\n\t\t\t\t, Monimp\t\t= T.Item.query('Monimp').value('.','Numeric(18,2)') \r\n\t\t\t\t, Numord\t\t= T.Item.query('Numord').value('.','Int')\r\n\t\t\t\t, Pordes\t\t= T.Item.query('Pordes').value('.','Numeric(18,2)') \r\n\t\t\t\t, Tasa_itbis\t= T.Item.query('Tasa_itbis').value('.','Numeric(18,2)') \r\n\t\t\t\t\r\n\t\t\t\t, Candev\t\t= 0\r\n\t\t\t\t, Canent\t\t= T.Item.query('Canent').value('.','Numeric(18,2)') \r\n\t\t\t\t, Contenido\t\t= T.Item.query('Contenido').value('.','Numeric(18,4)') \r\n\t\t\t\t, Conuni\t\t= T.Item.query('Conuni').value('.','Numeric(18,2)') \r\n\t\t\t\t, Cosdev\t\t= 0\r\n\t\t\t\t, Montoitbisretenido\t= T.Item.query('Montoitbisretenido').value('.','Numeric(18,2)')\r\n\t\t\t\t, Montoisrretenido\t\t= T.Item.query('Montoisrretenido').value('.','Numeric(18,2)')\r\n\t\t\t\t, Recargomonto\t\t\t= T.Item.query('Recargomonto').value('.','Numeric(18,2)')\r\n\t\t\t\t, Recargoporcentaje\t\t= T.Item.query('Recargoporcentaje').value('.','Numeric(18,2)')\r\n\t\tFROM @cDetalle_xml.nodes('Encabezado/Detalle') as T(Item)\t;\r\n\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo salvar los datos en el detalle de compras.', 16, 1);  \r\n\t\tEND\r\n\t\t----------------------------------------------------------------------------------------------------------------\r\n\r\n\t\r\n\r\n\r\n\t\t------------Salvando CXP -------------------------------------\r\n\t\tIF @Credito = 1 \r\n\t\tBEGIN \r\n\r\n\t\t\tINSERT INTO cxpdbfregistros\r\n\t\t\t\t\t(\r\n\t\t\t\t\t\tNumreg, Fecreg, Refreg, Codsup, Totreg, Balreg, Ncfreg, Codgas\r\n\t\t\t\t\t, Codtra, Totitb, Horreg, Fecven, Codcon, Notre1, Notre2, Notre3\r\n\t\t\t\t\t, Nulo, Ncfinf, Feccan, Usucan, Notcan, Codusu, Tipreg, Sucursal\r\n\t\t\t\t\t, Totretisr, Totretitb, Codisr, Coditb, Monexe, Tasa, Moneda, Codtipret\r\n\t\t\t\t\t, Servicio_gravado, Servicio_exento, Servicio_isc, Servicio_otros, Servicio_propina, Servicio_itbis, Bienes_gravado, Bienes_exento\r\n\t\t\t\t\t, Bienes_isc, Bienes_otros, Bienes_propina, Bienes_itbis, Itbiscosto, Fecha_registro, Itbis_proporcionalidad\r\n\r\n\t\t\t\t)\r\n\t\t\tSELECT \t  Numreg\t\t\t\t= @cNumfac\r\n\t\t\t\t\t, Fecreg\t\t\t\t= T.Item.query('Fecfac').value('.','Datetime')\r\n\t\t\t\t\t, Refreg\t\t\t\t= T.Item.query('Reffac').value('.','nvarchar(15)') \r\n\t\t\t\t\t, Codsup\t\t\t\t= T.Item.query('Codsup').value('.','Int')\r\n\t\t\t\t\t, Totreg\t\t\t\t= T.Item.query('Totcxp').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Balreg\t\t\t\t= T.Item.query('Totcxp').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Ncfreg\t\t\t\t= T.Item.query('Ncffac').value('.','nvarchar(19)') \r\n\t\t\t\t\t, Codgas\t\t\t\t= T.Item.query('Codgas').value('.','Int')\r\n\r\n\t\t\t\t\t, Codtra\t\t\t\t= @Numero_entrada\r\n\t\t\t\t\t, Totitb\t\t\t\t= T.Item.query('Totitb').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Horreg\t\t\t\t= @cHora\r\n\t\t\t\t\t, Fecven\t\t\t\t= T.Item.query('Venfac').value('.','Datetime')\r\n\t\t\t\t\t, Codcon\t\t\t\t= 1\r\n\t\t\t\t\t, Notre1\t\t\t\t= T.Item.query('Notre1').value('.','nvarchar(75)') \r\n\t\t\t\t\t, Notre2\t\t\t\t= T.Item.query('Notre2').value('.','nvarchar(75)') \r\n\t\t\t\t\t, Notre3\t\t\t\t= T.Item.query('Notre3').value('.','nvarchar(75)') \r\n\r\n\t\t\t\t\t, Nulo\t\t\t\t\t= 0\r\n\t\t\t\t\t, Ncfinf\t\t\t\t= 0\r\n\t\t\t\t\t, Feccan\t\t\t\t= ''\r\n\t\t\t\t\t, Usucan\t\t\t\t= 0\r\n\t\t\t\t\t, Notcan\t\t\t\t= ''\r\n\t\t\t\t\t, Codusu\t\t\t\t= T.Item.query('Codusu').value('.','Int')\r\n\t\t\t\t\t, Tipreg\t\t\t\t= 1\t\t\t\t\t\t\t\t\t\t\t\t--- 1 = Compras, 2 = cxp\r\n\t\t\t\t\t, Sucursal\t\t\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t\t\t\t, Totretisr\t\t\t\t= 0\r\n\t\t\t\t\t, Totretitb\t\t\t\t= 0\r\n\t\t\t\t\t, Codisr\t\t\t\t= 0\r\n\t\t\t\t\t, Coditb\t\t\t\t= 0\r\n\t\t\t\t\t, Monexe\t\t\t\t= 0\r\n\t\t\t\t\t, Tasa\t\t\t\t\t= T.Item.query('Tasa').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Moneda\t\t\t\t= T.Item.query('Moneda').value('.','Int')\r\n\t\t\t\t\t, Codtipret\t\t\t\t= 0\r\n\r\n\t\t\t\t\t, Servicio_gravado\t\t= 0\r\n\t\t\t\t\t, Servicio_exento\t\t= 0\r\n\t\t\t\t\t, Servicio_isc\t\t\t= 0\r\n\t\t\t\t\t, Servicio_otros\t\t= 0\r\n\t\t\t\t\t, Servicio_propina\t\t= 0\r\n\t\t\t\t\t, Servicio_itbis\t\t= 0\r\n\t\t\t\t\t, Bienes_gravado\t\t= T.Item.query('Totfac').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Bienes_exento\t\t\t= 0\r\n\r\n\t\t\t\t\t, Bienes_isc\t\t\t= 0\r\n\t\t\t\t\t, Bienes_otros\t\t\t= 0\r\n\t\t\t\t\t, Bienes_propina\t\t= 0\r\n\t\t\t\t\t, Bienes_itbis\t\t\t= T.Item.query('Totitb').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Itbiscosto\t\t\t= 0\r\n\t\t\t\t\t, Fecha_registro\t\t= @cfecha_registro\r\n\t\t\t\t\t, Itbis_proporcionalidad\t= 0\r\n\r\n\t\t\tFROM @cDetalle_xml.nodes('Encabezado') as T(Item)\t;\r\n\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo salvar los datos cuentas por pagar.', 16, 1);  \r\n\t\t\tEND\r\n\t\tEND \r\n\t\t----------------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\t\r\n\t\t\r\n\r\n\r\n\r\n\t\t--------------- Procedimiento para el control del inventario\r\n\t\tIF @NoAfectaInventario = 0\r\n\t\tBEGIN \r\n\t\t\tEXECUTE\tpa_inv_registros\r\n\t\t\t\t\t  @cDetalle_xml\t\t\t= @cDetalle_xml\r\n\t\t\t\t\t, @cnumero_documento\t= @cNumfac\r\n\t\t\t\t\t, @cfecha\t\t\t\t= @Fecfac\r\n\t\t\t\t\t, @cDescripcion\t\t\t= @Nomsup\r\n\t\t\t\t\t, @nAlmacen\t\t\t\t= @Almacen\r\n\t\t\t\t\t, @nSucursal\t\t\t= @Sucursal\r\n\t\t\t\t\t, @cTipoDocumento\t\t= 'COMPRAS'\r\n\t\t\t\t\t, @Entrada_salida\t\t= 1\t\t---- 1 Entrada, 2 = Salida\r\n\t\tEND \r\n\t\t---------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\r\n\t\t-------- Marcar la orden de compra como procesada \t\r\n\t\tIF @Orden_compra <> '' \r\n\t\tBEGIN \r\n\t\t\tUPDATE ord SET  numcom\t\t= @cNumfac\t,\r\n\t\t\t\t\t\t\testord\t\t= 1\t\t\t,\r\n\t\t\t\t\t\t\tProcesado\t= @cNumfac\r\n\t\t\t\t\t\t\t\r\n\r\n\t\t\tFROM invdbfordenes as ord \r\n\r\n\t\t\tINNER JOIN @OrdenCompra_xml.nodes('Encabezado/Detalle') as T(Item) on \r\n\r\n\t\t\tT.Item.query('Numord').value('.','Varchar(10)')\t\t=\t ord.numord ; \r\n\t\tEND \r\n\t\t--------------------------------------------------------------------------------------------\r\n\t\t\r\n\r\n\r\n\r\n\t\t------------Actualizando el código del suplidor en los productos -------------------------------------\r\n\t\tupdate pro set pro.codsup = @codsup \r\n\t\tfrom view_invdbfproductos as pro\r\n\t\t\tinner join @cDetalle_xml.nodes('Encabezado/Detalle') as T(Item)\ton T.Item.query('Codpro').value('.','Int') = pro.codpro\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo actualizar el último suplidor en los productos.', 16, 1);  \r\n\t\tEND\r\n\t\t--------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\t\t------------Actualizando el costo de los productos -------------------------------------\r\n\t\tUPDATE pro\r\n\t\tSET pro.cospro = T.CostoCalculado\r\n\t\tFROM duke_comun..invdbfproductos AS pro\r\n\t\tINNER JOIN (\r\n\t\t\tSELECT \r\n\t\t\t\tItem.value('(Codpro)[1]', 'Int') AS Codpro,\r\n\t\t\t\tCAST(\r\n\t\t\t\t\tCASE \r\n\t\t\t\t\t\t-- CASO 1: NO ITBIS / CASO 2: ITBIS INCLUIDO\r\n\t\t\t\t\t\tWHEN @Tipo_Itbis IN (1, 2) THEN \r\n\t\t\t\t\t\t\t(Item.value('(Precom)[1]', 'Numeric(18,5)') - \r\n\t\t\t\t\t\t\t(ISNULL(Item.value('(Mondes)[1]', 'Numeric(18,2)'), 0) / NULLIF(Item.value('(Cancom)[1]', 'Numeric(18,2)'), 0)))\r\n\r\n\t\t\t\t\t\t-- CASO 3: ITBIS SUMADO (Precio + ITBIS - Descuento)\r\n\t\t\t\t\t\tWHEN @Tipo_Itbis = 3 THEN \r\n\t\t\t\t\t\t\t((Item.value('(Precom)[1]', 'Numeric(18,5)') * (1 + (ISNULL(Item.value('(Tasa_itbis)[1]', 'Numeric(18,2)'), 0) / 100))) - \r\n\t\t\t\t\t\t\t(ISNULL(Item.value('(Mondes)[1]', 'Numeric(18,2)'), 0) / NULLIF(Item.value('(Cancom)[1]', 'Numeric(18,2)'), 0)))\r\n                \r\n\t\t\t\t\t\tELSE (Item.value('(Precom)[1]', 'Numeric(18,5)') - (ISNULL(Item.value('(Mondes)[1]', 'Numeric(18,2)'), 0) / NULLIF(Item.value('(Cancom)[1]', 'Numeric(18,2)'), 0)))\r\n\t\t\t\t\tEND \r\n\t\t\t\tAS NUMERIC(18,4)) AS CostoCalculado\r\n\t\t\tFROM @cDetalle_xml.nodes('Encabezado/Detalle') AS T(Item)\r\n\t\t) AS T ON pro.codpro = T.Codpro\r\n\t\tWHERE T.CostoCalculado > 0\r\n\t\t--------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tCOMMIT TRANSACTION\t;\r\n\r\n\tSELECT @cNumfac as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tint\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tnvarchar(4000)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tnvarchar(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tint\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\r\n\tSELECT '' as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n\r\n\r\n\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "pa_Inv_compras_cancelacion",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\n-- =============================================\r\n-- Author:\t\tSPS\r\n-- Creado DATE: 21 nov 2024\r\n-- Description:\tMarcar las compras como cancelada \r\n--\t\t\t\t\tdevolver inventario, cxp, contabilidad\r\n--\t\t\t\t\tliberar la orden de compra\r\n--\t\t\t\t\ty salvar la tabla de auditoria de cancelación bitacora \t\t\t\t\r\n\r\n-- Actualizaciones\t\tdescripcion\t\t\t\t\t\t\r\n-- 17-07-2025\t\t\tno permite cancelar compras procesadas (refreg)\r\n-- =============================================\r\n\r\nCreate                                        PROCEDURE [dbo].[pa_Inv_compras_cancelacion]\r\n\r\n\t\t@Numfac\t\t\t\tVARCHAR(10)\t\t\t\t\t\t,\r\n\t\t@Notcan\t\t\t\tVARCHAR(100)\t\t\t\t\t,\r\n\t\t@Feccan\t\t\t\tDATE\t\t\t\t\t\t\t,\r\n\t\t@Usucan\t\t\t\tINT\t\t\t\t\t\t \t\t,\r\n\t\t@Codanu\t\t\t\tTINYINT\t\t\t\t\t\t\t,\r\n\t\t@Sucursal\t\t\tTINYINT\t\t\t\t\t\t\t\r\n\r\n\r\n----WITH ENCRYPTION\r\n\r\nAS\r\n\r\n\r\nSET NOCOUNT ON\t;\r\n\r\n\r\nDECLARE \r\n\t\t\t@cHora\t\t\t\t\t\tVARCHAR(10)\t\t= CONVERT(VARCHAR, GETDATE(), 108) \t\t,\r\n\t\t\t@Codtra\t\t\t\t\t\tVARCHAR(10)\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Nomsup\t\t\t\t\t\tVARCHAR(100)\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Fecha_compra\t\t\t\tDATE\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Tipo_compra\t\t\t\tINT\t\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Codigo_suplidor\t\t\tINT\t\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Moneda\t\t\t\t\t\tINT\t\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@idRegistro_cancelacion\t\tINT\t\t\t\t= 0\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Estatus_periodo_contable\tSMALLINT\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Almacen\t\t\t\t\ttinyint\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Balance_suplidor\t\t\tnumeric(18,2)\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Permiso_fecha_anterior\t\tBIT\t\t\t\t= 'false' \t\t\t\t\t\t\t\t,\r\n\t\t\t@lError\t\t\t\t\t\tBIT\t\t\t\t= 'false' \t\t\t\t\t\t\t\t,\r\n\t\t\t@cMensajesError\t\t\t\tVARCHAR(MAX)\t= '' \t\t\t\t\t\t\t\t\t,\r\n\t\t\t@cfecha_registro\t\t\tDATEtime\t\t= GETDATE()\t\t\t\t\t\t\t\t;\r\n\r\n\r\n\r\n\r\n\r\n--------------- Validaciones\r\nIF ( @Numfac = ''  or @Numfac is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El número de compra no es válido.' + CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Feccan = '' ) or ( @Feccan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'La fecha de cancelación no es válida.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Usucan <= 0 ) or ( @Usucan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El código del usuario que registra la cancelación no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Notcan = '' ) or ( @Notcan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El concepto de cancelación no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Sucursal = '' ) or ( @Sucursal IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El código de la sucursal no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF EXISTS( SELECT Numfac FROM invdbfcompras where Numfac = @Numfac and nulo = 1 )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Esta compra ya está cancelada.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF NOT EXISTS( SELECT Numfac FROM invdbfcompras where Numfac = @Numfac)\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El número de compra no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF NOT EXISTS( SELECT refreg FROM invdbfcompras where Numfac = @Numfac and refreg = '')\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'La compra ya fue procesada.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n------ Validar que el usuario exista \r\nIF NOT EXISTS ( SELECT codemp FROM nomdbfempleados where codemp = @Usucan )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El código del empleado no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n------ Validar si la compra tiene devolución \r\nIF EXISTS ( select top 1 refdev FROM invdbfdevcompras  where refdev = @Numfac and nulo = 0 )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'No puede cancelar la compra por que tiene una devolución aplicada.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n------ Capturar datos de la compra \r\nSELECT\t@Fecha_compra\t\t= com.Fecfac\t,\r\n\t\t@Codigo_suplidor\t= com.Codsup\t,\r\n\t\t@Tipo_compra\t\t= com.tipfac\t,\r\n\t\t@Moneda\t\t\t\t= com.moneda\t,\r\n\t\t@Codtra\t\t\t\t= com.Codtra\t,\r\n\t\t@Nomsup\t\t\t\t= sup.Nomsup\t,\r\n\t\t@Almacen\t\t\t= com.Codalm\r\nFROM invdbfcompras as com\r\n\tinner join cxpdbfsuplidor as sup on com.codsup = sup.codsup \r\nWHERE Numfac = @Numfac\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n------ Validar Periodo contable \r\nSELECT  @Estatus_periodo_contable = dbo.fun_gen_obtener_estatus_periodo_contable( @Fecha_compra)  ; \r\nIF @Estatus_periodo_contable <> 0\r\nBEGIN \r\n\tIF @Estatus_periodo_contable = 1\r\n\tBEGIN \r\n\t\tSET @cMensajesError = @cMensajesError + 'El periodo contable esta cerrado, no se puede cancelar.'\t+ CHAR(13) +\tCHAR(10)\t; \r\n\t\tSET @lError = 'true'  ;\r\n\tEND\r\n\r\n\tIF @Estatus_periodo_contable  = -1 \r\n\tBEGIN \r\n\t\tSET @cMensajesError = @cMensajesError + 'El periodo contable no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\t\tSET @lError = 'true'  ;\r\n\tEND\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n------ Valida permisos para cancelar registros de fechas anteriores \r\nSelect @Permiso_fecha_anterior = Valor FROM nomdbfpermisos2 where CodEmp = @Usucan And Numero = 9\r\n\r\nIF @Permiso_fecha_anterior <> 1 and @Fecha_compra <> convert(VARCHAR, GETDATE()\t, 112)\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'No tiene permisos para cancelar registros de fechas anteriores.' + CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n------ Valida cuando la compra es a crédito y tiene abonos \r\nIF @Tipo_compra = 1 AND EXISTS ( Select numreg FROM cxpdbfregistros where BalReg <> TotReg  and numreg = @Numfac )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Esta compra pago o crédito aplicado, no la puede cancelar.' + CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND \r\n\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT '' as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n------- Fin de Validaciones --------------------------------------------\r\n\r\n\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\r\n\r\n\t\t\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Actualizar el status de la compra como nulo \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tUPDATE invdbfcompras SET \r\n\t\t\t\tNulo\t\t= 1,\r\n\t\t\t\tFecCan\t\t= @Feccan\t,\r\n\t\t\t\tNotCan\t\t= @Notcan\t,\r\n\t\t\t\tUsuCan\t\t= @Usucan\t\r\n\r\n\t\tWHERE\tNumfac\t\t= @Numfac \r\n\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo actualizar el estatus en la tabla de compra.', 16, 1);  \r\n\t\tEND\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Salvar en la tabla de auditoria Bitacora\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tEXECUTE pa_gen_auditoria_cancelacion\r\n\t\t\t\t@idRegistro\t\t\t\t\t= @idRegistro_cancelacion\tOUTPUT\t,\r\n\t\t\t\t@Idusuario \t\t\t\t\t= @Usucan\t\t\t\t\t\t\t,\r\n\t\t\t\t@Idmodulo \t\t\t\t\t= 1\t\t\t\t\t\t\t\t\t,\r\n\t\t\t\t@Proceso \t\t\t\t\t= 'COMPRA'\t\t\t\t\t\t\t,\r\n\t\t\t\t@Funcion\t\t\t\t\t= 'CANCELACION'\t\t\t\t\t\t,\t\t\r\n\t\t\t\t@nota \t\t\t\t\t\t= @Notcan\t\t\t\t\t\t\t,\t\r\n\t\t\t\t@documento \t\t\t\t\t= @Numfac\t\t\t\t\t\t\t,\r\n\t\t\t\t@codigo \t\t\t\t\t= 0\t\t\t\t\t\t\t\t\t;\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Si la compra es a crédito reversar\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tIF @Tipo_compra = 1 \r\n\t\tBEGIN  \r\n\r\n\t\t\tIF @Moneda = 1\t\t----- Balance del suplidor por la moneda\r\n\t\t\tBEGIN \r\n\t\t\t\tEXECUTE [dbo].[pa_cxp_suplidor_balance]\r\n\t\t\t\t\t\t@Codsup\t\t\t= @Codigo_suplidor\t,\r\n\t\t\t\t\t\t@IdMoneda\t\t= @Moneda\t\t\t,\r\n\t\t\t\t\t\t@Balance\t\t= @Balance_suplidor OUTPUT\t; \r\n\t\t\t\t-----------------------------------------------------------\r\n\t\t\t\tUPDATE cxpdbfsuplidor\tset Balsup = @Balance_suplidor Where Codsup = @Codigo_suplidor\r\n\t\t\tEND \r\n\r\n\r\n\t\t\tUPDATE cxpdbfregistros\tSET \r\n\t\t\t\tNulo\t\t= 1\t\t\t,\r\n\t\t\t\tFecCan\t\t= @Feccan\t,\r\n\t\t\t\tNotCan\t\t= @Notcan\t,\r\n\t\t\t\tUsuCan\t\t= @Usucan\t,\r\n\t\t\t\tBalReg\t\t= 0 \r\n\t\t\tWHERE NumReg\t= @Numfac\r\n\t\tEND \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Si tiene una entrada a contabilidad \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tIF @Codtra <> '' \r\n\t\tBEGIN \r\n\t\t\tUPDATE condbfregistros set \r\n\t\t\t\tNulo\t\t= 1\t\t\t,\r\n\t\t\t\tFecCan\t\t= @Feccan\t,\r\n\t\t\t\tNotCan\t\t= @Notcan\t,\r\n\t\t\t\tUsuCan\t\t= @Usucan\t\r\n\t\t\tWhere NumReg\t= @Codtra\r\n\r\n\t\tEND \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\t\t------------------------------------------------------------------------------------------------------\r\n\t\t---- Liberar la orden de compra si la tiene \r\n\t\t------------------------------------------------------------------------------------------------------\r\n\t\tIF EXISTS( SELECT numord FROM invdbfordenes where Numcom = @Numfac)\r\n\t\tBEGIN \r\n\t\t\tUPDATE invdbfordenes set numord = '' where numord = @Numfac\r\n\t\tEND\r\n\t\t------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\t\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Crea variable de XML para parametro en movimiento inventario\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tDECLARE @cDetalle_xml XML = \r\n\t\t(\r\n\t\t\tSELECT Codpro, Coduni, Cancom AS Cantidad, precom AS Precio, Moncos, Contenido, Tasa_itbis\r\n\t\t\tFROM invdbfdetcompras AS det\r\n\t\t\tWHERE numfac = @Numfac\r\n\t\t\tFOR XML PATH('Detalle'), ROOT('Encabezado')\r\n\t\t);\r\n\t\t\r\n\r\n\r\n\t\t-------------------- Procedimiento para el control del inventario\r\n\t\tEXECUTE\tpa_inv_registros\r\n\t\t\t\t  @cDetalle_xml\t\t\t= @cDetalle_xml\r\n\t\t\t\t, @cnumero_documento\t= @Numfac\r\n\t\t\t\t, @cfecha\t\t\t\t= @Fecha_compra\r\n\t\t\t\t, @cDescripcion\t\t\t= @Nomsup\r\n\t\t\t\t, @nAlmacen\t\t\t\t= @Almacen\r\n\t\t\t\t, @nSucursal\t\t\t= @Sucursal\r\n\t\t\t\t, @cTipoDocumento\t\t= 'CANC. COMPRA'\r\n\t\t\t\t, @Entrada_salida\t\t= 2\t\t\t---- 1 Entrada,\t\t\t2 = Salida\r\n\t\t---------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\tIF @@TRANCOUNT > 0 \r\n\t\t\tCOMMIT TRANSACTION\t;\r\n\r\n\r\n\tSELECT @Numfac as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tINT\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tVARCHAR(MAX)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tVARCHAR(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tINT\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\tSELECT '' as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "pa_inv_cuadre_caja",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\n\r\n-- =============================================\r\n-- Author:\t\tSPS\r\n-- Creado date: 30 jun 2024\r\n-- Description:\t\r\n--\t\t\t\t\r\n\r\n-- Actualizaciones\t\tdescripción\r\n-- 04-07-2024\t\t\tBuscar datos duke y duke2 ventas y otros ingresos \r\n--\t\t\t\t\t\tfiltro de facturas a crédito\r\n-- =============================================\r\n\r\nCreate                                                                                   PROCEDURE [dbo].[pa_inv_cuadre_caja]\r\n\r\n\t@cDetalle_xml\t\tXML\t\t\t\t\r\n\r\n----WITH ENCRYPTION\r\n\r\nAS\r\n\r\nSET NOCOUNT ON\t;\r\n\r\nDECLARE @nNumcua\t\t\tint\t\t\t\t,\r\n\t\t\r\n\t\t@Feccua\t\t\t\tDate\t\t\t, \r\n\t\t@Turno\t\t\t\ttinyint\t\t\t,\r\n\t\t@Codusu\t\t\t\tint\t\t\t\t,\r\n\t\t@Sucursal\t\t\tsmallint\t\t,\r\n\t\t@cHora\t\t\t\tnvarchar(10)\t= CONVERT(nvarchar, GETDATE(), 108) \t,\r\n\t\t@Totcua\t\t\t\tnumeric(18,2)\t,\r\n\r\n\t\t@Efectivo \t\t\tnumeric(18,2)\t,\r\n\t\t@cheque\t\t\t\tnumeric(18,2)\t,\t\r\n\t\t@Tarjeta \t\t\tnumeric(18,2)\t,\t\r\n\t\t@Transferencia \t\tnumeric(18,2)\t,\t\r\n\t\t@Creditos \t\t\tnumeric(18,2)\t,\t\r\n\t\t@Otros\t\t\t\tnumeric(18,2)\t,\t\r\n\t\t@totven\t\t\t\tnumeric(18,2)\t,\t\r\n\t\t@Diferencia\t\t\tnumeric(18,2)\t,\t\t\r\n\t\t\r\n\t\t@lError\t\t\t\tbit\t\t\t\t= 'false' \t,\r\n\t\t@cMensajesError\t\tnvarchar(MAX)\t= '' \t\t,\r\n\t\t@cfecha_registro\tdatetime\t\t= GETDATE()\t\t;\r\n\r\n\r\n-------- Extraer el número del xml\r\nSELECT\t@Feccua\t\t\t= T.Item.query('Feccua').value('.','Datetime')\t\t,\r\n\t\t@Turno\t\t\t= T.Item.query('Turno').value('.','Int')\t\t\t,\r\n\t\t@Codusu\t\t\t= T.Item.query('Codusu').value('.','Int')\t\t\t,\r\n\t\t@Sucursal\t\t= T.Item.query('Sucursal').value('.','smallint')\t,\r\n\t\t@Totcua\t\t\t= T.Item.query('Totcua').value('.','Numeric(12,2)') \t\t\r\nFROM\t@cDetalle_xml.nodes('Encabezado') AS T(Item)\t;\r\n---------------------------------------------------------------------------\r\n\r\n\r\n\r\n----------------- Validaciones\r\n\r\nIF ( @Feccua = '' or @Feccua is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La fecha del cuadre no es válida.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Turno = 0 or @Turno is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El turno del cuadre no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codusu = 0 or @Codusu is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del ususario cuadre no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Totcua = 0 or @Totcua is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El total del cuadre no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT -1 as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n--------- Fin de Validaciones --------------------------------------------\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\t\t\r\n\t\t----------- Buscar totales por tip de pago -----------------------\r\n\r\n\t\tselect  @Efectivo\t\t= sum(totefe),\r\n\t\t\t\t@cheque\t\t\t= sum(totche),\r\n\t\t\t\t@Transferencia\t= sum(tottra),\r\n\t\t\t\t@Creditos\t\t= sum(totvou),\r\n\t\t\t\t@Tarjeta\t\t= sum(tottar),\r\n\t\t\t\t@otros\t\t\t= 0,\r\n\t\t\t\t@totven\t\t\t= sum(totven)\r\n\t\tfrom \r\n\t\t(\r\n\t\t\tselect  isnull(sum(totefe),0) as totefe, \r\n\t\t\t\t\tisnull(sum(totche),0) as totche,\r\n\t\t\t\t\tisnull(sum(tottra),0) as tottra,\r\n\t\t\t\t\tisnull(sum(totvou),0) as totvou,\r\n\t\t\t\t\tisnull(sum(tottar),0) as tottar,\r\n\t\t\t\t\tisnull(sum(totfac),0) as totven\r\n\t\t\tfrom\tduke..invdbfventas \r\n\t\t\twhere\tfecfac\t\t\t<= @Feccua\r\n\t\t\t\t\tand sucursal\t= @Sucursal\r\n\t\t\t\t\tand faccer\t\t= 0\r\n\t\t\t\t\tand tipfac\t\t= 0 \r\n\t\t\t\t\tand nulo\t\t= 0 \r\n\r\n\t\tunion all \r\n\t\t\tselect  isnull(sum(totefe),0) as totefe, \r\n\t\t\t\t\tisnull(sum(totche),0) as totche,\r\n\t\t\t\t\tisnull(sum(tottra),0) as tottra,\r\n\t\t\t\t\tisnull(sum(totvou),0) as totvou,\r\n\t\t\t\t\tisnull(sum(tottar),0) as tottar,\r\n\t\t\t\t\tisnull(sum(totfac),0) as totven\r\n\t\t\tfrom\tduke2..invdbfventas \r\n\t\t\twhere\tfecfac\t\t\t<= @Feccua\r\n\t\t\t\t\tand sucursal\t= @Sucursal\r\n\t\t\t\t\tand faccer\t\t= 0\r\n\t\t\t\t\tand tipfac\t\t= 0 \r\n\t\t\t\t\tand nulo\t\t= 0 \r\n\r\n\t\tunion all \r\n\r\n\t\t\tselect  isnull(sum(totefe),0) as totefe, \r\n\t\t\t\t\tisnull(sum(totche),0) as totche,\r\n\t\t\t\t\tisnull(sum(tottra),0) as tottra,\r\n\t\t\t\t\t\t\t\t\t   0  as totvou,\r\n\t\t\t\t\tisnull(sum(tottar),0) as tottar,\r\n\t\t\t\t\tisnull(sum(totreg),0) as totven\r\n\t\t\tfrom\tduke..cxcdbfingresos \r\n\t\t\twhere\tfecreg\t\t\t<= @Feccua\r\n\t\t\t\t\tand faccer\t\t= 0 \r\n\t\t\t\t\tand sucursal\t= @Sucursal\r\n\t\t\t\t\tand codcli\t\t= 0\r\n\t\t\t\t\tand nulo\t\t= 0 \r\n\r\n\r\n\t\tunion all \r\n\r\n\t\t\tselect  isnull(sum(totefe),0) as totefe, \r\n\t\t\t\t\tisnull(sum(totche),0) as totche,\r\n\t\t\t\t\tisnull(sum(tottra),0) as tottra,\r\n\t\t\t\t\t\t\t\t\t   0  as totvou,\r\n\t\t\t\t\tisnull(sum(tottar),0) as tottar,\r\n\t\t\t\t\tisnull(sum(totreg),0) as totven\r\n\t\t\tfrom\tduke2..cxcdbfingresos \r\n\t\t\twhere\tfecreg\t\t\t<= @Feccua\r\n\t\t\t\t\tand faccer\t\t= 0 \r\n\t\t\t\t\tand sucursal\t= @Sucursal\r\n\t\t\t\t\tand codcli\t\t= 0\r\n\t\t\t\t\tand nulo\t\t= 0 \r\n\r\n\r\n\t\t) as t1\r\n\t\t------------------------------------------------------------------------\r\n\r\n\r\n\t\t\t   \t\t \r\n\t\t---------------------------------------------------------------------\r\n\t\t---------- Genero Secuencia \t\t\t\t\t\t\t\t\t\t \r\n\t\t---------------------------------------------------------------------\r\n\t\tselect @nNumcua = isnull(max(Numcua), 0) + 1 from invdbfcuadrecaja \r\n\r\n\r\n\t\t------------Salvando Encabezado -------------------------------------\r\n\t\tINSERT INTO invdbfcuadrecaja\r\n\t\t\t\t( Numcua, Feccua, Turno, codusu, Hora, Cantidad_2000, Cantidad_1000, Cantidad_500, Cantidad_200, Cantidad_100\r\n\t\t\t\t, Cantidad_50, Cantidad_25, Cantidad_20, Cantidad_10, Cantidad_5, Cantidad_1, Inicaj, Totefe\r\n\t\t\t\t, Totche, Tottar, Cantidad_us, Tasa_us, Total_us, Totdep, Tototr, Totcua\r\n\t\t\t\t, Nulo, Feccan, Usucan, Notcan, Efectivo, Cheque, Transferencia, Creditos, Tarjeta, Otros, Sucursal, idcaja, totven, diferencia,\r\n\t\t\t\t  fecha_registro)\r\n\t\t\t\t\r\n\t\tSELECT \t  Numcua\t\t\t= @nNumcua\t\t\t\r\n\t\t\t\t, Feccua\t\t\t= T.Item.query('Feccua').value('.','Datetime')\r\n\t\t\t\t, Turno\t\t\t\t= T.Item.query('Turno').value('.','Int')\r\n\t\t\t\t, Codusu\t\t\t= T.Item.query('Codusu').value('.','Int')\r\n\t\t\t\t, Hora\t\t\t\t= @cHora\r\n\t\t\t\t, Cantidad_2000\t\t= T.Item.query('Cantidad_2000').value('.','Int')\r\n\t\t\t\t, Cantidad_1000\t\t= T.Item.query('Cantidad_1000').value('.','Int')\r\n\t\t\t\t, Cantidad_500\t\t= T.Item.query('Cantidad_500').value('.','Int')\r\n\t\t\t\t, Cantidad_200\t\t= T.Item.query('Cantidad_200').value('.','Int')\r\n\t\t\t\t, Cantidad_100\t\t= T.Item.query('Cantidad_100').value('.','Int')\r\n\t\t\t\t, Cantidad_50\t\t= T.Item.query('Cantidad_50').value('.','Int')\r\n\t\t\t\t, Cantidad_25\t\t= T.Item.query('Cantidad_25').value('.','Int')\r\n\t\t\t\t, Cantidad_20\t\t= T.Item.query('Cantidad_20').value('.','Int')\r\n\t\t\t\t, Cantidad_10\t\t= T.Item.query('Cantidad_10').value('.','Int')\r\n\t\t\t\t, Cantidad_5\t\t= T.Item.query('Cantidad_5').value('.','Int')\r\n\t\t\t\t, Cantidad_1\t\t= T.Item.query('Cantidad_1').value('.','Int')\r\n\t\t\t\t, Inicaj\t\t\t= T.Item.query('Inicaj').value('.','Numeric(12,2)') \r\n\t\t\t\t, Totefe\t\t\t= T.Item.query('Totefe').value('.','Numeric(12,2)') \r\n\t\t\t\t, Totche\t\t\t= T.Item.query('Totche').value('.','Numeric(12,2)') \r\n\t\t\t\t, Tottar\t\t\t= T.Item.query('Tottar').value('.','Numeric(12,2)') \r\n\t\t\t\t, Cantidad_us\t\t= T.Item.query('Cantidad_us').value('.','Numeric(12,2)') \r\n\t\t\t\t, Tasa_us\t\t\t= T.Item.query('Tasa_us').value('.','Numeric(12,2)') \r\n\t\t\t\t, Total_us\t\t\t= T.Item.query('Total_us').value('.','Numeric(12,2)') \r\n\t\t\t\t, Totdep\t\t\t= T.Item.query('Totdep').value('.','Numeric(12,2)') \r\n\t\t\t\t, Tototr\t\t\t= T.Item.query('Tototr').value('.','Numeric(12,2)') \r\n\t\t\t\t, Totcua\t\t\t= T.Item.query('Totcua').value('.','Numeric(12,2)') \r\n\t\t\t\t, Nulo\t\t\t\t= 0\r\n\t\t\t\t, Feccan\t\t\t= ''\r\n\t\t\t\t, Usucan\t\t\t= 0\r\n\t\t\t\t, Notcan\t\t\t= ''\r\n\t\t\t\t, Efectivo\t\t\t= @Efectivo\r\n\t\t\t\t, Cheque\t\t\t= @Cheque\t\r\n\t\t\t\t, Transferencia\t\t= @Transferencia\r\n\t\t\t\t, Creditos\t\t\t= @Creditos\r\n\t\t\t\t, Tarjeta\t\t\t= @Tarjeta\r\n\t\t\t\t, Otros\t\t\t\t= @Otros\r\n\t\t\t\t, Sucursal\t\t\t= @Sucursal\r\n\t\t\t\t, IdCaja\t\t\t= 1\r\n\t\t\t\t, Totven\t\t\t= @Totven\r\n\t\t\t\t, Diferencia\t\t= (@Totcua-@Totven)\r\n\t\t\t\t, fecha_registro\t= @cfecha_registro\r\n\r\n\t\tFROM @cDetalle_xml.nodes('Encabezado') as T(Item)\t;\r\n\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se registro ninguna operación, Registros afectados (cero).', 16, 1);  \r\n\t\tEND\r\n\t\t------------------------------------------------------------------------------------------------\r\n\r\n\t\t\r\n\t\t------------Salvando Detalle -------------------------------------\r\n\t\tinsert into invdbfcuadrecaja_detalle (idcuadre, numfac, fecfac, nomcli, totfac, nulo, tipo)\r\n\t\tselect @nNumcua, numfac, fecfac, nomcli, totfac, nulo, 'VENTAS' AS tipo\t\t\r\n\t\tfrom\tduke..invdbfventas \r\n\t\twhere\tfecfac\t\t<= @Feccua\r\n\t\t\tand sucursal\t= @Sucursal\r\n\t\t\tand faccer\t\t= 0 \r\n\t\t\tand tipfac\t\t= 0 \r\n\r\n\t\tunion all \r\n\r\n\t\tselect @nNumcua, numfac, fecfac, nomcli, totfac, nulo, 'VENTAS' AS tipo\r\n\t\tfrom\tduke2..invdbfventas \r\n\t\twhere\tfecfac\t\t<= @Feccua\r\n\t\t\tand sucursal\t= @Sucursal\r\n\t\t\tand faccer\t\t= 0 \r\n\t\t\tand tipfac\t\t= 0 \r\n\r\n\t\tunion all \r\n\r\n\t\tselect @nNumcua, numreg, fecreg, nomcli, totreg, nulo, 'OTROS INGRESOS' as tipo\t\t\t\t\r\n\t\tfrom\tduke..cxcdbfingresos \r\n\t\twhere\tfecreg\t\t<= @Feccua\r\n\t\t\tand sucursal\t= @Sucursal\r\n\t\t\tand codcli\t\t= 0\r\n\t\t\tand faccer\t\t= 0 \r\n\r\n\t\tunion all \r\n\r\n\t\tselect @nNumcua, numreg, fecreg, nomcli, totreg, nulo, 'OTROS INGRESOS' as tipo\t\r\n\t\tfrom\tduke2..cxcdbfingresos \r\n\t\twhere\tfecreg\t\t<= @Feccua\r\n\t\t\tand sucursal\t= @Sucursal\r\n\t\t\tand faccer\t\t= 0 \r\n\t\t------------------------------------------------------------------------------------------------\r\n\r\n\r\n\t\t------------Actualizando las ventas y Otros ingresos como procesados -------------------------------------\r\n\t\tupdate duke..invdbfventas  set faccer = @nNumcua \r\n\t\twhere\tfecfac\t\t<= @Feccua\r\n\t\t\tand sucursal\t= @Sucursal\r\n\t\t\tand faccer\t\t= 0 \r\n\r\n\t\tupdate duke2..invdbfventas  set faccer = @nNumcua \r\n\t\twhere\tfecfac\t\t<= @Feccua\r\n\t\t\tand sucursal\t= @Sucursal\r\n\t\t\tand faccer\t\t= 0 \r\n\r\n\t\tupdate duke..cxcdbfingresos  set faccer = @nNumcua \r\n\t\twhere\tfecreg\t\t<= @Feccua\r\n\t\t\tand sucursal\t= @Sucursal\r\n\t\t\tand faccer\t\t= 0 \r\n\r\n\t\tupdate duke2..cxcdbfingresos  set faccer = @nNumcua \r\n\t\twhere\tfecreg\t\t<= @Feccua\r\n\t\t\tand sucursal\t= @Sucursal\r\n\t\t\tand codcli\t\t= 0\r\n\t\t\tand faccer\t\t= 0 \r\n\t\t------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tCOMMIT TRANSACTION\t;\r\n\r\n\r\n\tSELECT @nNumcua as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tint\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tnvarchar(MAX)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tnvarchar(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tint\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\r\n\tSELECT 0 as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "pa_inv_cuadre_caja_cancelacion",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\nCreate                                                                                     PROCEDURE [dbo].[pa_inv_cuadre_caja_cancelacion]\r\n\r\n\t@Numero_cuadre\t\t\tint\t\t\t\t\t\t,\r\n\t@Fecha_cancelacion\t\tdate\t\t\t\t\t,\r\n\t@Codigo_usuario\t\t\tint\t\t\t\t\t\t,\r\n\t@Nota_cancelacion\t\tvarchar(100)\t= ''\r\n\r\n----WITH ENCRYPTION\r\n\r\nAS\r\n\r\nSET NOCOUNT ON\t;\r\n\r\nDECLARE @cHora\t\t\t\tnvarchar(10)\t= CONVERT(nvarchar, GETDATE(), 108) \t,\r\n\t\t@Totcua\t\t\t\tnumeric(18,2)\t\t\t\t,\r\n\r\n\t\t@lError\t\t\t\tbit\t\t\t\t= 'false' \t,\r\n\t\t@cMensajesError\t\tnvarchar(MAX)\t= '' \t\t,\r\n\t\t@cfecha_registro\tdatetime\t\t= GETDATE()\t\t;\r\n\r\n\r\n----------------- Validaciones\r\n\r\nIF ( @Numero_cuadre = 0 or @Numero_cuadre is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El número de cuadre no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\nIF ( @Fecha_cancelacion = '' or @Fecha_cancelacion is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La fecha de la cancelación del cuadre no es válida.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\nIF ( @Codigo_usuario = 0 or @Codigo_usuario is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del ususario cuadre no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT -1 as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n--------- Fin de Validaciones --------------------------------------------\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\r\n\r\n\t\t---------------------------------------------------------------------\r\n\t\t---------- Genero Secuencia \t\t\t\t\t\t\t\t\t\t \r\n\t\t---------------------------------------------------------------------\r\n\t\r\n\t\tupdate invdbfcuadrecaja set \r\n\t\t\t\tnulo\t= 1\t, \r\n\t\t\t\tfeccan\t= @Fecha_cancelacion ,\r\n\t\t\t\tnotcan\t= @Nota_cancelacion\t,\r\n\t\t\t\tusucan  = @Codigo_usuario\r\n\t\twhere numcua\t= @Numero_cuadre \r\n\t\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('no se pudo cancelar el cuadre.', 16, 1);  \r\n\t\tEND\r\n\t\t------------------------------------------------------------------------------------------------\r\n\r\n\t\t\r\n\t\t------------Cancelado detalle de facturas -------------------------------------\r\n\t\tupdate duke..invdbfventas set faccer = 0 where faccer = @Numero_cuadre \r\n\t\tupdate duke2..invdbfventas set faccer = 0 where faccer = @Numero_cuadre \r\n\r\n\r\n\t\tupdate duke..cxcdbfingresos set faccer = 0 where faccer = @Numero_cuadre \r\n\t\tupdate duke2..cxcdbfingresos set faccer = 0 where faccer = @Numero_cuadre \r\n\t\t------------------------------------------------------------------------------------------------\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tCOMMIT TRANSACTION\t;\r\n\r\n\r\n\tSELECT @Numero_cuadre as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tint\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tnvarchar(MAX)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tnvarchar(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tint\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\r\n\tSELECT 0 as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "pa_Inv_devoluciones_compras",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\n-- =============================================\r\n-- Author:\t\tSPS\r\n-- Creado     : 15 nov 2023\r\n-- Description:\tinsertar encabezado, detalle, secuencia \r\n--\t\t\t    Insertar Módulo e contadilidad \r\n--\t\t\t\tActualizando detalle de compras ( Cantidad devuelta y costo Dev )\r\n--\t\t\t    Actualizando Balance de la factura Cuentas por Pagar\r\n--\t\t\t\t<<Encabezado y detalle de Nota de Crédito>>\r\n--\t\t\t\tProcedimiento para el control del inventario\r\n--\t\t\t\t\r\n\r\n-- Actualizaciones\t\tdescripcion\t\t\t\t\t\t\t\t\t\t\r\n-- 24-07-2024\t\t\tError al generar Nota Débito, salvar Voucher, completar Encabezado y detalle (gravado, exento)\r\n-- 08-08-2024\t\t\tActualizar el balance de la factura en cuentas por pagar\r\n-- 08-08-2024\t\t\tActualizar cantidad devuelta, Total y Monto de laNota debito en cxp\r\n-- 07-03-2025\t\t\terror al marcar el producto como devuelto (en la tabla de detalle de compras)\r\n--\r\n-- =============================================\r\n\r\nCreate                                                                           PROCEDURE [dbo].[pa_Inv_devoluciones_compras]\r\n\r\n\t@cDetalle_xml\t\t\tXML\t\t\t\t,\r\n\t@Contabilidad_xml\t\tXML\t\t\r\n\r\n\r\n--WITH ENCRYPTION\r\n\r\nAS\r\n\r\nSET NOCOUNT ON\t;\r\n\r\nDECLARE @Numdev\t\t\t\tvarchar(10)\t\t,\r\n\t\t@Fecdev\t\t\t\tdate\t\t\t,\r\n\t\t@cHora\t\t\t\tvarchar(10)\t= CONVERT(varchar, GETDATE(), 108) \t,\r\n\t\t@Nomsup\t\t\t\tvarchar(100)\t\t\t\t\t,\r\n\t\t@Numfac\t\t\t\tvarchar(10)\t\t\t\t\t\t,\r\n\t\t@idPagoAdelantado\tvarchar(10)\t\t= ''\t\t\t,\r\n\t\t@Tipo_entrada\t\tvarchar(2)\t\t= ''\t\t\t,\r\n\t\t@Numero_entrada\t\tvarchar(10)\t\t= ''\t\t\t,\r\n\t\t@Ncf_devolucion\t\tvarchar(19)\t\t= ''\t\t\t,\r\n\t\t@Ncf_factura\t\tvarchar(19)\t\t= ''\t\t\t,\r\n\t\t@Nota_devolucion\tvarchar(200)\t= ''\t\t\t,\r\n\r\n\t\t@Codusu\t\t\t\tint\t\t\t\t\t\t\t\t,\r\n\t\t@Codsup\t\t\t\tint\t\t\t\t\t\t\t\t,\r\n\t\t@Sucursal\t\t\ttinyint\t\t\t\t\t\t\t,\r\n\t\t@Moneda\t\t\t\ttinyint\t\t\t\t\t\t\t,\r\n\t\t@Codalm\t\t\t\ttinyint\t\t\t\t\t\t\t,\r\n\r\n\t\t@Nulo\t\t\t\ttinyint = 0\t\t\t\t\t\t,\t\r\n\t\t@feccan\t\t\t\tvarchar(10)\t\t= ''\t\t\t,\r\n\t\t@notcan\t\t\t\tvarchar(10)\t\t= ''\t\t\t,\r\n\t\t@usucan\t\t\t\tint\t\t\t\t= 0\t\t\t\t,\r\n\r\n\t\t@Totdev\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\t\t@Totitb\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\t\t@Balsup\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\t\t@Tasa\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\t\t@Totvou\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\r\n\r\n\t\t@Totimp\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\t\t@Totefe\t\t\t\tnumeric(18,2)\t\t= 0\t\t\t,\r\n\t\t@Totche\t\t\t\tnumeric(18,2)\t\t= 0\t\t\t,\r\n\t\t@Tottar\t\t\t\tnumeric(18,2)\t\t= 0\t\t\t,\r\n\t\t@Tottra\t\t\t\tnumeric(18,2)\t\t= 0\t\t\t,\r\n\t\t@Balcli \t\t\tnumeric(18,2)\t\t= 0\t\t\t,\r\n\t\t@Totcom\t\t\t\tnumeric(18,2)\t\t= 0\t\t\t,\r\n\t\t@Totcre\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\t\t@Totgra\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\t\t@Totexe\t\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\t\t@Totgraesp\t\t\tnumeric(18,2)\t\t\t\t\t,\r\n\r\n\r\n\t\t@lError\t\t\t\tbit\t\t\t\t= 'false' \t\t,\r\n\t\t@cMensajesError\t\tvarchar(MAX)\t= '' \t\t\t,\r\n\t\t@cfecha_registro\tdatetime\t\t= GETDATE()\t\t;\r\n\r\n\r\n\r\n\r\n------ Extraer el número del xml\r\nSELECT\t\r\n\t\t\r\n\t\t  @Fecdev\t\t\t= T.Item.query('Fecdev').value('.','date')  \r\n\t\t, @Numfac\t\t\t= T.Item.query('Refdev').value('.','varchar(10)')  \r\n\t\t, @ncf_devolucion\t= T.Item.query('Ncfdev').value('.','varchar(19)') \r\n\t\t, @Ncf_factura\t\t= T.Item.query('Ncffac').value('.','varchar(19)') \t\t\r\n\t\t, @nota_devolucion\t= T.Item.query('Notdev').value('.','varchar(100)') \r\n\t\t, @Nomsup\t\t\t= T.Item.query('Nomsup').value('.','varchar(100)') \r\n\r\n\t\t, @Codsup\t\t\t= T.Item.query('Codsup').value('.','int')  \r\n\t\t, @Codusu\t\t\t= T.Item.query('Codusu').value('.','int')  \r\n\t\t, @Sucursal\t\t\t= T.Item.query('Sucursal').value('.','tinyint')  \r\n\t\t, @Codalm\t\t\t= T.Item.query('Codalm').value('.','Tinyint')\r\n\t\t, @Moneda\t\t\t= T.Item.query('Moneda').value('.','tinyint')  \r\n\r\n\t\t, @Totdev\t\t\t= T.Item.query('Totdev').value('.','numeric(18,2)')  \r\n\t\t, @Totitb\t\t\t= T.Item.query('Totitb').value('.','numeric(18,2)')  \r\n\t\t, @Tasa\t\t\t\t= T.Item.query('Tasa').value('.','numeric(18,2)')  \r\n\r\n\t\t, @Totvou\t\t\t= T.Item.query('Totvou').value('.','numeric(18,2)')  \r\n\t\t, @Totcre\t\t\t= T.Item.query('Totcre').value('.','numeric(18,2)')  \r\n\t\t, @Totitb\t\t\t= T.Item.query('Totitb').value('.','numeric(18,2)')  \r\n\t\t, @Totimp\t\t\t= T.Item.query('Totimp').value('.','numeric(18,2)')\r\n\t\t, @Totgra\t\t\t= T.Item.query('Totgra').value('.','Numeric(18,2)') \r\n\t\t, @Totgraesp\t\t= T.Item.query('Totgraesp').value('.','Numeric(18,2)') \r\n\t\t, @Totexe\t\t\t= T.Item.query('Totexe').value('.','Numeric(18,2)') \r\n\r\n\r\n\t\t\t\r\nFROM\t@cDetalle_xml.nodes('Encabezado') AS T(Item)\t;\r\n-------------------------------------------------------------------------\r\n\r\n------ Extraer el número del xml\r\nSELECT\t\t\r\n\t\t @Tipo_entrada\t\t= T.Item.query('Codtip').value('.','varchar(2)') \r\nFROM\t@Contabilidad_xml.nodes('Encabezado') AS T(Item)\t;\r\n-------------------------------------------------------------------------\r\n\r\n\r\n\r\n------------- Validaciones\r\nIF ( @Fecdev = '' ) or ( @Fecdev IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La fecha de la devolución no es válida.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codsup <= 0 ) or ( @Codsup IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del suplidor no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Nomsup = '' ) or ( @Nomsup IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El nombre del suplidor no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Numfac = '' ) or ( @Numfac IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El número de factura no puede estar en blanco.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\nIF ( @Codusu = 0 ) or ( @Codusu IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del usuario no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\nIF ( @Sucursal = 0 ) or ( @Sucursal IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La código de la sucursal no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\nIF ( @Moneda = 0 ) or ( @Moneda IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La código de la moneda no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codalm = 0 ) or ( @Codalm IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La código de la moneda no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Tasa = 0 ) or ( @Tasa IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La tasa de la moneda no es válida.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT '' as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n----- Fin de Validaciones --------------------------------------------\r\n\r\n\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\r\n\t\t-------------------------------------------------------------------\r\n\t\t-------- Genero Secuencia \t\t\t\t\t\t\t\t\t\t \r\n\t\t-------------------------------------------------------------------\r\n\t\tEXECUTE\tpa_gen_genera_secuencia\r\n\t\t\t\t@nidsecuencia\t\t= 7 \t\t\t\t,\t\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t@nIdsucursal\t\t= @Sucursal\t\t\t,\t\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t@csecuencia\t\t\t= @Numdev OUTPUT\t\t\r\n\t\t---------------------------------------------------------------------------------------------------------------------------\r\n\t\t\r\n\r\n\t\t\t------ Generando Pago anticipado \r\n\t\t---- cuando la hay devolución y la compra no tiene balance\r\n\t\tIF @Totvou > 0 \r\n\t\tBEGIN \r\n\r\n\t\t\t-------------------------------------------------------------------\r\n\t\t\t-------- Genero Secuencia del Voucher (Pago a favor )\r\n\t\t\t-------------------------------------------------------------------\r\n\t\t\tEXECUTE\tpa_gen_genera_secuencia\r\n\t\t\t\t\t@nidsecuencia\t\t= 45 \t\t\t\t\t,\t\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t@nIdsucursal\t\t= @Sucursal\t\t\t\t,\t\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t@csecuencia\t\t\t= @idPagoAdelantado OUTPUT\t\t\r\n\t\t\t---------------------------------------------------------------------------------------------------------------------------\r\n\t\t\r\n\t\tEND \r\n\r\n\r\n\t\t\t\t\t\t\t\t\t \r\n\t\t--------------- Inserta entrada en contabilidad \r\n\t\t------( @Idcatalogo IS NOT NULL ) AND ( @codificacar_registros = 1 )  AND ( @cFecha >= @fecha_inicio_codificacion ) AND @Idcontabilidad=0\r\n\t\tIF ( @Tipo_entrada <> '' ) and ( @Tipo_entrada is not null )\r\n\t\tBEGIN \r\n\r\n\t\t\tEXECUTE pa_con_registros\r\n\t\t\t\t@cDetalle_xml\t\t= @Contabilidad_xml\r\n\t\t\t\t, @cproceso\t\t\t= 'INSERTAR' \t\t\t\t\t\t -- 'INSERTAR', 'MODIFICAR'\t (en mayuscula)\t  \r\n\t\t\t\t, @Numero_entrada\t= @Numero_entrada OUTPUT\t\t\t\r\n\t\t\t\t, @Fecha\t\t\t= @Fecdev\r\n\t\t\t\t, @Referencia\t\t= @Numdev\r\n\t\t\t\t, @Tipo_entrada\t\t= @Tipo_entrada\r\n\t\t\t\t, @Concepto\t\t\t= @Nomsup\r\n\t\t\t\t, @numero_ncf\t\t= @ncf_devolucion\r\n\t\t\t\t, @Concepto2\t\t= @Nota_devolucion\r\n\t\t\t\t, @Concepto3\t\t= @Ncf_factura\r\n\r\n\t\r\n\t\t\tIF ( @Numero_entrada = '' )\r\n\t\t\t\tBEGIN\r\n\t\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\t\tRAISERROR ('No pudo salvar la información en contabilidad.', 16, 1); \r\n\t\t\t\tEND\r\n\t\tEND \r\n\t\t--------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t------------Salvando Encabezado -------------------------------------\r\n\t\tINSERT INTO Invdbfdevcompras\r\n\t\t\t(\t Numdev, Fecdev, Refdev, Codsup, Totdev, Totitb, Codusu, Ncfdev\r\n\t\t\t\t, Hordev, Codtra, Feccan, Usucan, Notcan, Nulo, Tipfac, Notdev\r\n\t\t\t\t, Tipdev, Ncffac, Sucursal, Codalm, Moneda, Tasa, Totcos\r\n\t\t\t\t, Totimp, Totgra, Totexe, Totgraesp, Totefe, Totvou, Totcre\r\n\t\t\t\t, idPagoAdelantado\r\n\r\n\t\t\t)\r\n\t\tSELECT \t Numdev\t\t\t\t= @Numdev\r\n\t\t\t\t, Fecdev\t\t\t= T.Item.query('Fecdev').value('.','Datetime')\r\n\t\t\t\t, Refdev\t\t\t= T.Item.query('Refdev').value('.','varchar(10)') \r\n\t\t\t\t, Codsup\t\t\t= T.Item.query('Codsup').value('.','Int')\r\n\t\t\t\t, Totdev\t\t\t= T.Item.query('Totdev').value('.','Numeric(18,2)') \r\n\t\t\t\t, Totitb\t\t\t= T.Item.query('Totitb').value('.','Numeric(18,2)') \r\n\t\t\t\t, Codusu\t\t\t= T.Item.query('Codusu').value('.','Int')\r\n\t\t\t\t, Ncfdev\t\t\t= T.Item.query('Ncfdev').value('.','varchar(19)') \r\n\t\t\t\t, Hordev\t\t\t= @cHora\r\n\t\t\t\t, Codtra\t\t\t= @Numero_entrada\r\n\t\t\t\t, Feccan\t\t\t= @feccan\r\n\t\t\t\t, Usucan\t\t\t= @usucan\r\n\t\t\t\t, Notcan\t\t\t= @notcan\r\n\t\t\t\t, Nulo\t\t\t\t= @Nulo\r\n\t\t\t\t, Tipfac\t\t\t= T.Item.query('Tipfac').value('.','Int')\r\n\t\t\t\t, Notdev\t\t\t= T.Item.query('Notdev').value('.','varchar(100)') \r\n\t\t\t\t, Tipdev\t\t\t= T.Item.query('Tipdev').value('.','Int')\r\n\t\t\t\t, Ncffac\t\t\t= T.Item.query('Ncffac').value('.','varchar(19)') \r\n\t\t\t\t, Sucursal\t\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t\t\t, Codalm\t\t\t= T.Item.query('Codalm').value('.','Int')\r\n\t\t\t\t, Moneda\t\t\t= T.Item.query('Moneda').value('.','Int')\r\n\t\t\t\t, Tasa\t\t\t\t= T.Item.query('Tasa').value('.','Numeric(18,2)') \r\n\t\t\t\t, Totcos\t\t\t= T.Item.query('Totcos').value('.','Numeric(18,2)') \r\n\t\t\t\t\r\n\t\t\t\t, Totimp\t\t\t= T.Item.query('Totimp').value('.','numeric(18,2)')\r\n\t\t\t\t, Totgra\t\t\t= T.Item.query('Totgra').value('.','Numeric(18,2)') \r\n\t\t\t\t, Totexe\t\t\t= T.Item.query('Totexe').value('.','Numeric(18,2)') \r\n\t\t\t\t, Totgraesp\t\t\t= T.Item.query('Totgraesp').value('.','Numeric(18,2)') \r\n\t\t\t\t, Totefe\t\t\t= T.Item.query('Totefe').value('.','numeric(18,2)')  \r\n\t\t\t\t, Totvou\t\t\t= T.Item.query('Totvou').value('.','numeric(18,2)')  \r\n\t\t\t\t, Totcre\t\t\t= T.Item.query('Totcre').value('.','numeric(18,2)')  \r\n\t\t\t\t, idPagoAdelantado  =  @idPagoAdelantado \r\n\t\t\t\t\r\n\r\n\t\tFROM @cDetalle_xml.nodes('Encabezado') as T(Item)\t;\r\n\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo salvar las informaciones en el encabezado de devoluciones.', 16, 1);  \r\n\t\tEND\r\n\t\t---------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t--------Salvando Detalle  -------------------------------------\r\n\t\tINSERT INTO Invdbfdetdevcompras\r\n\t\t\t( Numdev, Codpro, Candev, Predev, Coduni, Monitb, Monimp, Moncos, Contenido, Conuni\r\n\t\t\t, tasitb, Mondes, Pordes, Mongra, Mongraesp, Monexe, Numord, Itbpro\r\n\t\t\t)\r\n\t\t\r\n\t\tSELECT \t  Numdev\t\t= @Numdev\r\n\t\t\t\t, Codpro\t\t= T.Item.query('Codpro').value('.','Int')\r\n\t\t\t\t, Candev\t\t= T.Item.query('Candev').value('.','Numeric(18,4)') \r\n\t\t\t\t, Predev\t\t= T.Item.query('Predev').value('.','Numeric(18,4)') \r\n\t\t\t\t, Coduni\t\t= T.Item.query('Coduni').value('.','Int')\r\n\t\t\t\t, Monitb\t\t= T.Item.query('Monitb').value('.','Numeric(18,2)') \r\n\t\t\t\t, Monimp\t\t= T.Item.query('Monimp').value('.','Numeric(18,2)') \r\n\t\t\t\t, Moncos\t\t= T.Item.query('Moncos').value('.','Numeric(18,4)') \r\n\t\t\t\t, Contenido\t\t= T.Item.query('Contenido').value('.','Numeric(18,4)') \r\n\t\t\t\t, Conuni\t\t= T.Item.query('Conuni').value('.','Numeric(18,4)') \r\n\t\t\t\t, Tasitb\t\t= T.Item.query('Tasa_itbis').value('.','Numeric(18,2)') \r\n\t\t\t\t\r\n\t\t\t\t, Mondes\t\t= T.Item.query('Mondes').value('.','Numeric(18,2)') \r\n\t\t\t\t, Pordes\t\t= T.Item.query('Pordes').value('.','Numeric(18,2)') \r\n\t\t\t\t, Mongra\t\t= T.Item.query('Mongra').value('.','Numeric(18,2)') \r\n\t\t\t\t, Mongraesp\t\t= T.Item.query('Mongraesp').value('.','Numeric(18,2)') \r\n\t\t\t\t, Monexe\t\t= T.Item.query('Monexe').value('.','Numeric(18,2)') \r\n\t\t\t\t, Numord\t\t= T.Item.query('Numord').value('.','Int') \r\n\t\t\t\t, Itbpro\t\t= T.Item.query('Itbpro').value('.','TinyInt') \r\n\r\n\t\tFROM @cDetalle_xml.nodes('Encabezado/Detalle') as T(Item)\t;\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo salvar en el detalle de devolución.', 16, 1);  \r\n\t\tEND\r\n\t\t---------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\r\n\t\t---------- Actualizando detalle de compras ( Cantidad devuelta y costo Dev ) -------------------------------------\r\n\t\tUPDATE det SET \r\n\t\t\t\t\t  Candev\t= Candev\t+\tT.Item.query('Candev').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Cosdev\t= Cosdev\t+\tT.Item.query('Moncos').value('.','Numeric(18,6)')  \r\n\r\n\t\tFROM invdbfdetcompras AS det\r\n\r\n\t\tINNER JOIN  @cDetalle_xml.nodes('Encabezado/Detalle') as T(Item) on T.Item.query('Codpro').value('.','Int') = det.Codpro \r\n\r\n\t\t\tand  det.numfac = @Numfac\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo actualizar el detalle de compras, los productos devueltos.', 16, 1);  \r\n\t\tEND\r\n\t\t---------------------------------------------------------------------------------------------------------------------------\r\n\r\n\t\t\t   \t\t \r\n\t\t\r\n\r\n\t\t------------ Registrando la Nota de Débito -------------------------------------\r\n\t\tIF @Totcre > 0 \r\n\t\tBEGIN \r\n\r\n\r\n\t\t\t------------ Registrando la Nota de Débito en CXP  -------------------------------------\r\n\t\t\tDECLARE @Tipreg\t\t\t\t\ttinyint = 1\t\t\t\t\t\t\t\t\t\t\t,  --- 1 = Débito,\t\t\t\t2 = Crédito\r\n\t\t\t\t\t@Debcom\t\t\t\t\ttinyint = 1\t\t\t\t\t\t\t\t\t\t\t,  --- 0 = Nota de Deb/Cre\t\t1 = Devolucion \r\n\t\t\t\t\t@Balreg\t\t\t\t\tnumeric(18,2)\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t\t\t@ConReg\t\t\t\t\tvarchar(100)\t= 'DEVOLUCION COMPRA ' + @Numfac\t,\r\n\t\t\t\t\t@servicio_gravado\t\tnumeric(18,2)\t= 0 ,\t\r\n\t\t\t\t\t@Servicio_exento\t\tnumeric(18,2)\t= 0 ,\r\n\t\t\t\t\t@Servicio_isc\t\t\tnumeric(18,2)\t= 0 ,\r\n\t\t\t\t\t@Servicio_otros\t\t\tnumeric(18,2)\t= 0 ,\r\n\t\t\t\t\t@Servicio_propina\t\tnumeric(18,2)\t= 0 ,\r\n\t\t\t\t\t@Servicio_itbis\t\t\tnumeric(18,2)\t= 0 ,\r\n\t\t\t\t\t@Bienes_gravado\t\t\tnumeric(18,2)\t= @Totgra ,\r\n\t\t\t\t\t@Bienes_exento\t\t\tnumeric(18,2)\t= @Totexe ,\r\n\t\t\t\t\t@Bienes_isc\t\t\t\tnumeric(18,2)\t= 0 ,\r\n\t\t\t\t\t@Bienes_otros\t\t\tnumeric(18,2)\t= 0 , \r\n\t\t\t\t\t@Bienes_propina\t\t\tnumeric(18,2)\t= 0 ,\r\n\t\t\t\t\t@Bienes_itbis\t\t\tnumeric(18,2)\t= 0 \r\n\r\n\r\n\t\t\t------------ Encabezado Nota de Débito -------------------------------------\r\n\t\t\tINSERT INTO dbo.cxpdbfdebcre\r\n\t\t\t\t (\tnumreg, fecreg, codsup, codusu, horreg, totreg, codtra, conreg\t, \r\n\t\t\t\t\tncf, nulo, tipreg, refreg, totitb, feccan, usucan, notcan\t\t, \r\n\t\t\t\t\tdebcom, totimp, sucursal, tasa, moneda, fecha_registro\r\n\t\t\t\t) VALUES \r\n\r\n\t\t\t\t(   @Numdev, @Fecdev, @Codsup, @Codusu, @cHora, @Totcre, @Numero_entrada , @ConReg\t,\r\n\t\t\t\t\t@Ncf_devolucion, @Nulo, @Tipreg, @Numfac, @Totitb, @feccan, @usucan, @notcan\t, \r\n\t\t\t\t\t@Debcom, @Totimp, @Sucursal, @Tasa, @Moneda, @cfecha_registro)\r\n\t\t           \r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo salvar el encabezado de la nota de débito.', 16, 1);  \r\n\t\t\tEND\r\n\t\t\t---------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\t\t\t------------ Detalle Nota de Débito -------------------------------------\r\n\t\t\tINSERT INTO dbo.cxpdbfdetdebcre\r\n\t\t\t   ( numreg, numfac, monreg, monitb, monimp, monbalreg , \r\n\t\t\t\tmonto_servicio_gravado, monto_servicio_exento, monto_servicio_isc,\r\n\t\t\t\tmonto_servicio_otros, monto_servicio_propina , monto_servicio_itbis, \r\n\t\t\t\tmonto_bienes_gravado, monto_bienes_exento, monto_bienes_isc,\r\n\t\t\t\tmonto_bienes_otros, monto_bienes_propina, monto_bienes_itbis ) VALUES\r\n\r\n\t\t\t\t(\t@Numdev, @Numfac, @Totcre, @Totitb, @Totcre, @Balreg\t,\r\n\t\t\t\t\t@servicio_gravado, @Servicio_exento, @Servicio_isc\t\t\t,\t\r\n\t\t\t\t\t@Servicio_otros, @Servicio_propina, @Servicio_itbis\t\t,\t\t\r\n\t\t\t\t\tcase when @Totitb > 0 then @Totimp else 0 end\t\t\t,\r\n\t\t\t\t\tcase when @Totitb = 0 then @Totimp else 0 end\t\t\t, \r\n\t\t\t\t\t@Bienes_isc, @Bienes_otros, @Bienes_propina, @Totitb \r\n\t\t\t\t  )\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo salvar el detalle de la nota de débito.', 16, 1);  \r\n\t\t\tEND\r\n\t\t\t-------------------------------------------------------------------------------\r\n\r\n\r\n\t\t\t----- Actualiza Balance Factura CXP\r\n\t\t\tUPDATE cxpdbfregistros\tset balreg = balreg - @Totcre WHERE NumReg = @Numfac\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo actualizar el balance de la factura en cuentas por pagar.', 16, 1);  \r\n\t\t\tEND\r\n\t\t\t-------------------------------------------------------------------------------\r\n\t\tEND \r\n\t\t-------FIN NOTA DE DEBITO------------------------------------------------------\t\t \r\n\r\n\r\n\r\n\r\n\r\n\t\t----- Actualiza Balance Suplidor solo cuando es en pesos \r\n\t\tIF @Moneda = 1\r\n\t\tBEGIN\r\n\t\t\r\n\t\t\tUPDATE cxpdbfsuplidor SET Balsup = balsup - @Totdev\tWHERE codsup = @codsup  \r\n\t\t\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo salvar el balance en el suplidor.', 16, 1);  \r\n\t\t\tEND\r\n\t\tEND  \r\n\t\t---------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\t\t------ Generando Pago anticipado \r\n\t\t---- cuando la hay devolución y la compra no tiene balance\r\n\t\tIF @Totvou > 0 \r\n\t\tBEGIN \r\n\r\n\t\t\tdeclare @Tipo_registro\t\ttinyint\t\t\t= 1 \r\n\t\t\t\t\t, @faccer\t\t\ttinyint\t\t\t= 0\r\n\t\t\t\t\t, @Efectivo\t\t\tnumeric(12,2)\t= 0 \r\n\t\t\t\t\t, @Cheque\t\t\tnumeric(12,2)\t= 0 \r\n\t\t\t\t\t, @Tarjeta\t\t\tnumeric(12,2)\t= 0 \r\n\t\t\t\t\t, @Transferencia\tnumeric(12,2)\t= 0 \r\n\t\t\t\t\t, @numche\t\t\tnumeric(10)\t\t= 0 \r\n\t\t\t\t\t, @Numregban\t\tnumeric(10)\t\t= 0 \r\n\t\t\t\t\t, @Numsol\t\t\tvarchar(10)\t\t= ''\r\n\t\t\t\t\t, @Concepto\t\t\tvarchar(100)\t= 'DEVOLUCION COMPRA ' + @Numfac\t\r\n\r\n\r\n\t\t\tINSERT INTO cxpdbfegresos\r\n\t\t\t\t(\tnumreg, fecreg, refreg, nomsup, codsup, conreg, Totreg, balreg,\r\n\t\t\t\t\thorreg, codtra, nulo, feccan, usucan, notcan, codUsu, TipReg,\r\n\t\t\t\t\tsucursal, faccer, moneda, tasa, comreg, totefe, totche, tottar,\r\n\t\t\t\t\ttottra, tototr, numche, numregban, numsol) VALUES \r\n\t\t\t\t( \r\n\t\t\t\t\t@idPagoAdelantado, @Fecdev, @Numfac, @Nomsup, @Codsup, @Nota_devolucion, @Totvou, @Totvou,\r\n\t\t\t\t\t@cHora, @Numero_entrada, @Nulo, @feccan, @usucan, @notcan, @Codusu, @Tipo_registro,\r\n\t\t\t\t\t@Sucursal, @faccer, @Moneda,  @Tasa, @Concepto, @Efectivo, @Cheque, @Tarjeta,\r\n\t\t\t\t\t@Transferencia, @Totvou, @numche, @Numregban, @Numsol\r\n\t\t\t\t)\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo salvar el Voucher de pago.', 16, 1);  \r\n\t\t\tEND\r\n\r\n\t\tEND \r\n\t\t----------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\t\t------------- Procedimiento para el control del inventario\r\n\t\tEXECUTE\tpa_inv_registros\r\n\t\t\t\t  @cDetalle_xml\t\t\t= @cDetalle_xml\r\n\t\t\t\t, @cnumero_documento\t= @Numdev\r\n\t\t\t\t, @cfecha\t\t\t\t= @Fecdev\r\n\t\t\t\t, @cDescripcion\t\t\t= @Nomsup\r\n\t\t\t\t, @nAlmacen\t\t\t\t= @Codalm\r\n\t\t\t\t, @nSucursal\t\t\t= @Sucursal\r\n\t\t\t\t, @cTipoDocumento\t\t= 'DEV. DE COMPRA'\r\n\t\t\t\t, @Entrada_salida\t\t= 2\t\t---- 1 Entrada, 2 = Salida\r\n\t\t-------------------------------------------------------------------------\r\n\r\n\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tCOMMIT TRANSACTION\t;\r\n\r\n\tSELECT @Numdev as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tint\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tvarchar(MAX)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tvarchar(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tint\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\r\n\tSELECT 0 as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "pa_Inv_devoluciones_compras_cancelacion",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\n-- =============================================\r\n-- Author:\t\tSPS\r\n-- Creado DATE: 23 nov 2024\r\n-- Description:\tMarcar las devoluciones como cancelada \r\n--\t\t\t\trevertir inventario, cxp, contabilidad\r\n--\t\t\t\torden de compras\t\t\t\t\t\r\n--\t\t\t\ty salvar la tabla de auditoria de cancelación bitacora \t\t\t\t\r\n\r\n\r\n\r\n-- Actualizaciones\t\tdescripcion\t\t\t\t\t\t\r\n-- 01-01-2023\t\r\n-- 30-07-2025\t\t\tActualiza cxp\r\n-- =============================================\r\n\r\nCreate                                              PROCEDURE [dbo].[pa_Inv_devoluciones_compras_cancelacion]\r\n\r\n\t\t@Numdev\t\t\t\tVARCHAR(10)\t\t\t\t\t\t,\r\n\t\t@Notcan\t\t\t\tVARCHAR(100)\t\t\t\t\t,\r\n\t\t@Feccan\t\t\t\tDATE\t\t\t\t\t\t\t,\r\n\t\t@Usucan\t\t\t\tINT\t\t\t\t\t\t \t\t,\t\r\n\t\t@Sucursal\t\t\tTINYINT\t\t\t\t\t\t\t,\r\n\t\t@Refdev\t\t\t\tVARCHAR(10)\t\t\t\t\t\t\r\n\r\n----WITH ENCRYPTION\r\n\r\nAS\r\n\r\n\r\nSET NOCOUNT ON\t;\r\n\r\n\r\nDECLARE \r\n\t\t\t@cHora\t\t\t\t\t\t\tVARCHAR(10)\t\t= CONVERT(VARCHAR, GETDATE(), 108) \t\t,\r\n\t\t\t@Codtra\t\t\t\t\t\t\tVARCHAR(10)\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Nomsup\t\t\t\t\t\t\tVARCHAR(100)\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Fecha_devolucion\t\t\t\tDATE\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Tipo_devolucion\t\t\t\tINT\t\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Codigo_suplidor\t\t\t\tINT\t\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Moneda\t\t\t\t\t\t\tINT\t\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@idRegistro_cancelacion\t\t\tINT\t\t\t\t= 0\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Estatus_periodo_contable\t\tSMALLINT\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Almacen\t\t\t\t\t\ttinyint\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Balance_suplidor\t\t\t\tnumeric(18,2)\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Permiso_fecha_anterior\t\t\tBIT\t\t\t\t= 'false' \t\t\t\t\t\t\t\t,\r\n\t\t\t@lError\t\t\t\t\t\t\tBIT\t\t\t\t= 'false' \t\t\t\t\t\t\t\t,\r\n\t\t\t@cMensajesError\t\t\t\t\tVARCHAR(MAX)\t= '' \t\t\t\t\t\t\t\t\t,\r\n\t\t\t@cfecha_registro\t\t\t\tDATEtime\t\t= GETDATE()\t\t\t\t\t\t\t\t;\r\n\r\n\r\n\r\n\r\n\r\n--------------- Validaciones\r\nIF ( @Numdev = ''  or @Numdev is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El número de devolución no es válido.' + CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Feccan = '' ) or ( @Feccan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'La fecha de cancelación no es válida.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Usucan <= 0 ) or ( @Usucan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El código del usuario que registra la cancelación no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Notcan = '' ) or ( @Notcan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El concepto de cancelación no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Sucursal = '' ) or ( @Sucursal IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'La código de la sucursal no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF EXISTS( SELECT Numdev from invdbfdevcompras where Numdev = @Numdev and nulo = 1 )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Esta devolución ya está cancelada.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF NOT EXISTS( SELECT Numdev from invdbfdevcompras where Numdev = @Numdev)\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El número de devolución no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\n------ Validar que el usuario exista \r\nIF NOT EXISTS ( SELECT codemp from nomdbfempleados where codemp = @Usucan )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El código del empleado no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n------ Capturar datos de la devolución \r\nSELECT\t@Fecha_devolucion\t\t\t= com.Fecdev\t,\r\n\t\t@Codigo_suplidor\t\t\t= com.codsup\t,\r\n\t\t@Tipo_devolucion\t\t\t= com.tipfac\t,\r\n\t\t@Moneda\t\t\t\t\t\t= com.moneda\t,\r\n\t\t@Codtra\t\t\t\t\t\t= com.Codtra\t,\r\n\t\t@Nomsup\t\t\t\t\t\t= sup.Nomsup\t,\r\n\t\t@Almacen\t\t\t\t\t= com.Codalm\r\nFROM invdbfdevcompras as com \r\n\t\tinner join cxpdbfsuplidor as sup on com.codsup = sup.codsup\r\nWHERE com.Numdev = @Numdev\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n------ Validar Periodo contable \r\nSELECT  @Estatus_periodo_contable = dbo.fun_gen_obtener_estatus_periodo_contable( @Fecha_devolucion)  ; \r\nIF @Estatus_periodo_contable <> 0\r\nBEGIN \r\n\tIF @Estatus_periodo_contable = 1\r\n\tBEGIN \r\n\t\tSET @cMensajesError = @cMensajesError + 'El periodo contable esta cerrado, no se puede cancelar.'\t+ CHAR(13) +\tCHAR(10)\t; \r\n\t\tSET @lError = 'true'  ;\r\n\tEND\r\n\r\n\tIF @Estatus_periodo_contable  = -1 \r\n\tBEGIN \r\n\t\tSET @cMensajesError = @cMensajesError + 'El periodo contable no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\t\tSET @lError = 'true'  ;\r\n\tEND\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n------ Valida permisos para cancelar registros de fechas anteriores \r\nSelect @Permiso_fecha_anterior = Valor from nomdbfpermisos2 where CodEmp = @Usucan And Numero = 9\r\n\r\nIF @Permiso_fecha_anterior <> 1 and @Fecha_devolucion <> convert(VARCHAR, GETDATE()\t, 112)\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'No tiene permisos para cancelar registros de fechas anteriores.' + CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT '' as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n------- Fin de Validaciones --------------------------------------------\r\n\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\t\t\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Actualizar el status de la devolución como nulo \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tUPDATE invdbfdevcompras SET \r\n\t\t\t\tNulo\t\t= 1,\r\n\t\t\t\tFecCan\t\t= @Feccan\t,\r\n\t\t\t\tNotCan\t\t= @Notcan\t,\r\n\t\t\t\tUsuCan\t\t= @Usucan\t\r\n\r\n\t\tWHERE\tNumdev\t\t= @Numdev \r\n\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo actualizar el estatus en la tabla de devolución.', 16, 1);  \r\n\t\tEND\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Salvar en la tabla de auditoria Bitacora\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tEXECUTE pa_gen_auditoria_cancelacion\r\n\t\t\t\t@idRegistro\t\t\t\t\t= @idRegistro_cancelacion\tOUTPUT\t,\r\n\t\t\t\t@Idusuario \t\t\t\t\t= @Usucan\t\t\t\t\t\t\t,\r\n\t\t\t\t@Idmodulo \t\t\t\t\t= 1\t\t\t\t\t\t\t\t\t,\r\n\t\t\t\t@Proceso \t\t\t\t\t= 'DEV. COMPRA'\t\t\t\t\t\t\t,\r\n\t\t\t\t@Funcion\t\t\t\t\t= 'CANCELACION'\t\t\t\t\t\t,\t\t\r\n\t\t\t\t@nota \t\t\t\t\t\t= @Notcan\t\t\t\t\t\t\t,\t\r\n\t\t\t\t@documento \t\t\t\t\t= @Numdev\t\t\t\t\t\t\t,\r\n\t\t\t\t@codigo \t\t\t\t\t= 0\t\t\t\t\t\t\t\t\t;\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Si la devolución es a crédito reversar\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tIF @Tipo_devolucion = 1 \r\n\t\tBEGIN  \r\n\r\n\t\t\t-- Actualizar la nota de credito como nulo \r\n\t\t\tUPDATE cxpdbfdebcre  SET \r\n\t\t\t\t\tNulo\t\t= 1,\r\n\t\t\t\t\tFecCan\t\t= @Feccan\t,\r\n\t\t\t\t\tNotCan\t\t= @Notcan\t,\r\n\t\t\t\t\tUsuCan\t\t= @Usucan\t\r\n\t\t\tWHERE\tNumreg\t\t= @Numdev \r\n\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo actualizar el estatus en la tabla de nota de débito.', 16, 1);  \r\n\t\t\tEND\r\n\t\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t\t-- Actualizar balance de la cuenta por cobrar \r\n\t\t\tUPDATE cxpdbfregistros  SET \r\n\t\t\t\t\tNulo\t\t= 1\t\t\t,\r\n\t\t\t\t\tbalreg\t\t= 0\t\t\t,\t\r\n\t\t\t\t\tFecCan\t\t= @Feccan\t,\r\n\t\t\t\t\tNotCan\t\t= @Notcan\t,\r\n\t\t\t\t\tUsuCan\t\t= @Usucan\t\r\n\t\t\tWHERE\tnumreg\t\t= @Refdev \r\n\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo actualizar el estatus en la tabla de cuentas por pagar.', 16, 1);  \r\n\t\t\tEND\r\n\t\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t\t-- Balance del suplidor por la moneda\r\n\t\t\tIF @Moneda = 1\t\t\r\n\t\t\tBEGIN \r\n\t\t\t\tEXECUTE [dbo].[pa_cxp_suplidor_balance]\r\n\t\t\t\t\t\t@Codsup\t\t\t= @Codigo_suplidor\t,\r\n\t\t\t\t\t\t@IdMoneda\t\t= @Moneda\t\t\t,\r\n\t\t\t\t\t\t@Balance\t\t= @Balance_suplidor OUTPUT\t; \r\n\t\t\t\r\n\t\t\t\tUPDATE cxpdbfsuplidor\tset Balsup = @Balance_suplidor Where codsup = @Codigo_suplidor\r\n\t\t\tEND \r\n\t\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\t\tEND \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Si tiene una entrada a contabilidad \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tIF @Codtra <> '' \r\n\t\tBEGIN \r\n\t\t\tUPDATE condbfregistros set \r\n\t\t\t\tNulo\t\t= 1\t\t\t,\r\n\t\t\t\tFecCan\t\t= @Feccan\t,\r\n\t\t\t\tNotCan\t\t= @Notcan\t,\r\n\t\t\t\tUsuCan\t\t= @Usucan\t\r\n\t\t\tWhere NumReg\t= @Codtra\r\n\r\n\t\tEND \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\r\n\t\t---------- Actualizando detalle de compras ( Cantidad devuelta y costo Dev ) -------------------------------------\r\n\t\tUPDATE com SET \r\n\t\t\t\t\t  com.Candev\t= com.Candev\t-\tdet.candev\r\n\t\t\t\t\t, com.Cosdev\t= com.Cosdev\t-\tround(det.moncos / det.candev ,2)\r\n\r\n\t\tFROM invdbfdetcompras AS com\r\n\r\n\t\t\tINNER JOIN  invdbfdetdevcompras as det on det.numdev = @Numdev and det.codpro = com.codpro \r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo actualizar el detalle de compras, los productos devueltos.', 16, 1);  \r\n\t\tEND\r\n\t\t---------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Crea variable de XML para parametro en movimiento inventario\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tDECLARE @cDetalle_xml XML = \r\n\t\t(\r\n\t\t\tSELECT Codpro, Coduni, Candev AS Cantidad, predev AS Precio, Moncos, Contenido, Tasitb AS Tasa_itbis\r\n\t\t\tFROM invdbfdetdevventas AS det\r\n\t\t\tWHERE Numdev = @Numdev\r\n\t\t\tFOR XML PATH('Detalle'), ROOT('Encabezado')\r\n\t\t);\r\n\t\t\r\n\r\n\r\n\t\t-------------------- Procedimiento para el control del inventario\r\n\t\tEXECUTE\tpa_inv_registros\r\n\t\t\t\t  @cDetalle_xml\t\t\t= @cDetalle_xml\r\n\t\t\t\t, @cnumero_documento\t= @Numdev\r\n\t\t\t\t, @cfecha\t\t\t\t= @Fecha_devolucion\r\n\t\t\t\t, @cDescripcion\t\t\t= @Nomsup\r\n\t\t\t\t, @nAlmacen\t\t\t\t= @Almacen\r\n\t\t\t\t, @nSucursal\t\t\t= @Sucursal\r\n\t\t\t\t, @cTipoDocumento\t\t= 'CANC. DEV. COMPRA'\r\n\t\t\t\t, @Entrada_salida\t\t= 1\t\t\t\t---- 1 Entrada,\t\t\t2 = Salida\r\n\t\t---------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\tIF @@TRANCOUNT > 0 \r\n\t\t\tCOMMIT TRANSACTION\t;\r\n\r\n\r\n\tSELECT @Numdev as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tINT\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tVARCHAR(MAX)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tVARCHAR(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tINT\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\tSELECT '' as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "pa_Inv_inventario_inicial",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\n-- =============================================\r\n-- Author:\t\tSPS\r\n-- Creado date: 13 nov 2023\r\n-- Description:\tSalvar el inventario inicial para luego hacer el cierre \r\n--\t\t\t\tInventario y detalle, esto esta en duke_comun \r\n--\t\t\t\t\r\n\r\n-- Actualizaciones\t\tdescripcion\t\t\t\t\t\r\n-- 29-06-2024\t\t\tcorreccion del error al modificar registros \r\n--\t\t\t\t\t\t\r\n-- =============================================\r\n\r\nCreate                                                                                           PROCEDURE [dbo].[pa_Inv_inventario_inicial]\r\n\r\n\t@cDetalle_xml\t\tXML\t\t\t\t\r\n\r\n\r\n\r\n----WITH ENCRYPTION\r\n\r\nAS\r\n\r\nSET NOCOUNT ON\t;\r\n\r\nDECLARE @cNumero\t\t\tvarchar(10)\t\t,\r\n\t\t@cProceso\t\t\tnvarchar(30)\t,\t\t--INSERTAR,\t\t\tMODIFICAR\r\n\r\n\t\t@Fecha\t\t\t\tdate\t\t\t,\r\n\t\t@cHora\t\t\t\tnvarchar(10)\t= CONVERT(nvarchar, GETDATE(), 108) \t,\r\n\r\n\t\t@Codemp\t\t\t\tint\t\t\t\t,\r\n\t\t@Codalm\t\t\t\ttinyint\t\t\t,\r\n\t\t@Sucursal\t\t\ttinyint\t\t\t,\r\n\r\n\t\t@nTotal\t\t\t\tnumeric(18,2)\t\t\t\t,\r\n\r\n\t\t@lError\t\t\t\tbit\t\t\t\t= 'false' \t,\r\n\t\t@cMensajesError\t\tnvarchar(MAX)\t= '' \t\t,\r\n\t\t@cfecha_registro\tdatetime\t\t= GETDATE()\t\t;\r\n\r\n\r\n---------- Extraer el número del xml\r\nSELECT\t \r\n\t\t  @cNumero\t\t\t= T.Item.query('Numero').value('.','varchar(10)') \r\n\t\t, @cProceso\t\t\t= T.Item.query('Proceso').value('.','varchar(30)') \r\n\t\t\r\n\t\t, @Codemp\t\t\t= T.Item.query('Codemp').value('.','int')  \r\n\t\t, @Codalm\t\t\t= T.Item.query('Codalm').value('.','tinyint')\t\r\n\t\t, @Sucursal\t\t\t= T.Item.query('Sucursal').value('.','tinyint')\t\r\n\t\t\r\nFROM\t@cDetalle_xml.nodes('Encabezado') AS T(Item)\t;\r\n-----------------------------------------------------------------------------\r\n\r\n\r\n\r\n----------------- Validaciones\r\n\r\nIF ( @cNumero = '' or @cNumero is null ) and ( @cProceso = 'MODIFICAR' ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El número de registro para modificar no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF (@cProceso is null ) or ( @cProceso = '' ) OR (@cProceso <> 'INSERTAR' AND @cProceso <> 'MODIFICAR' ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El proceso a ejecutar (CREAR, MODIFICAR) no puede estar en blanco o no es válido.' ;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codemp <= 0 ) or ( @Codemp IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del usuario no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codalm <= 0 ) or ( @Codalm IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del almacen no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Sucursal <= 0 ) or ( @Sucursal IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código de la sucursal no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT '' as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n------- Fin de Validaciones --------------------------------------------\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\r\n\t\tIF @cProceso = 'INSERTAR' \r\n\t\t\tBEGIN \r\n\r\n\r\n\t\t\t---------------------------------------------------------------------\r\n\t\t\t---------- Genero Secuencia \t\t\t\t\t\t\t\t\t\t \r\n\t\t\t---------------------------------------------------------------------\r\n\t\t\tSelect @cNumero = RIGHT( '0000000000' + CONVERT(VARCHAR(10), isnull(CONVERT(int, MAX(Numero)),0) + 1), 10 ) \r\n\t\t\tfrom duke_comun..Invdbfinventarioinicial\r\n\r\n\r\n\t\t\t------------Salvando Encabezado -------------------------------------\r\n\t\t\tINSERT INTO duke_comun..Invdbfinventarioinicial\r\n\t\t\t\t(\t Numero, Fecha, Hora, Codemp, Procesado, Codalm, Nulo, Feccan\r\n\t\t\t\t\t, Notcan, Usucan, Sucursal, Refreg, Codtra\r\n\r\n\t\t\t\t)\r\n\t\t\t\t\t\r\n\t\t\tSELECT \t Numero\t\t\t= @cNumero\r\n\t\t\t\t\t, Fecha\t\t\t= T.Item.query('Fecha').value('.','date')\r\n\t\t\t\t\t, Hora\t\t\t= @cHora\r\n\t\t\t\t\t, Codemp\t\t= T.Item.query('Codemp').value('.','Int')\r\n\t\t\t\t\t, Procesado\t\t= ''\r\n\t\t\t\t\t, Codalm\t\t= T.Item.query('Codalm').value('.','Int')\r\n\t\t\t\t\t, Nulo\t\t\t= 0\r\n\t\t\t\t\t, Feccan\t\t= ''\r\n\t\t\t\t\t, Notcan\t\t= ''\r\n\t\t\t\t\t, Usucan\t\t= 0\r\n\t\t\t\t\t, Sucursal\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t\t\t\t, Refreg\t\t= T.Item.query('Refreg').value('.','nvarchar(50)') \r\n\t\t\t\t\t, Codtra\t\t= ''\r\n\r\n\t\t\tFROM @cDetalle_xml.nodes('Encabezado') as T(Item)\t;\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se pudo salvar en el encabezado del inventario inicial.', 16, 1);  \r\n\t\t\tEND\r\n\r\n\t\tEND\r\n\r\n\r\n\r\n\t\tIF @cproceso = 'MODIFICAR'\r\n\r\n\t\t\tBEGIN\r\n\r\n\t\t\t\t--------- Borra detalle\r\n\t\t\t\tDELETE FROM duke_comun..Invdbfdetinventarioinicial where Numero = @cNumero\r\n\r\n\r\n\t\t\t\tUPDATE duke_comun.dbo.Invdbfinventarioinicial SET\r\n\r\n\t\t\t\t\t Fecha\t\t\t= T.Item.query('Fecha').value('.','date')\r\n\t\t\t\t\t, Codemp\t\t= T.Item.query('Codemp').value('.','Int')\r\n\t\t\t\t\t, Procesado\t\t= ''\r\n\t\t\t\t\t, Codalm\t\t= T.Item.query('Codalm').value('.','Int')\r\n\t\t\t\t\t, Sucursal\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t\t\t\t, Refreg\t\t= T.Item.query('Refreg').value('.','nvarchar(50)') \r\n\t\t\t\t\t, Codtra\t\t= ''\r\n\r\n\r\n\t\t\t\tFROM\t@cDetalle_xml.nodes('Encabezado') AS T(Item)\r\n\r\n\t\t\t\tWHERE Numero = @cNumero\t;\r\n\r\n\t\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\t\tBEGIN\r\n\t\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\t\tRAISERROR ('No se pudo actualizar los datos en el encabezado del inventario inicial.', 16, 1);  \r\n\t\t\t\tEND\r\n\r\n\t\tEND\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\t------------Salvando Detalle -------------------------------------\r\n\t\tINSERT INTO duke_comun..Invdbfdetinventarioinicial\r\n\t\t\t\t( Numero, Codpro, Coduni, Canpro, Canant, Conpro, Conant, Orden, Costo\t)\r\n\r\n\t\tSELECT\t  Numero\t\t= @cNumero\r\n\t\t\t\t, Codpro\t\t= T.Item.query('Codpro').value('.','Int')\r\n\t\t\t\t, Coduni\t\t= T.Item.query('Coduni').value('.','Int')\r\n\t\t\t\t, Canpro\t\t= T.Item.query('Canpro').value('.','Numeric(18,4)') \r\n\t\t\t\t, Canant\t\t= T.Item.query('Canant').value('.','Numeric(18,4)') \r\n\t\t\t\t, Conpro\t\t= T.Item.query('Conpro').value('.','Numeric(18,4)') \r\n\t\t\t\t, Conant\t\t= T.Item.query('Conant').value('.','Numeric(18,4)') \r\n\t\t\t\t, Orden\t\t\t= T.Item.query('Orden').value('.','Int')\r\n\t\t\t\t, Costo\t\t\t= T.Item.query('Costo').value('.','Numeric(18,6)') \r\n\r\n\t\tFROM @cDetalle_xml.nodes('Encabezado/Detalle') as T(Item)\t;\r\n\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo salvar los datos en el detalle del inventario inicial.', 16, 1);  \r\n\t\tEND\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tCOMMIT TRANSACTION\t;\r\n\r\n\tSELECT @cNumero as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tint\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tnvarchar(MAX)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tnvarchar(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tint\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\r\n\tSELECT '' as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "pa_inv_ordenes_compras",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\n\r\n-- =============================================\r\n-- Author:\t\tSPS\r\n-- Creado date: 22 ago 2023\r\n-- Description:\tcrear y modificar las ordenes de compras\r\n\r\n-- Actualizaciones\t\tdescripcion\t\t\t\t\t\t\r\n-- 09-02-2024\t\t\tcantidad de decimales en el detalle seis (6) en cantidad y precio\r\n-- 09-04-2025\t\t\tse le agregó la moneda \r\n-- 18-06-2025\t\t\topcion de generar secuencia por sucursal\r\n-- =============================================\r\n\r\nCreate                                                                                         PROCEDURE [dbo].[pa_inv_ordenes_compras]\r\n\r\n\t@cDetalle_xml\t\tXML\t\t\t\r\n\r\n\r\n----WITH ENCRYPTION\r\n\r\nAS\r\n\r\nSET NOCOUNT ON\t;\r\n\r\nDECLARE @cNumord\t\t\tvarchar(10)\t\t\t\t\t,\r\n\t\t@csecuencia\t\t\tvarchar(10)\t\t\t\t\t,\r\n\t\t@cProceso\t\t\tvarchar(20)\t\t\t\t\t,\r\n\t\t@cFecha\t\t\t\tdate\t\t\t\t\t\t,\r\n\r\n\t\t@cHora\t\t\t\tvarchar(10)\t= CONVERT(nvarchar, GETDATE(), 108) \t,\r\n\t\t@Codsup\t\t\t\tint\t\t\t\t\t\t\t,\r\n\t\t@Codusu\t\t\t\tint\t\t\t\t\t\t\t,\r\n\t\t@Sucursal\t\t\ttinyint\t\t\t\t\t\t,\r\n\t\t@Moneda\t\t\t\ttinyint\t\t\t\t\t\t,\r\n\t\t\r\n\t\t@nTotal\t\t\t\tnumeric(18,2)\t\t\t\t,\r\n\t\t@lError\t\t\t\tbit\t\t\t\t= 'false' \t,\r\n\t\t@cMensajesError\t\tnvarchar(MAX)\t= '' \t\t,\r\n\t\t@cfecha_registro\tdatetime\t\t= GETDATE()\t\t;\r\n\r\n\t\t\r\n\r\n\r\n-------- Extraer el número del xml\r\nSELECT\t @cNumord\t\t\t= T.Item.query('Numord').value('.','varchar(10)') \r\n\t\t, @cProceso\t\t\t= T.Item.query('Proceso').value('.','varchar(30)') \r\n\t\t, @cFecha\t\t\t= T.Item.query('Fecord').value('.','date')  \r\n\t\t, @Codsup\t\t\t= T.Item.query('Codsup').value('.','int')  \r\n\t\t, @nTotal\t\t\t= T.Item.query('Totord').value('.','numeric(18,2)')  \r\n\t\t, @Codusu\t\t\t= T.Item.query('Codusu').value('.','Int')\r\n\t\t, @Sucursal\t\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t, @Moneda\t\t\t= T.Item.query('Moneda').value('.','tinyint')\r\n\r\nFROM\t@cDetalle_xml.nodes('Encabezado') AS T(Item)\t;\r\n\r\n\r\n--------------- Validaciones\r\nIF ( @cNumord = ''  or @cNumord is null ) and ( @cProceso = 'MODIFICAR' ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El número de Orden de compra a modificar no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF (@cProceso is null ) or ( @cProceso = '' ) OR (@cProceso <> 'INSERTAR' AND @cProceso <> 'MODIFICAR') \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El proceso a ejecutar (INSERTAR, MODIFICAR) no puede estar en blanco o no es válido.' ;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @cFecha = '' ) or ( @cFecha IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La fecha de la Orden de compra  no es válida.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codsup <= 0 ) or ( @Codsup IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del suplidor no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Codusu = 0 ) or ( @Codusu IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: El código del usuario no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n\r\nIF ( @Sucursal = 0 ) or ( @Sucursal IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La código de la sucursal no es válido.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Moneda = 0 ) or ( @Moneda IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Error: La moneda no es válida.'\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT '' as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n----- Fin de Validaciones --------------------------------------------\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\r\n\t\tIF @cProceso = 'INSERTAR' \r\n\t\tBEGIN \r\n\r\n\r\n\t\t\t---------------------------------------------------------------------\r\n\t\t\t---------- Genero Secuencia \t\t\t\t\t\t\t\t\t\t \r\n\t\t\t---------------------------------------------------------------------\r\n\t\t\tEXECUTE\t[dbo].[pa_gen_genera_secuencia]\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t@nidsecuencia\t= 5\t\t,\t\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t@nIdsucursal\t= @Sucursal\t\t,\t\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t@csecuencia\t\t= @cNumord OUTPUT\t\t\r\n\t\t\t\t\t\t\r\n\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t----------Salvando Encabezado -------------------------------------\r\n\t\t\tINSERT INTO invdbfordenes\r\n\t\t\t\t( \r\n\t\t\t\t\tnumord, fecord, reford, totord, totdes, codsup, tipord, horord\r\n\t\t\t\t\t, totitb, totfle , codusu, comord, subtot, nulo, feccan, usucan\r\n\t\t\t\t\t, notcan, estord, numcom, totcos, sucursal, tipitb, procesado\r\n\t\t\t\t\t, sumfle, moneda\r\n\t\t\t\t\t\t\t\t\t   \r\n\t\t\t\t)\r\n\t\t\t\r\n\t\t\tSELECT \t\r\n\t\t\t\t\t  numord\t\t= @cNumord\r\n\t\t\t\t\t, fecord\t\t= T.Item.query('Fecord').value('.','Datetime')\r\n\t\t\t\t\t, reford\t\t= T.Item.query('Reford').value('.','nvarchar(15)') \r\n\t\t\t\t\t, totord\t\t= T.Item.query('Totord').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totdes\t\t= T.Item.query('Totdes').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, codsup\t\t= T.Item.query('Codsup').value('.','Int')\r\n\t\t\t\t\t, tipord\t\t= T.Item.query('Tipord').value('.','Int')\r\n\r\n\t\t\t\t\t, horord\t\t= @cHora\r\n\t\t\t\t\t, Totitb\t\t= T.Item.query('Totitb').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totfle\t\t= T.Item.query('Totfle').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Codusu\t\t= T.Item.query('Codusu').value('.','Int')\r\n\t\t\t\t\t, comord\t\t= T.Item.query('Comord').value('.','nvarchar(200)') \r\n\t\t\t\t\t\r\n\t\t\t\t\t, Subtot\t\t= T.Item.query('Subtot').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Nulo\t\t\t= 0\r\n\t\t\t\t\t, Feccan\t\t= ''\r\n\t\t\t\t\t, Usucan\t\t= 0\r\n\t\t\t\t\t, Notcan\t\t= ''\r\n\t\t\t\t\t\r\n\t\t\t\t\t, estord\t\t= 0\r\n\t\t\t\t\t, numcom\t\t= ''\r\n\t\t\t\t\t, Totcos\t\t= T.Item.query('Totcos').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Sucursal\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t\t\t\t, tipitb\t\t= T.Item.query('Tipitb').value('.','tinyint')\r\n\r\n\t\t\t\t\t, procesado\t\t= ''\r\n\t\t\t\t\t, sumfle\t\t= 0\r\n\t\t\t\t\t, moneda\t\t= T.Item.query('Moneda').value('.','int')\r\n\r\n\t\t\tFROM @cDetalle_xml.nodes('Encabezado') as T(Item)\t;\r\n\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se registro ninguna operación, Registros afectados (cero).', 16, 1);  \r\n\t\t\tEND\r\n\t\t\t------------------------------------------------------------------------------------------------\r\n\t\t\r\n\t\tEND\r\n\r\n\t\t\r\n\r\n\r\n\r\n\r\n\r\n\t\tIF @cproceso = 'MODIFICAR'\r\n\t\tBEGIN\r\n\r\n\t\t\t--------- Borra detalle\r\n\t\t\tDELETE FROM invdbfdetordenes where numord = @cNumord\r\n\r\n\r\n\r\n\t\t\tUPDATE dbo.invdbfordenes SET\r\n\t\t\t\r\n\t\t\t\t\t fecord\t\t\t= T.Item.query('Fecord').value('.','Datetime')\r\n\t\t\t\t\t, reford\t\t= T.Item.query('Reford').value('.','nvarchar(15)') \r\n\t\t\t\t\t, totord\t\t= T.Item.query('Totord').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totdes\t\t= T.Item.query('Totdes').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, codsup\t\t= T.Item.query('Codsup').value('.','Int')\r\n\t\t\t\t\t, tipord\t\t= T.Item.query('Tipord').value('.','Int')\r\n\r\n\t\t\t\t\t, horord\t\t= @cHora\r\n\t\t\t\t\t, Totitb\t\t= T.Item.query('Totitb').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Totfle\t\t= T.Item.query('Totfle').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Codusu\t\t= T.Item.query('Codusu').value('.','Int')\r\n\t\t\t\t\t, comord\t\t= T.Item.query('Comord').value('.','nvarchar(200)') \r\n\t\t\t\t\t\r\n\t\t\t\t\t, Subtot\t\t= T.Item.query('Subtot').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Nulo\t\t\t= 0\r\n\t\t\t\t\t, Feccan\t\t= ''\r\n\t\t\t\t\t, Usucan\t\t= 0\r\n\t\t\t\t\t, Notcan\t\t= ''\r\n\t\t\t\t\t\r\n\t\t\t\t\t, estord\t\t= 0\r\n\t\t\t\t\t, numcom\t\t= ''\r\n\t\t\t\t\t, Totcos\t\t= T.Item.query('Totcos').value('.','Numeric(18,2)') \r\n\t\t\t\t\t, Sucursal\t\t= T.Item.query('Sucursal').value('.','Int')\r\n\t\t\t\t\t, tipitb\t\t= T.Item.query('Tipitb').value('.','tinyint')\r\n\r\n\t\t\t\t\t, procesado\t\t= ''\r\n\t\t\t\t\t, sumfle\t\t= 0\r\n\r\n\t\t\tFROM\t@cDetalle_xml.nodes('Encabezado') AS T(Item)\r\n\r\n\t\t\tWHERE Numord = @cNumord\t;\r\n\r\n\r\n\t\t\tIF @@ROWCOUNT <= 0 \r\n\t\t\tBEGIN\r\n\t\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\t\tRAISERROR ('No se registro ninguna operación, Registros afectados (cero).', 16, 1);  \r\n\t\t\tEND\r\n\t\tEND\r\n\t\t------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\r\n\r\n\t\t------------Salvando Detalle de ordenes de compras -------------------------------------\r\n\t\tINSERT INTO invdbfdetordenes\r\n\t\t\t\t( numord, codpro, canord, preord, mondes, coduni, monitb, moncos\r\n\t\t\t\t\t,monimp, orden, pordes, canrec, despro, conuni, contenido\r\n\r\n\t\t\t\t)\r\n\t\t\t\t\r\n\t\tSELECT \t\t \r\n\t\t\t  numord\t\t= @cNumord\r\n\t\t\t, Codpro\t\t= T.Item.query('Codpro').value('.','Int')\r\n\t\t\t, canord\t\t= T.Item.query('Canord').value('.','Numeric(18,6)') \r\n\t\t\t, preord\t\t= T.Item.query('Preord').value('.','Numeric(18,6)') \r\n\t\t\t, Mondes\t\t= T.Item.query('Mondes').value('.','Numeric(18,2)') \r\n\t\t\t, Coduni\t\t= T.Item.query('Coduni').value('.','Int')\r\n\t\t\t, Monitb\t\t= T.Item.query('Monitb').value('.','Numeric(18,2)') \r\n\t\t\t, Moncos\t\t= T.Item.query('Moncos').value('.','Numeric(18,2)') \r\n\t\t\t, Monimp\t\t= T.Item.query('Monimp').value('.','Numeric(18,2)') \r\n\t\t\t, orden\t\t\t= T.Item.query('Orden').value('.','Int')\r\n\t\t\t, Pordes\t\t= T.Item.query('Pordes').value('.','Numeric(18,2)') \r\n\t\t\t, canrec\t\t= 0\r\n\t\t\t, Despro\t\t= T.Item.query('Despro').value('.','nvarchar(200)') \r\n\t\t\t, Conuni\t\t= T.Item.query('Conuni').value('.','Numeric(18,4)') \r\n\t\t\t, Contenido\t\t= T.Item.query('Contenido').value('.','Numeric(18,4)') \r\n\t\t\t\r\n\r\n\t\tFROM @cDetalle_xml.nodes('Encabezado/Detalle') as T(Item)\t;\r\n\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se registro ninguna operación en el detalle de Orden de Compra.', 16, 1);  \r\n\t\tEND\r\n\t\t------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\t\tIF @@TRANCOUNT > 0 \r\n\t\t\tCOMMIT TRANSACTION\t;\r\n\r\n\tSELECT @cNumord as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tint\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tnvarchar(MAX)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tnvarchar(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tint\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\tSELECT '' as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n\r\n\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "pa_inv_ordenes_compras_cancelacion",
+      "type_desc": "SQL_STORED_PROCEDURE",
+      "encrypted": 0,
+      "definition": "\r\n-- =============================================\r\n-- Author:\t\tSPS\r\n-- Creado DATE: 22 nov 2024\r\n-- Description:\tMarcar las orden de compra como cancelada \r\n--\t\t\t\ty salvar la tabla de auditoria de cancelación bitacora \t\t\t\t\r\n\r\n\r\n\r\n-- Actualizaciones\t\tdescripcion\t\t\t\t\t\t\r\n-- 01-01-2023\t\r\n-- =============================================\r\n\r\nCreate                                        PROCEDURE [dbo].[pa_inv_ordenes_compras_cancelacion]\r\n\r\n\t\t@Numord\t\t\t\tVARCHAR(10)\t\t\t\t\t\t,\r\n\t\t@Notcan\t\t\t\tVARCHAR(100)\t\t\t\t\t,\r\n\t\t@Feccan\t\t\t\tDATE\t\t\t\t\t\t\t,\r\n\t\t@Usucan\t\t\t\tINT\t\t\t\t\t\t \t\t,\r\n\t\t@Sucursal\t\t\tTINYINT\t\t\t\t\t\t\t\r\n\r\n\r\n----WITH ENCRYPTION\r\n\r\nAS\r\n\r\n\r\nSET NOCOUNT ON\t;\r\n\r\n\r\nDECLARE \r\n\t\t\t@cHora\t\t\t\t\t\t\tVARCHAR(10)\t\t= CONVERT(VARCHAR, GETDATE(), 108) \t\t,\r\n\t\t\t@Nomsup\t\t\t\t\t\t\tVARCHAR(100)\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Fecha_orden\t\t\t\t\tDATE\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Moneda\t\t\t\t\t\t\tINT\t\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@idRegistro_cancelacion\t\t\tINT\t\t\t\t= 0\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Estatus_periodo_contable\t\tSMALLINT\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\t\t\t@Almacen\t\t\t\t\t\ttinyint\t\t\t\t\t\t\t\t\t\t\t\t\t,\r\n\r\n\t\t\t@Permiso_fecha_anterior\t\t\tBIT\t\t\t\t= 'false' \t\t\t\t\t\t\t\t,\r\n\t\t\t@lError\t\t\t\t\t\t\tBIT\t\t\t\t= 'false' \t\t\t\t\t\t\t\t,\r\n\t\t\t@cMensajesError\t\t\t\t\tVARCHAR(MAX)\t= '' \t\t\t\t\t\t\t\t\t,\r\n\t\t\t@cfecha_registro\t\t\t\tDATEtime\t\t= GETDATE()\t\t\t\t\t\t\t\t;\r\n\r\n\r\n\r\n\r\n\r\n--------------- Validaciones\r\nIF ( @Numord = ''  or @Numord is null ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El número de orden de compra no es válido.' + CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Feccan = '' ) or ( @Feccan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'La fecha de cancelación no es válida.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Usucan <= 0 ) or ( @Usucan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El código del usuario que registra la cancelación no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Notcan = '' ) or ( @Notcan IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El concepto de cancelación no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF ( @Sucursal = '' ) or ( @Sucursal IS NULL ) \r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'La código de la sucursal no es válido.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF EXISTS( SELECT Numord from invdbfordenes where Numord = @Numord and nulo = 1 )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'Esta orden de compra ya está cancelada.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF NOT EXISTS( SELECT Numord from invdbfordenes where Numord = @Numord)\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El número de orden de compra no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\nIF EXISTS( SELECT procesado from invdbfordenes where Numord = @Numord and procesado <> '' )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'La orden de compra ya fue procesada, no se pued cancelar.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n\r\n------ Validar que el usuario exista \r\nIF NOT EXISTS ( SELECT codemp from nomdbfempleados where codemp = @Usucan )\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'El código del empleado no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n------ Capturar datos de la orden de compra \r\nSELECT\t@Fecha_orden\t\t\t\t= Fecord\t,\r\n\t\t@Nomsup\t\t\t\t\t\t= Nomsup\t\r\nFROM invdbfordenes as ord \r\n\t\tinner join cxpdbfsuplidor as sup on ord.codsup = sup.codsup \r\nWHERE Numord = @Numord\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n------ Validar Periodo contable \r\nSELECT  @Estatus_periodo_contable = dbo.fun_gen_obtener_estatus_periodo_contable( @Fecha_orden)  ; \r\nIF @Estatus_periodo_contable <> 0\r\nBEGIN \r\n\tIF @Estatus_periodo_contable = 1\r\n\tBEGIN \r\n\t\tSET @cMensajesError = @cMensajesError + 'El periodo contable está cerrado, no se puede cancelar.'\t+ CHAR(13) +\tCHAR(10)\t; \r\n\t\tSET @lError = 'true'  ;\r\n\tEND\r\n\r\n\tIF @Estatus_periodo_contable  = -1 \r\n\tBEGIN \r\n\t\tSET @cMensajesError = @cMensajesError + 'El periodo contable no existe.'\t+ CHAR(13) +\tCHAR(10)\t;\r\n\t\tSET @lError = 'true'  ;\r\n\tEND\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n------ Valida permisos para cancelar registros de fechas anteriores \r\nSelect @Permiso_fecha_anterior = Valor from nomdbfpermisos2 where CodEmp = @Usucan And Numero = 9\r\n\r\nIF @Permiso_fecha_anterior <> 1 and @Fecha_orden <> convert(VARCHAR, GETDATE()\t, 112)\r\nBEGIN \r\n\tSET @cMensajesError = @cMensajesError + 'No tiene permisos para cancelar registros de fechas anteriores.' + CHAR(13) +\tCHAR(10)\t;\r\n\tSET @lError = 'true'  ;\r\nEND\r\n------------------------------------------------------------------------------------------------------------------------\r\n\r\n\r\nIF ( @lError = 'true' ) \r\nBEGIN\r\n\tSELECT '' as Retorno, @cMensajesError as cErrorMessage ;\r\n\tRETURN \r\nEND\r\n------- Fin de Validaciones --------------------------------------------\r\n\r\n\r\n\r\nBEGIN TRANSACTION\t\r\n\r\n\tBEGIN TRY \r\n\r\n\r\n\t\t\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Actualizar el status de la orden como nulo \r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tUPDATE invdbfordenes SET \r\n\t\t\t\tNulo\t\t= 1,\r\n\t\t\t\tFecCan\t\t= @Feccan\t,\r\n\t\t\t\tNotCan\t\t= @Notcan\t,\r\n\t\t\t\tUsuCan\t\t= @Usucan\t\r\n\r\n\t\tWHERE\tNumord\t\t= @Numord \r\n\r\n\r\n\t\tIF @@ROWCOUNT <= 0 \r\n\t\tBEGIN\r\n\t\t\tROLLBACK TRANSACTION\t;\r\n\t\t\tRAISERROR ('No se pudo actualizar el estatus en la tabla de orden de compras.', 16, 1);  \r\n\t\tEND\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\t-- Salvar en la tabla de auditoria Bitacora\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\t\tEXECUTE pa_gen_auditoria_cancelacion\r\n\t\t\t\t@idRegistro\t\t\t\t\t= @idRegistro_cancelacion\tOUTPUT\t,\r\n\t\t\t\t@Idusuario \t\t\t\t\t= @Usucan\t\t\t\t\t\t\t,\r\n\t\t\t\t@Idmodulo \t\t\t\t\t= 1\t\t\t\t\t\t\t\t\t,\r\n\t\t\t\t@Proceso \t\t\t\t\t= 'ORDEN DE COMPRAS'\t\t\t\t,\r\n\t\t\t\t@Funcion\t\t\t\t\t= 'CANCELACION'\t\t\t\t\t\t,\t\t\r\n\t\t\t\t@nota \t\t\t\t\t\t= @Notcan\t\t\t\t\t\t\t,\t\r\n\t\t\t\t@documento \t\t\t\t\t= @Numord\t\t\t\t\t\t\t,\r\n\t\t\t\t@codigo \t\t\t\t\t= 0\t\t\t\t\t\t\t\t\t;\r\n\t\t----------------------------------------------------------------------------------------------------\r\n\r\n\r\n\r\n\r\n\r\n\t\tIF @@TRANCOUNT > 0 \r\n\t\t\tCOMMIT TRANSACTION\t;\r\n\r\n\r\n\tSELECT @Numord as Retorno\t;\r\n\r\nEND TRY \r\n\r\nBEGIN CATCH\r\n\r\n\tIF @@TRANCOUNT > 0 \r\n\t\tROLLBACK TRANSACTION\t;\r\n\r\n\tDECLARE @nError_Line\t\t\t\t\t\tINT\t\t\t\t= ERROR_LINE()\t\t\t\t,\r\n\t\t\t@cerror_message\t\t\t\t\t\tVARCHAR(MAX)\t= ERROR_MESSAGE()\t\t\t,\r\n\t\t\t@cNombre_Procedimiento_Almacenado\tVARCHAR(200)\t= OBJECT_NAME(@@PROCID)\t \t,\r\n\t\t\t@nError_Numero\t\t\t\t\t\tINT\t\t\t\t= ERROR_NUMBER()\t\t\t;\r\n\r\n\r\n\tSELECT '' as Retorno\r\n\t\t\t, ERROR_NUMBER() \t\t\tAS \tcErrorNumber  \r\n\t\t\t, ERROR_SEVERITY()\t\t\tAS \tcErrorSeverity \r\n\t\t\t, ERROR_STATE() \t\t\tAS \tcErrorState\r\n\t\t\t, OBJECT_NAME(@@PROCID)\t\tAS \tcErrorProcedure \r\n\t\t\t, ERROR_LINE() \t\t\t\tAS \tcErrorLine\r\n\t\t\t, ERROR_MESSAGE() \t\t\tAS \tcErrorMessage\t;\r\n\r\n\r\nEND CATCH\r\n\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "view_inv_compras",
+      "type_desc": "VIEW",
+      "encrypted": 0,
+      "definition": "--CREATE OR ALTER VIEW [dbo].[view_inv_ventas]\r\n--AS\r\n--SELECT     dbo.invdbfventas.numfac, dbo.invdbfventas.fecfac, dbo.invdbfventas.reffac, dbo.invdbfventas.totfac, dbo.invdbfventas.totdes, dbo.invdbfventas.codcli, dbo.invdbfventas.codcon, \r\n--                      dbo.invdbfventas.tipfac, dbo.invdbfventas.codven, dbo.invdbfventas.horfac, dbo.invdbfventas.venfac, dbo.invdbfventas.totitb, dbo.invdbfventas.totefe, dbo.invdbfventas.totche, \r\n--                      dbo.invdbfventas.tottar, dbo.invdbfventas.totvou, dbo.invdbfventas.nomcli, dbo.invdbfventas.rnccli, dbo.invdbfventas.totfle, dbo.invdbfventas.codusu, dbo.invdbfventas.totcos, \r\n--                      dbo.invdbfventas.ncffac, dbo.invdbfventas.comfac, dbo.invdbfventas.subtot, dbo.invdbfventas.nulo, duke_comun.dbo.cxcdbfclientes.dircli, duke_comun.dbo.cxcdbfclientes.balcli, \r\n--                      dbo.invdbfventas.codtra, duke_comun.dbo.cxcdbfclientes.codciu, duke_comun.dbo.cxcdbfclientes.codtip, duke_comun.dbo.cxcdbfclientes.codrut, duke_comun.dbo.cxcdbfclientes.noitbi, \r\n--                      dbo.nomdbfempleados.nomemp, dbo.invdbfventas.feccan, dbo.invdbfventas.notcan, dbo.invdbfventas.usucan, dbo.invdbfventas.notPag, dbo.invdbfventas.faccob, dbo.invdbfventas.numvou, \r\n--                      dbo.invdbfventas.totdev, dbo.invdbfventas.medpon, dbo.invdbfventas.totade, dbo.invdbfventas.totcam, dbo.invdbfventas.emacli, dbo.invdbfventas.telcli, dbo.invdbfventas.desveh, \r\n--                      dbo.invdbfventas.venlub, dbo.invdbfventas.numpla, dbo.invdbfventas.kmscam, dbo.invdbfventas.tiecam, dbo.invdbfventas.emp001, dbo.invdbfventas.emp002, dbo.invdbfventas.emp003, \r\n--                      dbo.invdbfventas.totgra, dbo.invdbfventas.totexe, dbo.invdbfventas.tottra, view_invdbfmonedas.abrmon\r\n--FROM         dbo.invdbfventas INNER JOIN\r\n--                      duke_comun.dbo.cxcdbfclientes ON dbo.invdbfventas.codcli = duke_comun.dbo.cxcdbfclientes.codcli \r\n--\t\t\t\t\t  INNER JOIN dbo.nomdbfempleados ON dbo.invdbfventas.codven = dbo.nomdbfempleados.CodEmp\r\n--\t\t\t\t\t  INNER JOIN view_invdbfmonedas ON dbo.invdbfventas.moneda = view_invdbfmonedas.codmon\r\n--GO\r\n\r\nCREATE   VIEW [dbo].[view_inv_compras]\r\nAS\r\nSELECT     dbo.invdbfcompras.numfac, dbo.invdbfcompras.fecfac, dbo.invdbfcompras.reffac, dbo.invdbfcompras.totfac, dbo.invdbfcompras.totdes, dbo.invdbfcompras.codsup, dbo.invdbfcompras.codcon, \r\n                      dbo.invdbfcompras.tipfac, dbo.invdbfcompras.horfac, dbo.invdbfcompras.venfac, dbo.invdbfcompras.totitb, dbo.invdbfcompras.totfle, dbo.invdbfcompras.codusu, dbo.invdbfcompras.totcos, \r\n                      dbo.invdbfcompras.ncffac, dbo.invdbfcompras.comfac, dbo.invdbfcompras.subtot, dbo.invdbfcompras.nulo, dbo.invdbfcompras.codtra, dbo.cxpdbfsuplidor.nomsup, dbo.cxpdbfsuplidor.dirsup, \r\n                      dbo.cxpdbfsuplidor.telsup, dbo.cxpdbfsuplidor.balsup, dbo.invdbfcompras.ORDfac, dbo.invdbfcompras.confac, dbo.invdbfcompras.refreg, dbo.cxpdbfsuplidor.rncsup, dbo.cxpdbfsuplidor.cuecon, \r\n                      dbo.cxpdbfsuplidor.cuegas, dbo.invdbfcompras.totdev, dbo.invdbfcompras.tipitb, dbo.invdbfcompras.codalm, dbo.invdbfcompras.sucursal, dbo.invdbfcompras.totcxp, dbo.invdbfcompras.codgas, \r\n                      dbo.invdbfcompras.tasa, dbo.invdbfcompras.moneda, dbo.invdbfcompras.sumfle, view_invdbfmonedas.abrmon\r\nFROM         dbo.invdbfcompras \r\n\t\t\tINNER JOIN dbo.cxpdbfsuplidor ON dbo.invdbfcompras.codsup = dbo.cxpdbfsuplidor.codsup\r\n\t\t\tINNER JOIN view_invdbfmonedas ON dbo.invdbfcompras.moneda = view_invdbfmonedas.codmon\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "view_inv_detalle_compras",
+      "type_desc": "VIEW",
+      "encrypted": 0,
+      "definition": "CREATE VIEW dbo.view_inv_detalle_compras\r\nAS\r\nSELECT        dbo.invdbfcompras.numfac, dbo.invdbfcompras.fecfac, dbo.invdbfcompras.reffac, dbo.invdbfcompras.totfac, dbo.invdbfcompras.totdes, dbo.invdbfcompras.codsup, dbo.invdbfcompras.codcon, dbo.invdbfcompras.tipfac, \r\n                         dbo.invdbfcompras.horfac, dbo.invdbfcompras.venfac, dbo.invdbfcompras.totitb, dbo.invdbfcompras.totfle, dbo.invdbfcompras.codusu, dbo.invdbfcompras.comfac, dbo.invdbfcompras.subtot, dbo.invdbfcompras.totcos, \r\n                         dbo.invdbfcompras.ncffac, dbo.invdbfcompras.nulo, dbo.invdbfcompras.codtra, dbo.invdbfdetcompras.codpro, dbo.invdbfdetcompras.cancom, dbo.invdbfdetcompras.precom, dbo.invdbfdetcompras.mondes, \r\n                         dbo.invdbfdetcompras.coduni, dbo.invdbfdetcompras.monitb, dbo.invdbfdetcompras.moncos, dbo.invdbfdetcompras.monimp, dbo.invdbfdetcompras.numord, dbo.invdbfdetcompras.pordes, dbo.invdbfdetcompras.candev, \r\n                         dbo.cxpdbfsuplidor.nomsup, dbo.cxpdbfsuplidor.dirsup, dbo.cxpdbfsuplidor.telsup, dbo.cxpdbfsuplidor.balsup, duke_comun.dbo.InvdbfProductos.despro, duke_comun.dbo.invdbfunidades.desuni, \r\n                         duke_comun.dbo.invdbfunidades.abruni, duke_comun.dbo.InvdbfProductos.itbpro, dbo.invdbfdetcompras.conuni, dbo.invdbfdetcompras.contenido\r\nFROM            dbo.cxpdbfsuplidor INNER JOIN\r\n                         duke_comun.dbo.InvdbfProductos INNER JOIN\r\n                         dbo.invdbfdetcompras INNER JOIN\r\n                         dbo.invdbfcompras ON dbo.invdbfdetcompras.numfac = dbo.invdbfcompras.numfac ON duke_comun.dbo.InvdbfProductos.codpro = dbo.invdbfdetcompras.codpro ON \r\n                         dbo.cxpdbfsuplidor.codsup = dbo.invdbfcompras.codsup INNER JOIN\r\n                         duke_comun.dbo.invdbfunidades ON dbo.invdbfdetcompras.coduni = duke_comun.dbo.invdbfunidades.coduni\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "view_inv_detalle_dev_compras",
+      "type_desc": "VIEW",
+      "encrypted": 0,
+      "definition": "\r\nCREATE VIEW [dbo].[view_inv_detalle_dev_compras]\r\nAS\r\nSELECT     dbo.invdbfdevcompras.numdev, dbo.invdbfdevcompras.fecdev, dbo.invdbfdevcompras.refdev, dbo.invdbfdevcompras.codsup, \r\n                      dbo.invdbfdevcompras.totdev, dbo.invdbfdevcompras.totitb, dbo.invdbfdevcompras.codusu, dbo.invdbfdevcompras.ncfdev, \r\n                      dbo.invdbfdevcompras.hordev, dbo.invdbfdevcompras.codtra, dbo.invdbfdevcompras.feccan, dbo.invdbfdevcompras.usucan, \r\n                      dbo.invdbfdevcompras.notcan, dbo.invdbfdevcompras.nulo, dbo.invdbfdevcompras.tipfac, dbo.invdbfdevcompras.notdev, \r\n                      dbo.invdbfdevcompras.tipdev, dbo.invdbfdetdevcompras.codpro, dbo.invdbfdetdevcompras.candev, dbo.invdbfdetdevcompras.predev, \r\n                      dbo.invdbfdetdevcompras.coduni, dbo.invdbfdetdevcompras.monitb, dbo.invdbfdetdevcompras.monimp, dbo.cxpdbfsuplidor.nomsup, \r\n                      dbo.cxpdbfsuplidor.dirsup, dbo.cxpdbfsuplidor.telsup, dbo.cxpdbfsuplidor.rncsup, Duke_comun.dbo.InvdbfProductos.despro, \r\n                      Duke_comun.dbo.invdbfunidades.desuni, Duke_comun.dbo.invdbfunidades.abruni, dbo.invdbfdetdevcompras.contenido, \r\n                      Duke_comun.dbo.InvdbfProductos.refpro, dbo.invdbfdetdevcompras.MonCos, dbo.invdbfdetdevcompras.conuni\r\nFROM         dbo.invdbfdevcompras INNER JOIN\r\n                      dbo.invdbfdetdevcompras ON dbo.invdbfdevcompras.numdev = dbo.invdbfdetdevcompras.numdev INNER JOIN\r\n                      dbo.cxpdbfsuplidor ON dbo.invdbfdevcompras.codsup = dbo.cxpdbfsuplidor.codsup INNER JOIN\r\n                      Duke_comun.dbo.InvdbfProductos ON dbo.invdbfdetdevcompras.codpro = Duke_comun.dbo.InvdbfProductos.codpro INNER JOIN\r\n                      Duke_comun.dbo.invdbfunidades ON dbo.invdbfdetdevcompras.coduni = Duke_comun.dbo.invdbfunidades.coduni\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "view_inv_detalle_ordenes",
+      "type_desc": "VIEW",
+      "encrypted": 0,
+      "definition": "\n\n\n\n\n\n\nCREATE VIEW dbo.view_inv_detalle_ordenes\r\nAS\r\nSELECT     dbo.invdbfordenes.numord, dbo.invdbfordenes.fecord, dbo.invdbfordenes.reford, dbo.invdbfordenes.totord, dbo.invdbfordenes.totdes, \r\n                      dbo.invdbfordenes.codsup, dbo.invdbfordenes.tipord, dbo.invdbfordenes.horord, dbo.invdbfordenes.totitb, dbo.invdbfordenes.totfle, \r\n                      dbo.invdbfordenes.codusu, dbo.invdbfordenes.comord, dbo.invdbfordenes.subtot, dbo.invdbfordenes.nulo, dbo.invdbfdetordenes.codpro, \r\n                      dbo.invdbfdetordenes.canord, dbo.invdbfdetordenes.preord, dbo.invdbfdetordenes.mondes, dbo.invdbfdetordenes.coduni, \r\n                      dbo.invdbfdetordenes.monitb, dbo.invdbfdetordenes.moncos, dbo.invdbfdetordenes.monimp, dbo.invdbfdetordenes.orden, \r\n                      dbo.invdbfdetordenes.pordes, Duke_Comun.dbo.InvdbfProductos.despro, Duke_Comun.dbo.invdbfunidades.desuni, \r\n                      Duke_Comun.dbo.invdbfunidades.abruni, dbo.cxpdbfsuplidor.nomsup, dbo.cxpdbfsuplidor.dirsup, dbo.cxpdbfsuplidor.telsup, \r\n                      dbo.cxpdbfsuplidor.balsup, Duke_Comun.dbo.InvdbfProductos.itbpro\r\nFROM         Duke_Comun.dbo.InvdbfProductos INNER JOIN\r\n                      dbo.invdbfdetordenes ON Duke_Comun.dbo.InvdbfProductos.codpro = dbo.invdbfdetordenes.codpro INNER JOIN\r\n                      dbo.invdbfordenes ON dbo.invdbfdetordenes.numord = dbo.invdbfordenes.numord INNER JOIN\r\n                      Duke_Comun.dbo.invdbfunidades ON dbo.invdbfdetordenes.coduni = Duke_Comun.dbo.invdbfunidades.coduni INNER JOIN\r\n                      dbo.cxpdbfsuplidor ON dbo.invdbfordenes.codsup = dbo.cxpdbfsuplidor.codsup\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "view_inv_dev_Compras",
+      "type_desc": "VIEW",
+      "encrypted": 0,
+      "definition": "\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nCREATE VIEW [dbo].[view_inv_dev_Compras]\r\nAS\r\nSELECT     dbo.invdbfdevcompras.numdev, dbo.invdbfdevcompras.fecdev, dbo.invdbfdevcompras.refdev, dbo.invdbfdevcompras.codsup, dbo.invdbfdevcompras.totdev, \r\n                      dbo.invdbfdevcompras.totitb, dbo.invdbfdevcompras.codusu, dbo.invdbfdevcompras.ncfdev, dbo.invdbfdevcompras.hordev, dbo.invdbfdevcompras.codtra, \r\n                      dbo.invdbfdevcompras.feccan, dbo.invdbfdevcompras.usucan, dbo.invdbfdevcompras.notcan, dbo.invdbfdevcompras.nulo, dbo.invdbfdevcompras.tipfac, \r\n                      dbo.invdbfdevcompras.notdev, dbo.invdbfdevcompras.tipdev, dbo.cxpdbfsuplidor.nomsup, dbo.cxpdbfsuplidor.dirsup, dbo.cxpdbfsuplidor.telsup, \r\n                      dbo.cxpdbfsuplidor.rncsup, dbo.invdbfdevcompras.ncffac, dbo.invdbfcompras.reffac, dbo.invdbfdevcompras.codalm, dbo.invdbfdevcompras.sucursal, \r\n                      dbo.invdbfdevcompras.moneda, dbo.invdbfdevcompras.tasa, dbo.invdbfcompras.tasa AS tasa_anterior, dbo.invdbfmonedas.desmon, \r\n                      dbo.invdbfmonedas.abrmon\r\nFROM         dbo.cxpdbfsuplidor INNER JOIN\r\n                      dbo.invdbfdevcompras ON dbo.cxpdbfsuplidor.codsup = dbo.invdbfdevcompras.codsup INNER JOIN\r\n                      dbo.invdbfcompras ON dbo.invdbfdevcompras.refdev = dbo.invdbfcompras.numfac INNER JOIN\r\n                      dbo.invdbfmonedas ON dbo.invdbfdevcompras.moneda = dbo.invdbfmonedas.codmon\r\n\r\n"
+    },
+    {
+      "schema_name": "dbo",
+      "name": "view_inv_ordenes",
+      "type_desc": "VIEW",
+      "encrypted": 0,
+      "definition": "\n\n\n\n\n\n\nCREATE VIEW dbo.view_inv_ordenes\r\nAS\r\nSELECT     dbo.invdbfordenes.numord, dbo.invdbfordenes.fecord, dbo.invdbfordenes.reford, dbo.invdbfordenes.totord, dbo.invdbfordenes.totdes, \r\n                      dbo.invdbfordenes.codsup, dbo.invdbfordenes.tipord, dbo.invdbfordenes.horord, dbo.invdbfordenes.totitb, dbo.invdbfordenes.totfle, \r\n                      dbo.invdbfordenes.codusu, dbo.invdbfordenes.comord, dbo.invdbfordenes.subtot, dbo.invdbfordenes.nulo, dbo.cxpdbfsuplidor.nomsup, \r\n                      dbo.cxpdbfsuplidor.telsup, dbo.cxpdbfsuplidor.dirsup\r\nFROM         dbo.invdbfordenes INNER JOIN\r\n                      dbo.cxpdbfsuplidor ON dbo.invdbfordenes.codsup = dbo.cxpdbfsuplidor.codsup\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    }
+  ],
+  "parameters": [
+    {
+      "object_name": "pa_Inv_compras",
+      "parameter_id": 1,
+      "name": "@cDetalle_xml",
+      "type_name": "xml",
+      "max_length": -1,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_compras",
+      "parameter_id": 2,
+      "name": "@Contabilidad_xml",
+      "type_name": "xml",
+      "max_length": -1,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_compras",
+      "parameter_id": 3,
+      "name": "@OrdenCompra_xml",
+      "type_name": "xml",
+      "max_length": -1,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_compras_cancelacion",
+      "parameter_id": 1,
+      "name": "@Numfac",
+      "type_name": "varchar",
+      "max_length": 10,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_compras_cancelacion",
+      "parameter_id": 2,
+      "name": "@Notcan",
+      "type_name": "varchar",
+      "max_length": 100,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_compras_cancelacion",
+      "parameter_id": 3,
+      "name": "@Feccan",
+      "type_name": "date",
+      "max_length": 3,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_compras_cancelacion",
+      "parameter_id": 4,
+      "name": "@Usucan",
+      "type_name": "int",
+      "max_length": 4,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_compras_cancelacion",
+      "parameter_id": 5,
+      "name": "@Codanu",
+      "type_name": "tinyint",
+      "max_length": 1,
+      "precision": 3,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_compras_cancelacion",
+      "parameter_id": 6,
+      "name": "@Sucursal",
+      "type_name": "tinyint",
+      "max_length": 1,
+      "precision": 3,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_cuadre_caja",
+      "parameter_id": 1,
+      "name": "@cDetalle_xml",
+      "type_name": "xml",
+      "max_length": -1,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_cuadre_caja_cancelacion",
+      "parameter_id": 1,
+      "name": "@Numero_cuadre",
+      "type_name": "int",
+      "max_length": 4,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_cuadre_caja_cancelacion",
+      "parameter_id": 2,
+      "name": "@Fecha_cancelacion",
+      "type_name": "date",
+      "max_length": 3,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_cuadre_caja_cancelacion",
+      "parameter_id": 3,
+      "name": "@Codigo_usuario",
+      "type_name": "int",
+      "max_length": 4,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_cuadre_caja_cancelacion",
+      "parameter_id": 4,
+      "name": "@Nota_cancelacion",
+      "type_name": "varchar",
+      "max_length": 100,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_devoluciones_compras",
+      "parameter_id": 1,
+      "name": "@cDetalle_xml",
+      "type_name": "xml",
+      "max_length": -1,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_devoluciones_compras",
+      "parameter_id": 2,
+      "name": "@Contabilidad_xml",
+      "type_name": "xml",
+      "max_length": -1,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_devoluciones_compras_cancelacion",
+      "parameter_id": 1,
+      "name": "@Numdev",
+      "type_name": "varchar",
+      "max_length": 10,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_devoluciones_compras_cancelacion",
+      "parameter_id": 2,
+      "name": "@Notcan",
+      "type_name": "varchar",
+      "max_length": 100,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_devoluciones_compras_cancelacion",
+      "parameter_id": 3,
+      "name": "@Feccan",
+      "type_name": "date",
+      "max_length": 3,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_devoluciones_compras_cancelacion",
+      "parameter_id": 4,
+      "name": "@Usucan",
+      "type_name": "int",
+      "max_length": 4,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_devoluciones_compras_cancelacion",
+      "parameter_id": 5,
+      "name": "@Sucursal",
+      "type_name": "tinyint",
+      "max_length": 1,
+      "precision": 3,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_devoluciones_compras_cancelacion",
+      "parameter_id": 6,
+      "name": "@Refdev",
+      "type_name": "varchar",
+      "max_length": 10,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_Inv_inventario_inicial",
+      "parameter_id": 1,
+      "name": "@cDetalle_xml",
+      "type_name": "xml",
+      "max_length": -1,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_ordenes_compras",
+      "parameter_id": 1,
+      "name": "@cDetalle_xml",
+      "type_name": "xml",
+      "max_length": -1,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_ordenes_compras_cancelacion",
+      "parameter_id": 1,
+      "name": "@Numord",
+      "type_name": "varchar",
+      "max_length": 10,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_ordenes_compras_cancelacion",
+      "parameter_id": 2,
+      "name": "@Notcan",
+      "type_name": "varchar",
+      "max_length": 100,
+      "precision": 0,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_ordenes_compras_cancelacion",
+      "parameter_id": 3,
+      "name": "@Feccan",
+      "type_name": "date",
+      "max_length": 3,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_ordenes_compras_cancelacion",
+      "parameter_id": 4,
+      "name": "@Usucan",
+      "type_name": "int",
+      "max_length": 4,
+      "precision": 10,
+      "scale": 0,
+      "is_output": false
+    },
+    {
+      "object_name": "pa_inv_ordenes_compras_cancelacion",
+      "parameter_id": 5,
+      "name": "@Sucursal",
+      "type_name": "tinyint",
+      "max_length": 1,
+      "precision": 3,
+      "scale": 0,
+      "is_output": false
+    }
+  ],
+  "dependencies": [
+    {
+      "source": "pa_Inv_compras",
+      "referenced_entity_name": "cxpdbfregistros"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_entity_name": "invdbfcompras"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "Invdbfcompras"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_entity_name": "invdbfdetcompras"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_entity_name": "invdbfordenes"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_database_name": "duke_comun",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "invdbfproductos"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_entity_name": "pa_con_registros"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "pa_gen_genera_secuencia"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_entity_name": "pa_gen_genera_secuencia_ncf"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_entity_name": "pa_inv_registros"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_database_name": "T",
+      "referenced_schema_name": "Item",
+      "referenced_entity_name": "query"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_schema_name": "Item",
+      "referenced_entity_name": "value"
+    },
+    {
+      "source": "pa_Inv_compras",
+      "referenced_entity_name": "view_invdbfproductos"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "condbfregistros"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "cxpdbfregistros"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "fun_gen_obtener_estatus_periodo_contable"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "invdbfcompras"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "invdbfdetcompras"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "invdbfdevcompras"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "invdbfordenes"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "nomdbfempleados"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "nomdbfpermisos2"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "pa_cxp_suplidor_balance"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "pa_gen_auditoria_cancelacion"
+    },
+    {
+      "source": "pa_Inv_compras_cancelacion",
+      "referenced_entity_name": "pa_inv_registros"
+    },
+    {
+      "source": "pa_inv_cuadre_caja",
+      "referenced_database_name": "duke",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "cxcdbfingresos"
+    },
+    {
+      "source": "pa_inv_cuadre_caja",
+      "referenced_database_name": "duke2",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "cxcdbfingresos"
+    },
+    {
+      "source": "pa_inv_cuadre_caja",
+      "referenced_entity_name": "invdbfcuadrecaja"
+    },
+    {
+      "source": "pa_inv_cuadre_caja",
+      "referenced_entity_name": "invdbfcuadrecaja_detalle"
+    },
+    {
+      "source": "pa_inv_cuadre_caja",
+      "referenced_database_name": "duke",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "invdbfventas"
+    },
+    {
+      "source": "pa_inv_cuadre_caja",
+      "referenced_database_name": "duke2",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "invdbfventas"
+    },
+    {
+      "source": "pa_inv_cuadre_caja",
+      "referenced_database_name": "T",
+      "referenced_schema_name": "Item",
+      "referenced_entity_name": "query"
+    },
+    {
+      "source": "pa_inv_cuadre_caja_cancelacion",
+      "referenced_database_name": "duke",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "cxcdbfingresos"
+    },
+    {
+      "source": "pa_inv_cuadre_caja_cancelacion",
+      "referenced_database_name": "duke2",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "cxcdbfingresos"
+    },
+    {
+      "source": "pa_inv_cuadre_caja_cancelacion",
+      "referenced_entity_name": "invdbfcuadrecaja"
+    },
+    {
+      "source": "pa_inv_cuadre_caja_cancelacion",
+      "referenced_database_name": "duke",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "invdbfventas"
+    },
+    {
+      "source": "pa_inv_cuadre_caja_cancelacion",
+      "referenced_database_name": "duke2",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "invdbfventas"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "cxpdbfdebcre"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "cxpdbfdetdebcre"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "cxpdbfegresos"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "cxpdbfregistros"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "invdbfdetcompras"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "Invdbfdetdevcompras"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "Invdbfdevcompras"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "pa_con_registros"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "pa_gen_genera_secuencia"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_entity_name": "pa_inv_registros"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras",
+      "referenced_database_name": "T",
+      "referenced_schema_name": "Item",
+      "referenced_entity_name": "query"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "condbfregistros"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "cxpdbfdebcre"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "cxpdbfregistros"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "fun_gen_obtener_estatus_periodo_contable"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "invdbfdetcompras"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "invdbfdetdevcompras"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "invdbfdetdevventas"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "invdbfdevcompras"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "nomdbfempleados"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "nomdbfpermisos2"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "pa_cxp_suplidor_balance"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "pa_gen_auditoria_cancelacion"
+    },
+    {
+      "source": "pa_Inv_devoluciones_compras_cancelacion",
+      "referenced_entity_name": "pa_inv_registros"
+    },
+    {
+      "source": "pa_Inv_inventario_inicial",
+      "referenced_database_name": "duke_comun",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "Invdbfdetinventarioinicial"
+    },
+    {
+      "source": "pa_Inv_inventario_inicial",
+      "referenced_database_name": "duke_comun",
+      "referenced_schema_name": "",
+      "referenced_entity_name": "Invdbfinventarioinicial"
+    },
+    {
+      "source": "pa_Inv_inventario_inicial",
+      "referenced_database_name": "duke_comun",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "Invdbfinventarioinicial"
+    },
+    {
+      "source": "pa_Inv_inventario_inicial",
+      "referenced_database_name": "T",
+      "referenced_schema_name": "Item",
+      "referenced_entity_name": "query"
+    },
+    {
+      "source": "pa_inv_ordenes_compras",
+      "referenced_entity_name": "invdbfdetordenes"
+    },
+    {
+      "source": "pa_inv_ordenes_compras",
+      "referenced_entity_name": "invdbfordenes"
+    },
+    {
+      "source": "pa_inv_ordenes_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfordenes"
+    },
+    {
+      "source": "pa_inv_ordenes_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "pa_gen_genera_secuencia"
+    },
+    {
+      "source": "pa_inv_ordenes_compras",
+      "referenced_database_name": "T",
+      "referenced_schema_name": "Item",
+      "referenced_entity_name": "query"
+    },
+    {
+      "source": "pa_inv_ordenes_compras_cancelacion",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "pa_inv_ordenes_compras_cancelacion",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "fun_gen_obtener_estatus_periodo_contable"
+    },
+    {
+      "source": "pa_inv_ordenes_compras_cancelacion",
+      "referenced_entity_name": "invdbfordenes"
+    },
+    {
+      "source": "pa_inv_ordenes_compras_cancelacion",
+      "referenced_entity_name": "nomdbfempleados"
+    },
+    {
+      "source": "pa_inv_ordenes_compras_cancelacion",
+      "referenced_entity_name": "nomdbfpermisos2"
+    },
+    {
+      "source": "pa_inv_ordenes_compras_cancelacion",
+      "referenced_entity_name": "pa_gen_auditoria_cancelacion"
+    },
+    {
+      "source": "view_inv_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "view_inv_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfcompras"
+    },
+    {
+      "source": "view_inv_compras",
+      "referenced_entity_name": "view_invdbfmonedas"
+    },
+    {
+      "source": "view_inv_detalle_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "view_inv_detalle_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfcompras"
+    },
+    {
+      "source": "view_inv_detalle_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfdetcompras"
+    },
+    {
+      "source": "view_inv_detalle_compras",
+      "referenced_database_name": "duke_comun",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "InvdbfProductos"
+    },
+    {
+      "source": "view_inv_detalle_compras",
+      "referenced_database_name": "duke_comun",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfunidades"
+    },
+    {
+      "source": "view_inv_detalle_dev_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "view_inv_detalle_dev_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfdetdevcompras"
+    },
+    {
+      "source": "view_inv_detalle_dev_compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfdevcompras"
+    },
+    {
+      "source": "view_inv_detalle_dev_compras",
+      "referenced_database_name": "Duke_comun",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "InvdbfProductos"
+    },
+    {
+      "source": "view_inv_detalle_dev_compras",
+      "referenced_database_name": "Duke_comun",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfunidades"
+    },
+    {
+      "source": "view_inv_detalle_ordenes",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "view_inv_detalle_ordenes",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfdetordenes"
+    },
+    {
+      "source": "view_inv_detalle_ordenes",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfordenes"
+    },
+    {
+      "source": "view_inv_detalle_ordenes",
+      "referenced_database_name": "Duke_Comun",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "InvdbfProductos"
+    },
+    {
+      "source": "view_inv_detalle_ordenes",
+      "referenced_database_name": "Duke_Comun",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfunidades"
+    },
+    {
+      "source": "view_inv_dev_Compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "view_inv_dev_Compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfcompras"
+    },
+    {
+      "source": "view_inv_dev_Compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfdevcompras"
+    },
+    {
+      "source": "view_inv_dev_Compras",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfmonedas"
+    },
+    {
+      "source": "view_inv_ordenes",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "cxpdbfsuplidor"
+    },
+    {
+      "source": "view_inv_ordenes",
+      "referenced_schema_name": "dbo",
+      "referenced_entity_name": "invdbfordenes"
+    }
+  ]
+}

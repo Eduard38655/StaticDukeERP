@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-18",
+  "artifact": "C:\\Sistema_SPS\\duke4.exe",
+  "artifact_bytes": 42164068,
+  "sha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763",
+  "tool": "FoxLift",
+  "version": "0.9.3",
+  "commit": "b6e14406db5dcdf024e3b869a64d99c9caeb1747",
+  "python": "3.14.3",
+  "source": "https://github.com/foxlift/foxlift",
+  "inspection": {
+    "file": "C:\\Sistema_SPS\\duke4.exe",
+    "format": "binary",
+    "size": 42164068,
+    "magic_hits": 0,
+    "parsed": 0,
+    "total_statements": 0
+  },
+  "pe_raw_end": 10240,
+  "app_container": {
+    "accepted": false,
+    "error": "C:\\Sistema_SPS\\duke4.exe: no APP container header at derived base 0x30cc (found fe f2 ee 77 70 a6 bd 53 0e)"
+  },
+  "candidate_app_base": 12492,
+  "candidate_app_header_hex": "fe f2 ee 77 70 a6 bd 53 0e",
+  "encrypted_prefix_count": 3,
+  "limitations": [
+    "No recognized modules or validated APP container recovered.",
+    "Prefix matches tool encrypted classification; encryption scheme and completeness are not established.",
+    "Static read only; original executable not launched, no extraction or runtime authentication, no SQL access."
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "checkedUtc": "2026-10-23 18:07:29 UTC",
+  "scope": "Accounting investigation; strictly read-only",
+  "history": [
+    "User supplied LocalDB SQL authentication; three attempts failed18456/state5.",
+    "Windows authentication on the same LocalDB succeeded; selected database names were not listed.",
+    "Continued via the offered MCP instance L, announced to the user; no database attach/restore or connection configuration edit."
+  ],
+  "verifiedDirect": {
+    "endpoint": ".",
+    "server": "L",
+    "version": "17.0.1145.4",
+    "databases": [
+      {
+        "database": "duke",
+        "canViewDefinition": true,
+        "focalModules": 59
+      },
+      {
+        "database": "duke2",
+        "canViewDefinition": true,
+        "focalModules": 45
+      },
+      {
+        "database": "duke_comun",
+        "canViewDefinition": true,
+        "focalModules": 0
+      }
+    ],
+    "matchesMcp": true,
+    "credentials": "Explicitly supplied Development SQL credentials; memory only"
+  },
+  "effectiveDevelopment": {
+    "Duke": {
+      "sources": [
+        "appsettings.Development.json",
+        "Development User Secrets"
+      ],
+      "server": "L",
+      "database": "duke",
+      "integratedSecurity": true
+    },
+    "Duke2": {
+      "sources": [
+        "appsettings.Development.json"
+      ],
+      "server": "(localdb)\\MSSQLLocalDB",
+      "database": "duke2",
+      "integratedSecurity": false
+    },
+    "Duke_comun": {
+      "sources": [
+        "appsettings.Development.json"
+      ],
+      "server": "(localdb)\\MSSQLLocalDB",
+      "database": "duke_comun",
+      "integratedSecurity": false
+    }
+  },
+  "runtimeScope": "New readers use the existing default Duke connection factory, no cross-company aggregation or browser-selected server. Existing primary Development target matches investigated L/duke.",
+  "dataQuality": {
+    "duke": {
+      "mismatchedSavedHeaderAndLineTotals": 20,
+      "allAffectedRawCancellationStatus": 0,
+      "allAffectedRawPostingStatus": 0,
+      "allAffectedHaveLines": true
+    },
+    "duke2": {
+      "duplicateTypeCodes": 17,
+      "accountingPeriods": 0
+    }
+  },
+  "realVerification": {
+    "test": "AccountingReadSqlTests.VerifiedLReadersCompileAndPreserveStoredDocumentCounts",
+    "passed": 1,
+    "databases": [
+      "duke",
+      "duke2"
+    ],
+    "sqlGuard": "Only SELECT/WITH text commands; nonquery, SP, mutation keywords blocked; identity rechecked each connection",
+    "persistedRowsExported": false
+  },
+  "reaRecheck": {
+    "version": "6.5.0",
+    "sessionOpen": false,
+    "legacySha256": "ca2a15859c8673517ad3acc12706ce9f2e61a2df3c95c38dca7cd6ec997a5763",
+    "deepProvidersUnavailable": [
+      "Ghidra not configured",
+      "IDA not configured",
+      "Hopper unsupported on Windows"
+    ]
+  },
+  "mutations": {
+    "data": false,
+    "schema": false,
+    "permissions": false,
+    "configuration": false
+  }
+}

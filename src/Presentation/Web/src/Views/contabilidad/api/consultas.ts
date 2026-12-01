@@ -1,0 +1,9 @@
+import { useAccess } from '@/modules/security/useAccess'
+import { useEffect } from 'react'
+import { useContabilidadStore } from './store'
+import type { RangoFechas } from './tipos'
+
+export function useCuentas() { const allowed = useAccess(600); const estado = useContabilidadStore((s) => s.cuentas); const cargar = useContabilidadStore((s) => s.cargarCuentas); useEffect(() => { if (allowed) void cargar() }, [cargar, allowed]); return { ...estado, isPending: allowed && estado.isPending, isError: Boolean(estado.error), refetch: () => allowed ? cargar() : Promise.resolve() } }
+export function useTiposAsiento() { const allowed = useAccess(601); const estado = useContabilidadStore((s) => s.tipos); const cargar = useContabilidadStore((s) => s.cargarTipos); useEffect(() => { if (allowed) void cargar() }, [cargar, allowed]); return { ...estado, isPending: allowed && estado.isPending, isError: Boolean(estado.error), refetch: () => allowed ? cargar() : Promise.resolve() } }
+export function usePeriodosContables() { const allowed = useAccess(602); const estado = useContabilidadStore((s) => s.periodos); const cargar = useContabilidadStore((s) => s.cargarPeriodos); useEffect(() => { if (allowed) void cargar() }, [cargar, allowed]); return { ...estado, isPending: allowed && estado.isPending, isError: Boolean(estado.error), refetch: () => allowed ? cargar() : Promise.resolve() } }
+export function useAsientosContables(rango: RangoFechas) { const allowed = useAccess(676); const estado = useContabilidadStore((s) => s.asientos); const cargar = useContabilidadStore((s) => s.cargarAsientos); useEffect(() => { if (allowed) void cargar(rango) }, [cargar, rango, allowed]); return { ...estado, isPending: allowed && estado.isPending, isError: Boolean(estado.error), refetch: () => allowed ? cargar(rango) : Promise.resolve() } }

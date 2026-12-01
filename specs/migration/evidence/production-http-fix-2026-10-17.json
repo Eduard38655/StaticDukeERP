@@ -1,0 +1,134 @@
+{
+  "date": "2026-10-17",
+  "package": "src/Presentation/Api/DukeERP.Api/bin/http17-publish",
+  "environmentVariables": {
+    "ASPNETCORE_ENVIRONMENT": "Production",
+    "OpenApi__AllowAnonymous": "true",
+    "Security__RequireHttps": "false"
+  },
+  "packageValid": true,
+  "baseSettingsUnchanged": true,
+  "developmentUnchanged": true,
+  "testExitCode": 0,
+  "backendPassed": 205,
+  "backendSkipped": 5,
+  "frontendPassed": 173,
+  "lintExitCode": 0,
+  "publishExitCode": 0,
+  "databaseOperationsPerformed": false,
+  "realLoginAttempted": false,
+  "liveConfigurationUpdated": true,
+  "liveConfigurationChanged": true,
+  "liveConfigBeforeSha256": "d28b336054193c65253a2c217ed72f7e06e78440b3e9d339dc1aa2903c762b84",
+  "liveConfigAfterSha256": "18fb6408ba791143ae26efdcb93baf578c897b00f5a6c21d6e8436a8702f0561",
+  "initialChecksDuringIisRecycle": [
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/api/users/csrf",
+      "cookiesSent": false,
+      "status": 500,
+      "contentType": "application/problem+json",
+      "tokenNonEmpty": false,
+      "cookieSet": false,
+      "cookieHttpOnly": false,
+      "cookieSecure": false
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/api/users/session",
+      "cookiesSent": false,
+      "status": 401,
+      "contentType": "application/problem+json",
+      "title": "SessionRequired",
+      "code": "SessionRequired"
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/api/system/info",
+      "cookiesSent": false,
+      "status": 401,
+      "contentType": "application/problem+json",
+      "title": "SessionRequired",
+      "code": "SessionRequired"
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/api/inventario/obtener-items",
+      "cookiesSent": false,
+      "status": 401,
+      "contentType": "application/problem+json",
+      "title": "SessionRequired",
+      "code": "SessionRequired"
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/scalar/v1",
+      "cookiesSent": false,
+      "status": 200,
+      "contentType": "text/html"
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/openapi/v1.json",
+      "cookiesSent": false,
+      "status": 200,
+      "contentType": "application/json;charset=utf-8"
+    }
+  ],
+  "liveAnonymousGetChecks": [
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/api/users/csrf",
+      "cookiesSent": false,
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "tokenNonEmpty": true,
+      "cookieSet": true,
+      "cookieHttpOnly": true,
+      "cookieSecure": false
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/api/users/session",
+      "cookiesSent": false,
+      "status": 401,
+      "contentType": "application/problem+json",
+      "code": "SessionRequired"
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/api/system/info",
+      "cookiesSent": false,
+      "status": 401,
+      "contentType": "application/problem+json",
+      "code": "SessionRequired"
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/api/inventario/obtener-items",
+      "cookiesSent": false,
+      "status": 401,
+      "contentType": "application/problem+json",
+      "code": "SessionRequired"
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/scalar/v1",
+      "cookiesSent": false,
+      "status": 200,
+      "contentType": "text/html"
+    },
+    {
+      "method": "GET",
+      "url": "http://apiduke.com/openapi/v1.json",
+      "cookiesSent": false,
+      "status": 200,
+      "contentType": "application/json;charset=utf-8"
+    }
+  ],
+  "csrf500ResolvedAfterIisRecycle": true,
+  "liveAssemblyChanged": false,
+  "production404CauseConfirmed": false,
+  "buildExitCode": 0,
+  "qaReview": "Evidence and XML reviewed by QA; commands and live GET requests executed by coordinator"
+}

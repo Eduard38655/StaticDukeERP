@@ -1,0 +1,158 @@
+{
+  "checkedUtc": "2026-10-23T13:17:00.055Z",
+  "source": "MCP Duke alias L, dbo.invdbfprogramas; configuration only, not observed legacy execution",
+  "requestedTargetNotVerified": true,
+  "count": 15,
+  "programs": [
+    {
+      "numreg": "600",
+      "desreg": "Catálogo de cuentas",
+      "nommen": "conarc",
+      "numfil": "1",
+      "tipreg": "1",
+      "modreg": "6",
+      "nompro": "conarccatalogo",
+      "ordreg": "1"
+    },
+    {
+      "numreg": "601",
+      "desreg": "Tipos de Transacción",
+      "nommen": "conarc",
+      "numfil": "3",
+      "tipreg": "1",
+      "modreg": "6",
+      "nompro": "conarctipos",
+      "ordreg": "2"
+    },
+    {
+      "numreg": "602",
+      "desreg": "Períodos contables",
+      "nommen": "conarc",
+      "numfil": "4",
+      "tipreg": "1",
+      "modreg": "6",
+      "nompro": "CONMANPERIODOS",
+      "ordreg": "3"
+    },
+    {
+      "numreg": "626",
+      "desreg": "Entrada de Diario",
+      "nommen": "conpro",
+      "numfil": "1",
+      "tipreg": "2",
+      "modreg": "6",
+      "nompro": "conproregistros",
+      "ordreg": "1"
+    },
+    {
+      "numreg": "629",
+      "desreg": "Cierre de mes",
+      "nommen": "conpro",
+      "numfil": "3",
+      "tipreg": "2",
+      "modreg": "6",
+      "nompro": "conprocierremes",
+      "ordreg": "2"
+    },
+    {
+      "numreg": "630",
+      "desreg": "Ascientos de Cierre",
+      "nommen": "conpro",
+      "numfil": "4",
+      "tipreg": "2",
+      "modreg": "6",
+      "nompro": "conprocierre",
+      "ordreg": "3"
+    },
+    {
+      "numreg": "631",
+      "desreg": "Cierre Fin de ano",
+      "nommen": "conpro",
+      "numfil": "5",
+      "tipreg": "2",
+      "modreg": "6",
+      "nompro": "conprocierre",
+      "ordreg": "4"
+    },
+    {
+      "numreg": "632",
+      "desreg": "Posteo Balance Inicial",
+      "nommen": "conpro",
+      "numfil": "7",
+      "tipreg": "2",
+      "modreg": "6",
+      "nompro": "conprocierre",
+      "ordreg": "5"
+    },
+    {
+      "numreg": "633",
+      "desreg": "Pase a contobilidad",
+      "nommen": "conpro",
+      "numfil": "9",
+      "tipreg": "2",
+      "modreg": "6",
+      "nompro": "conpropase",
+      "ordreg": "6"
+    },
+    {
+      "numreg": "651",
+      "desreg": "Catálogo de cuentas",
+      "nommen": "conrep",
+      "numfil": "1",
+      "tipreg": "3",
+      "modreg": "6",
+      "nompro": "conrepcatalogo",
+      "ordreg": "1"
+    },
+    {
+      "numreg": "652",
+      "desreg": "Balanza de comprobación",
+      "nommen": "conrep",
+      "numfil": "3",
+      "tipreg": "3",
+      "modreg": "6",
+      "nompro": "conrepcatalogo",
+      "ordreg": "2"
+    },
+    {
+      "numreg": "653",
+      "desreg": "Mayor General",
+      "nommen": "conrep",
+      "numfil": "4",
+      "tipreg": "3",
+      "modreg": "6",
+      "nompro": "conrepmayor",
+      "ordreg": "3"
+    },
+    {
+      "numreg": "654",
+      "desreg": "Diario General",
+      "nommen": "conrep",
+      "numfil": "5",
+      "tipreg": "3",
+      "modreg": "6",
+      "nompro": "conrepdiario",
+      "ordreg": "4"
+    },
+    {
+      "numreg": "655",
+      "desreg": "Actividad de cuentas",
+      "nommen": "conrep",
+      "numfil": "7",
+      "tipreg": "3",
+      "modreg": "6",
+      "nompro": "conrepactividad",
+      "ordreg": "5"
+    },
+    {
+      "numreg": "676",
+      "desreg": "Entrada de Diario",
+      "nommen": "concon",
+      "numfil": "1",
+      "tipreg": "4",
+      "modreg": "6",
+      "nompro": "conconregistros",
+      "ordreg": "1"
+    }
+  ]
+}

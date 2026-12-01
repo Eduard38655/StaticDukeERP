@@ -1,0 +1,222 @@
+﻿{
+    "checkedUtc":  "2026-10-18T15:58:17.7083199Z",
+    "server":  "L",
+    "database":  "duke",
+    "scope":  "TOP(0) SELECT only; no business rows, locks or procedures executed",
+    "results":  [
+                    {
+                        "query":  "IncomeSecondaryCleared",
+                        "columns":  [
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Matches",
+                                            "type":  "System.Int64"
+                                        },
+                                        {
+                                            "name":  "Cleared",
+                                            "type":  "System.Int64"
+                                        }
+                                    ],
+                        "rows":  0
+                    },
+                    {
+                        "query":  "IncomePrimaryCleared",
+                        "columns":  [
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Matches",
+                                            "type":  "System.Int64"
+                                        },
+                                        {
+                                            "name":  "Cleared",
+                                            "type":  "System.Int64"
+                                        }
+                                    ],
+                        "rows":  0
+                    },
+                    {
+                        "query":  "SalesPrimary",
+                        "columns":  [
+                                        {
+                                            "name":  "Source",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "BranchId",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "RawStatus",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "IdentityCount",
+                                            "type":  "System.Int64"
+                                        }
+                                    ],
+                        "rows":  0
+                    },
+                    {
+                        "query":  "SalesSecondary",
+                        "columns":  [
+                                        {
+                                            "name":  "Source",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "BranchId",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "RawStatus",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "IdentityCount",
+                                            "type":  "System.Int64"
+                                        }
+                                    ],
+                        "rows":  0
+                    },
+                    {
+                        "query":  "IncomeSecondary",
+                        "columns":  [
+                                        {
+                                            "name":  "Source",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "BranchId",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "RawStatus",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "IdentityCount",
+                                            "type":  "System.Int64"
+                                        }
+                                    ],
+                        "rows":  0
+                    },
+                    {
+                        "query":  "CashHeader",
+                        "columns":  [
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "Date",
+                                            "type":  "System.DateTime"
+                                        },
+                                        {
+                                            "name":  "BranchId",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "RawStatus",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "CancellationDate",
+                                            "type":  "System.DateTime"
+                                        },
+                                        {
+                                            "name":  "CanceledBy",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "CancellationReason",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Snapshot",
+                                            "type":  "System.String"
+                                        }
+                                    ],
+                        "rows":  0
+                    },
+                    {
+                        "query":  "SalesPrimaryCleared",
+                        "columns":  [
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Matches",
+                                            "type":  "System.Int64"
+                                        },
+                                        {
+                                            "name":  "Cleared",
+                                            "type":  "System.Int64"
+                                        }
+                                    ],
+                        "rows":  0
+                    },
+                    {
+                        "query":  "IncomePrimary",
+                        "columns":  [
+                                        {
+                                            "name":  "Source",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "BranchId",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "RawStatus",
+                                            "type":  "System.Int32"
+                                        },
+                                        {
+                                            "name":  "IdentityCount",
+                                            "type":  "System.Int64"
+                                        }
+                                    ],
+                        "rows":  0
+                    },
+                    {
+                        "query":  "SalesSecondaryCleared",
+                        "columns":  [
+                                        {
+                                            "name":  "Number",
+                                            "type":  "System.String"
+                                        },
+                                        {
+                                            "name":  "Matches",
+                                            "type":  "System.Int64"
+                                        },
+                                        {
+                                            "name":  "Cleared",
+                                            "type":  "System.Int64"
+                                        }
+                                    ],
+                        "rows":  0
+                    }
+                ]
+}

@@ -1,0 +1,73 @@
+using System.Data.Common;
+using System.Text.Json;
+using DukeERP.Application.Abstractions.Persistence;
+using DukeERP.Application.Modules.Cxc;
+using DukeERP.Infrastructure.Modules.Cxc;
+using DukeERP.Infrastructure.Persistence;
+using Microsoft.Data.SqlClient;
+
+// Ejecutar en un proyecto temporal net10.0 con referencia al proyecto Infrastructure.
+// El endpoint se entrega por entorno; no hay credenciales ni cadenas de conexión almacenadas.
+var server = Environment.GetEnvironmentVariable("DUKE_READONLY_SQL_SERVER")
+    ?? throw new InvalidOperationException("Configure DUKE_READONLY_SQL_SERVER con el endpoint Development verificado.");
+foreach (var database in new[] { "duke", "duke2" })
+{
+    var builder = new SqlConnectionStringBuilder
+    {
+        DataSource = server,
+        InitialCatalog = database,
+        IntegratedSecurity = true,
+        TrustServerCertificate = true,
+        ApplicationIntent = ApplicationIntent.ReadOnly
+    };
+    var factory = new CountedFactory(new SqlConnectionFactory(new SqlConnectionOptions { ConnectionString = builder.ConnectionString }));
+    var queries = new CxcReportQueries(factory);
+    var service = new CxcReportService(queries, TimeProvider.System);
+    var range = new CxcCustomerDirectoryFilter { CodeFrom = 1, CodeTo = 5000, Status = "all", OrderBy = "code" };
+    var cases = new (string Name, CxcCustomerDirectoryFilter Filter)[]
+    {
+        ("range-all", range),
+        ("range-active", range with { Status = "active" }),
+        ("range-with-movement", range with { Movement = "with" }),
+        ("range-without-movement", range with { Movement = "without" }),
+        ("literal-percent", range with { Name = "%" }),
+        ("single-customer", range with { CustomerId = 1 }),
+        ("all-over-limit", new CxcCustomerDirectoryFilter { Status = "all" })
+    };
+    foreach (var item in cases)
+    {
+        var result = await service.GetCustomerDirectoryAsync(item.Filter);
+        Console.WriteLine(JsonSerializer.Serialize(new
+        {
+            Database = database, Case = item.Name, Success = result.IsSuccess,
+            Error = result.IsFailure ? result.Error.Code : null,
+            Rows = result.IsSuccess ? result.Value!.Lines.Count : (int?)null,
+            Active = result.IsSuccess ? result.Value!.ActiveCount : (int?)null,
+            CreditLimit = result.IsSuccess ? result.Value!.CreditLimit : (decimal?)null,
+            MissingClassification = result.IsSuccess ? result.Value!.Lines.Count(line =>
+                line.City.Length == 0 || line.Condition.Length == 0 || line.Route.Length == 0
+                || line.CustomerType.Length == 0 || line.SellerName.Length == 0) : (int?)null
+        }));
+    }
+    var catalogs = await queries.GetCatalogsAsync();
+    Console.WriteLine(JsonSerializer.Serialize(new { Database = database, Case = "catalogs", Success = catalogs.IsSuccess,
+        Conditions = catalogs.Value!.Condiciones.Count, NcfTypes = catalogs.Value.TiposNcf.Count }));
+    var agreements = new CxcPaymentAgreementsFilter { From = new(2026, 1, 1), To = new(2026, 10, 30), Status = "all" };
+    var found = await service.GetPaymentAgreementsAsync(agreements);
+    Console.WriteLine(JsonSerializer.Serialize(new { Database = database, Case = "agreements-all", Success = found.IsSuccess,
+        Rows = found.Value!.Lines.Count, Active = found.Value.ActiveCount, Amount = found.Value.Amount }));
+    var before = factory.Calls;
+    var invalid = await service.GetPaymentAgreementsAsync(agreements with { Situation = "open" });
+    Console.WriteLine(JsonSerializer.Serialize(new { Database = database, Case = "agreements-open-rejected",
+        Error = invalid.Error.Code, SqlCalls = factory.Calls - before }));
+}
+
+sealed class CountedFactory(ISqlConnectionFactory inner) : ISqlConnectionFactory
+{
+    public int Calls { get; private set; }
+    public Task<DbConnection> OpenConnectionAsync(CancellationToken cancellationToken = default)
+    {
+        Calls++;
+        return inner.OpenConnectionAsync(cancellationToken);
+    }
+}

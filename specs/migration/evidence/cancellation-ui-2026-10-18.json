@@ -1,0 +1,80 @@
+{
+  "date": "2026-10-18",
+  "source": "Root Chrome DevTools MCP, isolated browser context, local synthetic API only",
+  "orderMobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "dialogWidth": 352.4,
+    "horizontalOverflow": false,
+    "conflict409PreservedReason": true,
+    "explicitReviewRequired": true,
+    "automaticRetry": false,
+    "afterDoubleClickTotalPosts": 2,
+    "priorFailedPosts": 1,
+    "successfulPosts": 1,
+    "savedStatusReloaded": true,
+    "confirmationContrastIssue": "Corrected and visually revalidated under dark OS preference with light application cards",
+    "screenshot": "qa-cancel-order-mobile-confirm.png"
+  },
+  "cashLayouts": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dialogWidth": 352.3999938964844,
+      "overflow": false,
+      "formOverflow": false,
+      "warning": true,
+      "labelsVisible": true,
+      "technicalNames": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "dialogWidth": 730,
+      "overflow": false,
+      "formOverflow": false,
+      "warning": true,
+      "labelsVisible": true,
+      "technicalNames": false
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dialogWidth": 1152,
+      "overflow": false,
+      "formOverflow": false,
+      "warning": true,
+      "labelsVisible": true,
+      "technicalNames": false
+    }
+  ],
+  "cashDesktop": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "doubleClickSentPosts": 1,
+    "closeDisabledDuringSubmission": true,
+    "confirmDisabledDuringSubmission": true,
+    "savedStatusReloaded": true,
+    "cancellationFormHiddenAfterSaved": true,
+    "screenshot": "qa-cancel-cash-desktop-confirm.png"
+  },
+  "limits": [
+    "HTTP/API and UI saves use synthetic in-memory stores only; no real SQL procedure executed.",
+    "Root browser MCP works; child browser MCP profile unavailable.",
+    "Changing mobile emulation reloads the browser; each viewport was reopened and inspected after loading."
+  ],
+  "consultationOnly": {
+    "cashCancellationRegionHidden": true,
+    "reviewEndpointNeverRequested": true
+  }
+}

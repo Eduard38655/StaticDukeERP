@@ -1,0 +1,16 @@
+{
+    "checkedUtc":  "2026-10-17T19:11:04.3920406Z",
+    "source":  "Configured Duke connection, catalog SELECTs only; no business procedures or application authentication",
+    "settingsPath":  "src/Presentation/Api/DukeERP.Api/appsettings.json",
+    "server":  "SERVER1\\VILLA_LUBRI_NEW",
+    "database":  "duke",
+    "available":  false,
+    "columns":  [
+
+                ],
+    "modules":  [
+
+                ],
+    "errorType":  "System.Management.Automation.MethodInvocationException",
+    "limitation":  "Configured target metadata could not be verified; no connection settings changed."
+}

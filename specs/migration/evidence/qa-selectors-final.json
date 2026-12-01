@@ -1,0 +1,18 @@
+{
+  "selectorRetest": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Script ran on page and returned:\n```json\n{\"viewport\":[1440,900],\"path\":\"/inventario/pedido\",\"selected\":[{\"value\":\"9010\",\"text\":\"CLIENTE NUEVO SINTETICO QA · #9010\"},{\"value\":\"1\",\"text\":\"CONTADO QA\"},{\"value\":\"impresora\",\"text\":\"2- Impresora\"},{\"value\":\"\",\"text\":\"Buscar por descripción\"},{\"value\":\"1\",\"text\":\"1 - Formato sintetico QA\"}],\"client\":1349,\"scroll\":1349}\n```"
+      }
+    ]
+  },
+  "terminalOrder": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Script ran on page and returned:\n```json\n{\"path\":\"/inventario/pedido\",\"number\":\"GQA000002\",\"inputs\":[{\"label\":\"\",\"disabled\":true},{\"label\":\"\",\"disabled\":true},{\"label\":\"Código del cliente\",\"disabled\":true},{\"label\":\"Datos del cliente\",\"disabled\":true},{\"label\":\"\",\"disabled\":true},{\"label\":\"Cantidad de PRODUCTO GRAVADO QA\",\"disabled\":true},{\"label\":\"Precio de PRODUCTO GRAVADO QA\",\"disabled\":true},{\"label\":\"Descuento de PRODUCTO GRAVADO QA\",\"disabled\":true},{\"label\":\"Cantidad de PRODUCTO GRAVADO QA\",\"disabled\":true},{\"label\":\"Precio de PRODUCTO GRAVADO QA\",\"disabled\":true},{\"label\":\"Descuento de PRODUCTO GRAVADO QA\",\"disabled\":true},{\"label\":\"\",\"disabled\":true}],\"saveButton\":[{\"disabled\":true}],\"mainWidth\":[1349,1349]}\n```"
+      }
+    ]
+  }
+}
